@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:12:57.945543+00:00",
+  "updatedAt": "2026-12-21T17:51:18.610026+00:00",
   "deals": [
     {
       "id": "amazon-sirma-doğal-maden-suyu-24x200-ml",
@@ -28,6 +28,28 @@
       ]
     },
     {
+      "id": "n11-u-s-polo-assn-taş-basic",
+      "title": "U.S. Polo Assn. Taş Basic Sweatshirt",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEstplZ",
+      "image": "https://cdn4.telesco.pe/file/lWvYL4NbuhIxkeOmmkRjNQ5adBxXv4GsPLp6wZD42FtgafRP_FRnlTXo8Qr03o1GAieFRWAmqWFAs8qlxDM6eqYGAOSI5w0PUUpZowbzxfVACr2rzt0CoCbile0QwodWN9vHiXqYJ8Bnu6aMrraY0sBqMMfSBJql3YALR31BqKXbUE8xyCbwfmyCHkXSB8YdJp9rZZ-C2v6h1Ck9d5NmQGPtHSirCVLaRqNXZ_zT-BpH2X0FrUBJ0l-Dxc7qjJJPMrTujXMFgr2ktgs04kOvCPefbNdwlZ3P009PFZf4JHPNTSa4OOohA3qx_C2FA3g7hjryV5sRnw30eNBHkraSAg.jpg",
+      "price": 400.0,
+      "low180": 400.0,
+      "avg180": 735.0,
+      "isLowest180": true,
+      "low60": 400.0,
+      "avg60": 735.0,
+      "daysTracked": 2,
+      "history180": [
+        1070.0,
+        400.0
+      ],
+      "history60": [
+        1070.0,
+        400.0
+      ]
+    },
+    {
       "id": "boyner-boyner",
       "title": "Boyner",
       "store": "Boyner",
@@ -49,28 +71,6 @@
         750.0,
         750.0,
         500.0
-      ]
-    },
-    {
-      "id": "n11-madame-coco-emele-banyo-paspası",
-      "title": "Madame Coco Emele Banyo Paspası",
-      "store": "n11",
-      "url": "https://sl.n11.com/n/vDBN0KV",
-      "image": "https://cdn4.telesco.pe/file/bKqSRu_jUnG-_5_cRZuBv4MZBUtG8P8JtuOgHl5h6zFSo_YAYAfoSA11LbsU4YWstfTzva3UvuAtijIrofY1JqJ8ZW1heuXqZ6e98mDqWvqfeR14SPCSmnmAU-TQyJ-0CLCe96AM_SeUJIeZ1qqsT3PV68gfoQU-izVDFrESphk9i8fwRozRy4lP2qVxeT4O9DkDYeKgZ3bpPQo8oW2kVajPDPyrW-fSg4YOYxl8OTPmwj8F9s1FVYjuzbB8nSOrMbfYmF2avdCut3qjhpK4POy-I11dSEO6DlPsjUAU_18vs2lbshn5q42EfmpzYCV5ofauVGMJIK1N88qLSYYDsw.jpg",
-      "price": 258.0,
-      "low180": 258.0,
-      "avg180": 313.5,
-      "isLowest180": true,
-      "low60": 258.0,
-      "avg60": 313.5,
-      "daysTracked": 2,
-      "history180": [
-        369.0,
-        258.0
-      ],
-      "history60": [
-        369.0,
-        258.0
       ]
     },
     {
@@ -143,7 +143,7 @@
       "id": "amazon-anthony-jackson-ultra-hafif-abs-valiz",
       "title": "2.059,92 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FKH96YTH/ref=cm_sw_r_as_gl_apa_gl_i_dl_WNX2XFSYWKPFJYRP23K2?btn_type=ss&btn_ref=srctok-04a317e899e9fa74",
+      "url": "https://www.amazon.com.tr/dp/B0FKH96YTH/ref=cm_sw_r_as_gl_apa_gl_i_dl_WNX2XFSYWKPFJYRP23K2?btn_type=ss&btn_ref=srctok-73309c843140ea64",
       "image": "https://cdn4.telesco.pe/file/i62sLFbgdE0EBoLZpMzNyvLaCbhLp1YOLg5nk5uKJtWqejYCwdC9V3vUh_1a3cxl81bKlVj_AEEF3tZMD4M5_YNaDgsZUjPmyP5a9bcJZ7trItlDfrSlKL04-UYHaOkOTN9yD__nB8bLsbgPnE7sEpSly1gX8RQmlULp3_EjgZwNtCH1wZIP8jR6Cc0_yNjveX65REgrYqn74bQ96Zic9apglwGrLQ2RbMHhYKA-dzqXu8r3LFhFv2Bt5BNuYo1O3st7fHqJ5YU3LrkBVYZLbOb2T9QeemKgomAoaJed58jYls24lJttL3I7Kqprf5OvIizPa13ezFWbpFTn0CipVA.jpg",
       "price": 750.0,
       "low180": 750.0,
@@ -163,6 +163,52 @@
         2900.0,
         2809.0,
         750.0
+      ]
+    },
+    {
+      "id": "n11-madame-coco-emele-banyo-paspası",
+      "title": "Madame Coco Emele Banyo Paspası",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vDBN0KV",
+      "image": "https://cdn4.telesco.pe/file/bKqSRu_jUnG-_5_cRZuBv4MZBUtG8P8JtuOgHl5h6zFSo_YAYAfoSA11LbsU4YWstfTzva3UvuAtijIrofY1JqJ8ZW1heuXqZ6e98mDqWvqfeR14SPCSmnmAU-TQyJ-0CLCe96AM_SeUJIeZ1qqsT3PV68gfoQU-izVDFrESphk9i8fwRozRy4lP2qVxeT4O9DkDYeKgZ3bpPQo8oW2kVajPDPyrW-fSg4YOYxl8OTPmwj8F9s1FVYjuzbB8nSOrMbfYmF2avdCut3qjhpK4POy-I11dSEO6DlPsjUAU_18vs2lbshn5q42EfmpzYCV5ofauVGMJIK1N88qLSYYDsw.jpg",
+      "price": 258.0,
+      "low180": 258.0,
+      "avg180": 313.5,
+      "isLowest180": true,
+      "low60": 258.0,
+      "avg60": 313.5,
+      "daysTracked": 2,
+      "history180": [
+        369.0,
+        258.0
+      ],
+      "history60": [
+        369.0,
+        258.0
+      ]
+    },
+    {
+      "id": "amazon-stanley-iceflow-flip-straw-pipetli-termos",
+      "title": "Stanley IceFlow Flip Straw Pipetli Termos 0,47 L – Siyah",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/STANLEY-IceFlowTM-AerolightTM-Pipetli-Termos/dp/B0FQJXVT4M?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-00c5a23ae97289ec",
+      "image": "https://cdn4.telesco.pe/file/c55_IewmScnRaJ48s7SvDmZbe6ANtc1JS6Migf_-KlqhNnvqe2FDBwgZtc7_Aij94Lkduz0HtGuzNbCd9F2b8OnBM2HtfUadZ0t1NfGx65zlHhz2xsmyiIDxMZO3mGu9Y1iZaadrKwONRe9N5fUhpwaoHdrs8yh1oRfRFa_Jzh4J7ekHHuWI23DaMKJq7Lsf22iBruKJ3gd8ef7W7FL1zW6wMB6p1yP4_wwyxNMXvzR_hqXYvOwNQnIHAofBHXwe0Sqx8n7yNyfm9LqzUzMcEkEiXQTsKE3Sj7qNlJyatdm1iLOtXxLsoig_i4FVKAO49gXGNrU_EGX_Q190cNF-qg.jpg",
+      "price": 474.0,
+      "low180": 474.0,
+      "avg180": 1052.0,
+      "isLowest180": true,
+      "low60": 474.0,
+      "avg60": 1052.0,
+      "daysTracked": 3,
+      "history180": [
+        1341.0,
+        1341.0,
+        474.0
+      ],
+      "history60": [
+        1341.0,
+        1341.0,
+        474.0
       ]
     },
     {
@@ -188,27 +234,25 @@
       ]
     },
     {
-      "id": "amazon-stanley-iceflow-flip-straw-pipetli-termos",
-      "title": "Stanley IceFlow Flip Straw Pipetli Termos 0,47 L – Siyah",
+      "id": "amazon-belkin-taşınabilir-şarj-cihazı-20k-entegre",
+      "title": "Belkin Taşınabilir Şarj Cihazı, 20K Entegre Kablolu Taşınabilir Güç Kaynağı, 30 W Güç İlet",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/STANLEY-IceFlowTM-AerolightTM-Pipetli-Termos/dp/B0FQJXVT4M?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-7ea2a4d240350a77",
-      "image": "https://cdn4.telesco.pe/file/c55_IewmScnRaJ48s7SvDmZbe6ANtc1JS6Migf_-KlqhNnvqe2FDBwgZtc7_Aij94Lkduz0HtGuzNbCd9F2b8OnBM2HtfUadZ0t1NfGx65zlHhz2xsmyiIDxMZO3mGu9Y1iZaadrKwONRe9N5fUhpwaoHdrs8yh1oRfRFa_Jzh4J7ekHHuWI23DaMKJq7Lsf22iBruKJ3gd8ef7W7FL1zW6wMB6p1yP4_wwyxNMXvzR_hqXYvOwNQnIHAofBHXwe0Sqx8n7yNyfm9LqzUzMcEkEiXQTsKE3Sj7qNlJyatdm1iLOtXxLsoig_i4FVKAO49gXGNrU_EGX_Q190cNF-qg.jpg",
-      "price": 474.0,
-      "low180": 474.0,
-      "avg180": 1052.0,
+      "url": "https://www.amazon.com.tr/dp/B0F1DG562R?btn_type=ss&btn_ref=srctok-7ba2f82d37edd629&th=1",
+      "image": "https://cdn4.telesco.pe/file/J49SqguUhBrcBrLClmFtpupsHHQ8U-_7KAP8Yd0f6YPbeLaGT532mopkGO_EK3jbxjg4ba9HxoAHbe0tF5CYC5fhdVuBvxpLH5eM01yZBXbxw4ep8H5Dup3ABFMPENgEd1xp-jSZCWcd4Jlgxb3TCf0ew0svwz4M4cn220gVWb4LbzqmJmqebSFA18_4nEmVrTBw-lR4e_hKD1izRETjLrtzlzcFRL-O-0QOrq2kbCbo6KywZSiYmy6eEakNEwU1tWFxPInK5JHj6dRjbZwEnP3p27cAVmmhXwaCNDu1I3UqvV7kr8ByLQ8XQ8xVQw7k58U7dlNlAOLhqKUhKiLzFg.jpg",
+      "price": 1299.0,
+      "low180": 1299.0,
+      "avg180": 1909.0,
       "isLowest180": true,
-      "low60": 474.0,
-      "avg60": 1052.0,
-      "daysTracked": 3,
+      "low60": 1299.0,
+      "avg60": 1909.0,
+      "daysTracked": 2,
       "history180": [
-        1341.0,
-        1341.0,
-        474.0
+        2519.0,
+        1299.0
       ],
       "history60": [
-        1341.0,
-        1341.0,
-        474.0
+        2519.0,
+        1299.0
       ]
     },
     {
@@ -234,25 +278,25 @@
       ]
     },
     {
-      "id": "amazon-belkin-taşınabilir-şarj-cihazı-20k-entegre",
-      "title": "Belkin Taşınabilir Şarj Cihazı, 20K Entegre Kablolu Taşınabilir Güç Kaynağı, 30 W Güç İlet",
+      "id": "amazon-tp-link-archer-t3u-ac1300-mini",
+      "title": "TP-Link Archer T3U, AC1300 Mini Wireless MU-MIMO USB Adaptör",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0F1DG562R?btn_type=ss&btn_ref=srctok-7ba2f82d37edd629&th=1",
-      "image": "https://cdn4.telesco.pe/file/J49SqguUhBrcBrLClmFtpupsHHQ8U-_7KAP8Yd0f6YPbeLaGT532mopkGO_EK3jbxjg4ba9HxoAHbe0tF5CYC5fhdVuBvxpLH5eM01yZBXbxw4ep8H5Dup3ABFMPENgEd1xp-jSZCWcd4Jlgxb3TCf0ew0svwz4M4cn220gVWb4LbzqmJmqebSFA18_4nEmVrTBw-lR4e_hKD1izRETjLrtzlzcFRL-O-0QOrq2kbCbo6KywZSiYmy6eEakNEwU1tWFxPInK5JHj6dRjbZwEnP3p27cAVmmhXwaCNDu1I3UqvV7kr8ByLQ8XQ8xVQw7k58U7dlNlAOLhqKUhKiLzFg.jpg",
-      "price": 1299.0,
-      "low180": 1299.0,
-      "avg180": 1909.0,
+      "url": "https://www.amazon.com.tr/dp/B07M69276N?th=1&btn_type=ss&btn_ref=srctok-378ca337a7e9a3b9",
+      "image": "https://cdn4.telesco.pe/file/huAXIhwGsjtR-PRPqt62gxBKqHqnTvm-H73rfSBfDC9_l1s2htvU4SqiF_40IYQQSomUjUw7Ls7MVRtLjzo_XMDh8iojP0d6ZCZyPpBbENd2rzUWqxDgN9Bi2BJOsfzWaE0qe8MQCbY_6ik6qfCpwoQwXGwsIyzZdtEvV2UPNsmsWLmO_eZJGWnU73EuW-B2dIEZKDedQmGmrPvz22kapmaryZILP6pUvgc_aNPUL-PNm6YmHSuDgclFXb9TXbWuti1aL8cZ_qLli9BwUUg6lmcQWqMG-H5DtDUjRZ-oTGCanDzV5o3jzLQJCGor-mQf-u6muiijPreX0pxrR4YUHA.jpg",
+      "price": 559.0,
+      "low180": 559.0,
+      "avg180": 767.0,
       "isLowest180": true,
-      "low60": 1299.0,
-      "avg60": 1909.0,
+      "low60": 559.0,
+      "avg60": 767.0,
       "daysTracked": 2,
       "history180": [
-        2519.0,
-        1299.0
+        975.0,
+        559.0
       ],
       "history60": [
-        2519.0,
-        1299.0
+        975.0,
+        559.0
       ]
     },
     {
@@ -278,25 +322,25 @@
       ]
     },
     {
-      "id": "amazon-tp-link-archer-t3u-ac1300-mini",
-      "title": "TP-Link Archer T3U, AC1300 Mini Wireless MU-MIMO USB Adaptör",
+      "id": "amazon-songmics-8-bölmeli-saat-kutusu-masif",
+      "title": "1.699 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07M69276N?th=1&btn_type=ss&btn_ref=srctok-378ca337a7e9a3b9",
-      "image": "https://cdn4.telesco.pe/file/huAXIhwGsjtR-PRPqt62gxBKqHqnTvm-H73rfSBfDC9_l1s2htvU4SqiF_40IYQQSomUjUw7Ls7MVRtLjzo_XMDh8iojP0d6ZCZyPpBbENd2rzUWqxDgN9Bi2BJOsfzWaE0qe8MQCbY_6ik6qfCpwoQwXGwsIyzZdtEvV2UPNsmsWLmO_eZJGWnU73EuW-B2dIEZKDedQmGmrPvz22kapmaryZILP6pUvgc_aNPUL-PNm6YmHSuDgclFXb9TXbWuti1aL8cZ_qLli9BwUUg6lmcQWqMG-H5DtDUjRZ-oTGCanDzV5o3jzLQJCGor-mQf-u6muiijPreX0pxrR4YUHA.jpg",
-      "price": 559.0,
-      "low180": 559.0,
-      "avg180": 767.0,
+      "url": "https://www.amazon.com.tr/dp/B08B7QTG8X/ref=cm_sw_r_as_gl_apa_gl_i_dl_8TRVV4BPZQ2Z9EJ3PAMH?btn_type=ss&btn_ref=srctok-7a836a09d896af20",
+      "image": "https://cdn4.telesco.pe/file/EiAlXC7S4gvvUv9YvB0vSpD9hOPKFl1KCMEGJlZ2i1jUhcdlptsZCOP_wLgNfF58BEzYKSxbtznjsjoCSuJ_1HCXdlO139OqDFxZ6kmRKkfBgtbNSAcdcbn9SraHz75VVXxFwxcy7CiWzG6493mzAkhQxGnY0fzUB9WdXLqWxI8Feu6HE8CjXz0-rDIKZq1Zm8_fgez1FCcOgsR1gz6aw3jCiOvkE7aG-s8GW38pMes2xeo5xl50nBl0wD9UoUJJ_BEc4PoZOD81FwH23Z-_4wPqcZHiFW5jQDFse4QhibozhzyTwxRqkmhtyrN_qq0z0ViPTHuVfQXTRRu3xn-15Q.jpg",
+      "price": 1699.0,
+      "low180": 1699.0,
+      "avg180": 2209.0,
       "isLowest180": true,
-      "low60": 559.0,
-      "avg60": 767.0,
+      "low60": 1699.0,
+      "avg60": 2209.0,
       "daysTracked": 2,
       "history180": [
-        975.0,
-        559.0
+        2719.0,
+        1699.0
       ],
       "history60": [
-        975.0,
-        559.0
+        2719.0,
+        1699.0
       ]
     },
     {
@@ -322,25 +366,25 @@
       ]
     },
     {
-      "id": "amazon-songmics-8-bölmeli-saat-kutusu-masif",
-      "title": "1.699 TL (",
+      "id": "amazon-old-spice-bearglove-erkek-duş-jeli",
+      "title": "Old Spice Bearglove Erkek Duş Jeli ve Şampuan 1000 Ml XL Büyük Boy",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B08B7QTG8X/ref=cm_sw_r_as_gl_apa_gl_i_dl_8TRVV4BPZQ2Z9EJ3PAMH?btn_type=ss&btn_ref=srctok-7a836a09d896af20",
-      "image": "https://cdn4.telesco.pe/file/EiAlXC7S4gvvUv9YvB0vSpD9hOPKFl1KCMEGJlZ2i1jUhcdlptsZCOP_wLgNfF58BEzYKSxbtznjsjoCSuJ_1HCXdlO139OqDFxZ6kmRKkfBgtbNSAcdcbn9SraHz75VVXxFwxcy7CiWzG6493mzAkhQxGnY0fzUB9WdXLqWxI8Feu6HE8CjXz0-rDIKZq1Zm8_fgez1FCcOgsR1gz6aw3jCiOvkE7aG-s8GW38pMes2xeo5xl50nBl0wD9UoUJJ_BEc4PoZOD81FwH23Z-_4wPqcZHiFW5jQDFse4QhibozhzyTwxRqkmhtyrN_qq0z0ViPTHuVfQXTRRu3xn-15Q.jpg",
-      "price": 1699.0,
-      "low180": 1699.0,
-      "avg180": 2209.0,
+      "url": "https://www.amazon.com.tr/dp/B0DW96BZTC?btn_type=ss&btn_ref=srctok-116649b795a6b202&th=1",
+      "image": "https://cdn4.telesco.pe/file/t9mzONmRtEtpRJAAcVzXFBDBvsryloSfrvShXoMyq8jbbjYhkL7heN1PNa9PJstgiSZFaaZkrurUDxCsSB_NXssPQyIH5K4PTl21AVQR62VDH-SFfrlM5FW3l2VwDugFLLBnVRcjoIUJk8eYfBouBmLYWim_WM_aZZhOcWpEcRtUb--CPuVQ0fkx18PUfw-vG4lI7fusUPH327-h2m5XD_GmA87OcZwdbIZaeWqRPbdtHEKKoNUo3usrl8eoylGCNXzsCkrtTRL6306TOaFoLMsS1hPN4u192Lkrym0xYYa8ksPEUZd6mcRaWSXhcl4IL2vdbdZFldSZbRyNDvabHg.jpg",
+      "price": 305.0,
+      "low180": 305.0,
+      "avg180": 392.0,
       "isLowest180": true,
-      "low60": 1699.0,
-      "avg60": 2209.0,
+      "low60": 305.0,
+      "avg60": 392.0,
       "daysTracked": 2,
       "history180": [
-        2719.0,
-        1699.0
+        479.0,
+        305.0
       ],
       "history60": [
-        2719.0,
-        1699.0
+        479.0,
+        305.0
       ]
     },
     {
@@ -368,50 +412,6 @@
       ]
     },
     {
-      "id": "amazon-old-spice-bearglove-erkek-duş-jeli",
-      "title": "Old Spice Bearglove Erkek Duş Jeli ve Şampuan 1000 Ml XL Büyük Boy",
-      "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DW96BZTC?btn_type=ss&btn_ref=srctok-116649b795a6b202&th=1",
-      "image": "https://cdn4.telesco.pe/file/t9mzONmRtEtpRJAAcVzXFBDBvsryloSfrvShXoMyq8jbbjYhkL7heN1PNa9PJstgiSZFaaZkrurUDxCsSB_NXssPQyIH5K4PTl21AVQR62VDH-SFfrlM5FW3l2VwDugFLLBnVRcjoIUJk8eYfBouBmLYWim_WM_aZZhOcWpEcRtUb--CPuVQ0fkx18PUfw-vG4lI7fusUPH327-h2m5XD_GmA87OcZwdbIZaeWqRPbdtHEKKoNUo3usrl8eoylGCNXzsCkrtTRL6306TOaFoLMsS1hPN4u192Lkrym0xYYa8ksPEUZd6mcRaWSXhcl4IL2vdbdZFldSZbRyNDvabHg.jpg",
-      "price": 305.0,
-      "low180": 305.0,
-      "avg180": 392.0,
-      "isLowest180": true,
-      "low60": 305.0,
-      "avg60": 392.0,
-      "daysTracked": 2,
-      "history180": [
-        479.0,
-        305.0
-      ],
-      "history60": [
-        479.0,
-        305.0
-      ]
-    },
-    {
-      "id": "n11-züber-nutzilla-kakaolu-fındık-kreması-315g",
-      "title": "Züber Nutzilla Kakaolu Fındık Kreması 315g x 3 Adet",
-      "store": "n11",
-      "url": "https://sl.n11.com/n/vDdUZys",
-      "image": "https://cdn4.telesco.pe/file/WyEsNpXWpjgeMwmpDj7eBn6CbiIP7hm8LOvRqima3cVQxqFyAyvxlFLio6bUQm_EPYzB8Pq3uqYVGFSwGdpP1f3PCO1V0XMwV9ZHI24lV4MGdZ2rVOBBes7oau27zOIuXzjWHepQlIf5gnB5LXQl7OI6Hy6MKxtlHwh0eep6BfZ_DOkKGFGBCGPkXJ5xxfKEIQQZBJEjZEkweiEt4ycLdfWa1HGBrCfq-TKbEOez0pTDrNHs8D-QuoxklPAUjSdGHMs1yrgjFJxZtbwy0v43AqIANa8MWf_XWzCi65cGjb31ILLP_5bEpWMV5TYmNVHGJpOl56_dd_mLTzzTssdXxg.jpg",
-      "price": 788.0,
-      "low180": 788.0,
-      "avg180": 858.0,
-      "isLowest180": true,
-      "low60": 788.0,
-      "avg60": 858.0,
-      "daysTracked": 2,
-      "history180": [
-        928.0,
-        788.0
-      ],
-      "history60": [
-        928.0,
-        788.0
-      ]
-    },
-    {
       "id": "amazon-adıdas-terrex-rockadia-m-erkek-outdoor",
       "title": "Adıdas TERREX ROCKADIA M Erkek Outdoor Ayakkabısı KJ0410",
       "store": "Amazon",
@@ -434,25 +434,25 @@
       ]
     },
     {
-      "id": "n11-xiaomi-robot-vacuum-h50-robot-süpürge",
-      "title": "Xiaomi Robot Vacuum H50 Robot Süpürge",
+      "id": "n11-züber-nutzilla-kakaolu-fındık-kreması-315g",
+      "title": "Züber Nutzilla Kakaolu Fındık Kreması 315g x 3 Adet",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vE4VgVT",
-      "image": "https://cdn4.telesco.pe/file/tIXjnHV5ikOi2j6dfjg3LGGcIJa12MpffrPJ_K_w07UqpuP55ms8R47js7JX3kTDPavnxBocq8-q_E1COwjJ2daKU43kXJefkZpEjBLpZhnqbip2kZbUu7zA2oBikzllJHBKsmHcnOiPlZBecEsX7lNJRjWSpQDsZsKZLbZDG5H_FpFzzK_2jDqipfwelXw_9Q5MKihkjfnCIA0ziKptewAOKU4oDHcG_I3IuX8VjqczFo2vAviXEBJsGnLkg2Pf-2FVJBRvDVD0vIVKtAnRvfVX4mM3sA-N6CM8_-v7jnzDNOEtB4NebiAbEz2lZrOcbWzaSnm3L_fYbXQiz57HiQ.jpg",
-      "price": 18499.0,
-      "low180": 18499.0,
-      "avg180": 19249.0,
+      "url": "https://sl.n11.com/n/vDdUZys",
+      "image": "https://cdn4.telesco.pe/file/WyEsNpXWpjgeMwmpDj7eBn6CbiIP7hm8LOvRqima3cVQxqFyAyvxlFLio6bUQm_EPYzB8Pq3uqYVGFSwGdpP1f3PCO1V0XMwV9ZHI24lV4MGdZ2rVOBBes7oau27zOIuXzjWHepQlIf5gnB5LXQl7OI6Hy6MKxtlHwh0eep6BfZ_DOkKGFGBCGPkXJ5xxfKEIQQZBJEjZEkweiEt4ycLdfWa1HGBrCfq-TKbEOez0pTDrNHs8D-QuoxklPAUjSdGHMs1yrgjFJxZtbwy0v43AqIANa8MWf_XWzCi65cGjb31ILLP_5bEpWMV5TYmNVHGJpOl56_dd_mLTzzTssdXxg.jpg",
+      "price": 788.0,
+      "low180": 788.0,
+      "avg180": 858.0,
       "isLowest180": true,
-      "low60": 18499.0,
-      "avg60": 19249.0,
+      "low60": 788.0,
+      "avg60": 858.0,
       "daysTracked": 2,
       "history180": [
-        19999.0,
-        18499.0
+        928.0,
+        788.0
       ],
       "history60": [
-        19999.0,
-        18499.0
+        928.0,
+        788.0
       ]
     },
     {
@@ -480,25 +480,25 @@
       ]
     },
     {
-      "id": "n11-dyson-v15s-detect-submarine-islak-kuru",
-      "title": "Dyson V15S Detect Submarine Islak/kuru Kablosuz Süpürge",
+      "id": "n11-xiaomi-robot-vacuum-h50-robot-süpürge",
+      "title": "Xiaomi Robot Vacuum H50 Robot Süpürge",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vEqX91V",
-      "image": "https://cdn4.telesco.pe/file/TNy3hEXnN2Fs4S3ibzGLk45Y4WblrgoVvEOWLhuzyJZ9syBT6ZCWmnL7BovzejUuk5eLD3X5h0QdAy4PgSdeNmXB6WHpZUe3KPVsNdF_hdujLzo0nK1Y4iQFdaV2Qs0ZDPRg1ozB4mEBNpfBtvt-MGP8TQ7GnAOl27QXThLwoFDHG7OJIqCD_j6tAOJbfcTSFPYxkRDp97vI5SOrxhv_mAVYfrGZ0XJcZ8sA9M1DPhk7XN8OED5L3uMD5bLMfzEFLmvL0vc-AA0YoieKbV2yAXO60CtxxAquREkfXH9ecHNGDtubwRN2iZdOzpqvz9dIB-XE3s8zKUUVT6J0td8qeg.jpg",
-      "price": 29349.0,
-      "low180": 29349.0,
-      "avg180": 29499.0,
+      "url": "https://sl.n11.com/n/vE4VgVT",
+      "image": "https://cdn4.telesco.pe/file/tIXjnHV5ikOi2j6dfjg3LGGcIJa12MpffrPJ_K_w07UqpuP55ms8R47js7JX3kTDPavnxBocq8-q_E1COwjJ2daKU43kXJefkZpEjBLpZhnqbip2kZbUu7zA2oBikzllJHBKsmHcnOiPlZBecEsX7lNJRjWSpQDsZsKZLbZDG5H_FpFzzK_2jDqipfwelXw_9Q5MKihkjfnCIA0ziKptewAOKU4oDHcG_I3IuX8VjqczFo2vAviXEBJsGnLkg2Pf-2FVJBRvDVD0vIVKtAnRvfVX4mM3sA-N6CM8_-v7jnzDNOEtB4NebiAbEz2lZrOcbWzaSnm3L_fYbXQiz57HiQ.jpg",
+      "price": 18499.0,
+      "low180": 18499.0,
+      "avg180": 19249.0,
       "isLowest180": true,
-      "low60": 29349.0,
-      "avg60": 29499.0,
+      "low60": 18499.0,
+      "avg60": 19249.0,
       "daysTracked": 2,
       "history180": [
-        29649.0,
-        29349.0
+        19999.0,
+        18499.0
       ],
       "history60": [
-        29649.0,
-        29349.0
+        19999.0,
+        18499.0
       ]
     },
     {
@@ -524,25 +524,25 @@
       ]
     },
     {
-      "id": "n11-99899",
-      "title": "99899₺ (",
+      "id": "n11-dyson-v15s-detect-submarine-islak-kuru",
+      "title": "Dyson V15S Detect Submarine Islak/kuru Kablosuz Süpürge",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDMQccD",
-      "image": "",
-      "price": 99899.0,
-      "low180": 99899.0,
-      "avg180": 99899.0,
+      "url": "https://sl.n11.com/n/vEqX91V",
+      "image": "https://cdn4.telesco.pe/file/TNy3hEXnN2Fs4S3ibzGLk45Y4WblrgoVvEOWLhuzyJZ9syBT6ZCWmnL7BovzejUuk5eLD3X5h0QdAy4PgSdeNmXB6WHpZUe3KPVsNdF_hdujLzo0nK1Y4iQFdaV2Qs0ZDPRg1ozB4mEBNpfBtvt-MGP8TQ7GnAOl27QXThLwoFDHG7OJIqCD_j6tAOJbfcTSFPYxkRDp97vI5SOrxhv_mAVYfrGZ0XJcZ8sA9M1DPhk7XN8OED5L3uMD5bLMfzEFLmvL0vc-AA0YoieKbV2yAXO60CtxxAquREkfXH9ecHNGDtubwRN2iZdOzpqvz9dIB-XE3s8zKUUVT6J0td8qeg.jpg",
+      "price": 29349.0,
+      "low180": 29349.0,
+      "avg180": 29499.0,
       "isLowest180": true,
-      "low60": 99899.0,
-      "avg60": 99899.0,
+      "low60": 29349.0,
+      "avg60": 29499.0,
       "daysTracked": 2,
       "history180": [
-        99899.0,
-        99899.0
+        29649.0,
+        29349.0
       ],
       "history60": [
-        99899.0,
-        99899.0
+        29649.0,
+        29349.0
       ]
     },
     {
@@ -568,25 +568,25 @@
       ]
     },
     {
-      "id": "n11-64999",
-      "title": "64999₺ (",
+      "id": "n11-99899",
+      "title": "99899₺ (",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDMRKS6",
+      "url": "https://sl.n11.com/n/vDMQccD",
       "image": "",
-      "price": 64999.0,
-      "low180": 64999.0,
-      "avg180": 64999.0,
+      "price": 99899.0,
+      "low180": 99899.0,
+      "avg180": 99899.0,
       "isLowest180": true,
-      "low60": 64999.0,
-      "avg60": 64999.0,
+      "low60": 99899.0,
+      "avg60": 99899.0,
       "daysTracked": 2,
       "history180": [
-        64999.0,
-        64999.0
+        99899.0,
+        99899.0
       ],
       "history60": [
-        64999.0,
-        64999.0
+        99899.0,
+        99899.0
       ]
     },
     {
@@ -612,27 +612,25 @@
       ]
     },
     {
-      "id": "n11-78399",
-      "title": "78399₺ (",
+      "id": "n11-64999",
+      "title": "64999₺ (",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDAy19a",
-      "image": "https://cdn4.telesco.pe/file/Vg4mWHbDo1yds4n6qJFSZfe2FG6J7Fcg9i_Gr8FuujxfSWpUc_eQQ75XhS2NpuVKy3InmVXm7f_k-vKRTyb2E9_GISdyazKJR6mdFojBlut2LfnIXf14SJVm2HjKORqF9VUEpQ_1e7tkpJZcPKtjwSRimF51StxsFI7YXDa3A8EMAYhSlRUV07PWxxkzwdOLhu5lJwzTdNqCoCSNMjftPp_1Y81Wmg4e9EhBrGjI52xRIXmhgK9GQusz1ziTc7R0g_eIjImAXoHOdLU6dbn_88jaxFzQhZJxF_mz9SRIX9vn-VxMYAzej3qmfguX5g-GQFo6qlxTmzPksVwjwvMiNQ.jpg",
-      "price": 78399.0,
-      "low180": 78399.0,
-      "avg180": 78399.0,
+      "url": "https://sl.n11.com/n/vDMRKS6",
+      "image": "",
+      "price": 64999.0,
+      "low180": 64999.0,
+      "avg180": 64999.0,
       "isLowest180": true,
-      "low60": 78399.0,
-      "avg60": 78399.0,
-      "daysTracked": 3,
+      "low60": 64999.0,
+      "avg60": 64999.0,
+      "daysTracked": 2,
       "history180": [
-        78399.0,
-        78399.0,
-        78399.0
+        64999.0,
+        64999.0
       ],
       "history60": [
-        78399.0,
-        78399.0,
-        78399.0
+        64999.0,
+        64999.0
       ]
     },
     {
@@ -658,25 +656,27 @@
       ]
     },
     {
-      "id": "n11-97999-asus-tuf-gaming-a16-fa608up",
-      "title": "97999₺ Asus Tuf Gaming A16 FA608UP-RV199 AMD Ryzen 7 260 (8C/16T 5,1GHz 16MB L3 cache) RTX",
+      "id": "n11-78399",
+      "title": "78399₺ (",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDAymdw",
-      "image": "",
-      "price": 97999.0,
-      "low180": 97999.0,
-      "avg180": 97999.0,
+      "url": "https://sl.n11.com/n/vDAy19a",
+      "image": "https://cdn4.telesco.pe/file/Vg4mWHbDo1yds4n6qJFSZfe2FG6J7Fcg9i_Gr8FuujxfSWpUc_eQQ75XhS2NpuVKy3InmVXm7f_k-vKRTyb2E9_GISdyazKJR6mdFojBlut2LfnIXf14SJVm2HjKORqF9VUEpQ_1e7tkpJZcPKtjwSRimF51StxsFI7YXDa3A8EMAYhSlRUV07PWxxkzwdOLhu5lJwzTdNqCoCSNMjftPp_1Y81Wmg4e9EhBrGjI52xRIXmhgK9GQusz1ziTc7R0g_eIjImAXoHOdLU6dbn_88jaxFzQhZJxF_mz9SRIX9vn-VxMYAzej3qmfguX5g-GQFo6qlxTmzPksVwjwvMiNQ.jpg",
+      "price": 78399.0,
+      "low180": 78399.0,
+      "avg180": 78399.0,
       "isLowest180": true,
-      "low60": 97999.0,
-      "avg60": 97999.0,
-      "daysTracked": 2,
+      "low60": 78399.0,
+      "avg60": 78399.0,
+      "daysTracked": 3,
       "history180": [
-        97999.0,
-        97999.0
+        78399.0,
+        78399.0,
+        78399.0
       ],
       "history60": [
-        97999.0,
-        97999.0
+        78399.0,
+        78399.0,
+        78399.0
       ]
     },
     {
@@ -706,27 +706,25 @@
       ]
     },
     {
-      "id": "n11-165999-asus-rog-strix-g16-g614pr",
-      "title": "165999₺ Asus ROG Strix G16 G614PR-RV052 AMD Ryzen 9 8940HX (16C/32T, 5.3GHz’e kadar, 64MB",
+      "id": "n11-97999-asus-tuf-gaming-a16-fa608up",
+      "title": "97999₺ Asus Tuf Gaming A16 FA608UP-RV199 AMD Ryzen 7 260 (8C/16T 5,1GHz 16MB L3 cache) RTX",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDAyE9C",
+      "url": "https://sl.n11.com/n/vDAymdw",
       "image": "",
-      "price": 2200.0,
-      "low180": 2200.0,
-      "avg180": 2200.0,
+      "price": 97999.0,
+      "low180": 97999.0,
+      "avg180": 97999.0,
       "isLowest180": true,
-      "low60": 2200.0,
-      "avg60": 2200.0,
-      "daysTracked": 3,
+      "low60": 97999.0,
+      "avg60": 97999.0,
+      "daysTracked": 2,
       "history180": [
-        2200.0,
-        2200.0,
-        2200.0
+        97999.0,
+        97999.0
       ],
       "history60": [
-        2200.0,
-        2200.0,
-        2200.0
+        97999.0,
+        97999.0
       ]
     },
     {
@@ -752,6 +750,52 @@
       ]
     },
     {
+      "id": "n11-165999-asus-rog-strix-g16-g614pr",
+      "title": "165999₺ Asus ROG Strix G16 G614PR-RV052 AMD Ryzen 9 8940HX (16C/32T, 5.3GHz’e kadar, 64MB",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vDAyE9C",
+      "image": "",
+      "price": 2200.0,
+      "low180": 2200.0,
+      "avg180": 2200.0,
+      "isLowest180": true,
+      "low60": 2200.0,
+      "avg60": 2200.0,
+      "daysTracked": 3,
+      "history180": [
+        2200.0,
+        2200.0,
+        2200.0
+      ],
+      "history60": [
+        2200.0,
+        2200.0,
+        2200.0
+      ]
+    },
+    {
+      "id": "amazon-philips-600-serisi-ac0651-10-hava",
+      "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?btn_type=ss&btn_ref=srctok-155f49ce18f4662f&th=1",
+      "image": "https://cdn4.telesco.pe/file/aZeOBvayduRtWzzBJuwWgtYMwCGoPHnStGCI_0h9PB3pQ9xHbkueg8U9Uv0TUfMuBawL22jWYWitRjpm2Fk8DIzj9O_g6fHD3is_TE_h12BKPL6igP_3yWuq_38RPtJMOfcg-wU29zmuguO_tF95lds2WwLcJgjgrI1-Vbuoj5ot_KlC9BfaYwM84BfK35mG9bEsfaYP2hk_SUApy3lYqkQFtB8Zp-XhqI33BzKhUgjj9aUvClAXPQO3oSiUKHhiS0ho51f_1NtmzSo8-ae2wVZVITybH9coIrfnPTXsCkbG77i-XVMQYwhYvEuqwqO8IPiGJ5M3oDC4-6tbHmNUAg.jpg",
+      "price": 4799.0,
+      "low180": 4799.0,
+      "avg180": 5549.0,
+      "isLowest180": true,
+      "low60": 4799.0,
+      "avg60": 5549.0,
+      "daysTracked": 2,
+      "history180": [
+        6299.0,
+        4799.0
+      ],
+      "history60": [
+        6299.0,
+        4799.0
+      ]
+    },
+    {
       "id": "n11-ctv-günün-laptop-önerileri-9-aralık",
       "title": "CTV Günün Laptop Önerileri (9 Aralık 2026 - Dolar : 51,05₺)",
       "store": "n11",
@@ -774,25 +818,25 @@
       ]
     },
     {
-      "id": "amazon-philips-600-serisi-ac0651-10-hava",
-      "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
+      "id": "amazon-oral-b-şarjlı-elektrikli-diş-fırçası",
+      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Siyah Koruma ve Temizlik",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?btn_type=ss&btn_ref=srctok-0b0b2ce1f0005e85&th=1",
-      "image": "https://cdn4.telesco.pe/file/aZeOBvayduRtWzzBJuwWgtYMwCGoPHnStGCI_0h9PB3pQ9xHbkueg8U9Uv0TUfMuBawL22jWYWitRjpm2Fk8DIzj9O_g6fHD3is_TE_h12BKPL6igP_3yWuq_38RPtJMOfcg-wU29zmuguO_tF95lds2WwLcJgjgrI1-Vbuoj5ot_KlC9BfaYwM84BfK35mG9bEsfaYP2hk_SUApy3lYqkQFtB8Zp-XhqI33BzKhUgjj9aUvClAXPQO3oSiUKHhiS0ho51f_1NtmzSo8-ae2wVZVITybH9coIrfnPTXsCkbG77i-XVMQYwhYvEuqwqO8IPiGJ5M3oDC4-6tbHmNUAg.jpg",
-      "price": 4799.0,
-      "low180": 4799.0,
-      "avg180": 5549.0,
+      "url": "https://www.amazon.com.tr/gp/product/B0B51CWCN7?smid=A1UNQM1SR2CHM&th=1&btn_type=ss&btn_ref=srctok-30117989e8cb0d67",
+      "image": "https://cdn4.telesco.pe/file/EqC3F0ggVxyM35Y3nVDFES46nHkXoicG0tG4usA4kP-Fs_c1r5gz2gJhETuKOUDDqXmAJVoox6t20jD3XCK2kD7e_IMDvXcNnMoXNvR33OcczuVbQ1W5jZBIbTsnkGCUmCmgGj3Jf5jr6V2WD5IPR7XmkhV1tlIXTz7YtuxgxMtOKansE7HFELFXgrIpYno19vM7BQfOVXJ3EZXM72s3ATAOmOIxQ5tymgwTkT-2NlSnO0V0x18lLk3NFnLmVsBtuL6IJ_Kxl9MPGi4S5huG1yE6mzRVFJbvMoNkQbWbbBQBhTv8UOL3OqI1bwU2CpZkr3Lza9cRvNJUokzmjlC7-Q.jpg",
+      "price": 961.0,
+      "low180": 961.0,
+      "avg180": 1111.0,
       "isLowest180": true,
-      "low60": 4799.0,
-      "avg60": 5549.0,
+      "low60": 961.0,
+      "avg60": 1111.0,
       "daysTracked": 2,
       "history180": [
-        6299.0,
-        4799.0
+        1261.0,
+        961.0
       ],
       "history60": [
-        6299.0,
-        4799.0
+        1261.0,
+        961.0
       ]
     },
     {
@@ -817,50 +861,6 @@
         117999.0,
         117999.0,
         117999.0
-      ]
-    },
-    {
-      "id": "amazon-oral-b-şarjlı-elektrikli-diş-fırçası",
-      "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Siyah Koruma ve Temizlik",
-      "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0B51CWCN7/ref=cm_sw_r_as_gl_api_gl_i_2FXJQ6P042F2JA5788Z4?btn_type=ss&btn_ref=srctok-71848f1df01d77d2",
-      "image": "https://cdn4.telesco.pe/file/LsoldXUT5_fRK8owv3biK0yIIrdjWSa-R2PTX4cOibLlG-h-KibG8dOyXVKEusw1-IK-WZ3N4XcAfWyrGpxXl6prh3nRKqsvvmxu9bH_bq5cOGCTkPGS51FtwMbOgpOg2gOAk8jqss8Mw-j-VrQg0soZ9Roybp0Qj1ZkPptNN_mFdUoNLdfsJLYEJ5Dl8prukcIOvcrdBmhGf_GjkGDekMvxhmoranBoIXF7W9ofBFXGkT6u1jtEIZtCSvRsL-mRGB3j6CLOsEYjPPiwCi7Kxc6DUKfrop73ceXy1hrbLtRhYxnkHILg7REFK15m3Un_eeBcbq6xbkNnI7m1TDLSig.jpg",
-      "price": 961.0,
-      "low180": 961.0,
-      "avg180": 1111.0,
-      "isLowest180": true,
-      "low60": 961.0,
-      "avg60": 1111.0,
-      "daysTracked": 2,
-      "history180": [
-        1261.0,
-        961.0
-      ],
-      "history60": [
-        1261.0,
-        961.0
-      ]
-    },
-    {
-      "id": "n11-my-story-lastikli-çarşaflı-çift-kişilik",
-      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim Takımı",
-      "store": "n11",
-      "url": "https://sl.n11.com/n/vE3sUhV",
-      "image": "https://cdn4.telesco.pe/file/iwrdxCwz0NVvaZSPLSLy_1hcYE2sztrCeyTEmFwmyo97UkUDndHVPZTq8b-iza54Egs2sJhDPeush-igYu-jO4bCbOi3C6DhcPBGlXB8c9q8zcUoD8oxkb_2y8o5dLyuMQCdk0sPeYo03dwGe3fuWpow5x3qZGvV3EPP--8MigjW7o27VhDti1huFqrFV5UfPhl1WuhhWP8TqSqwM3y0Y59HRLBlgFT5Y-PmmdT4zFqX7XZPu1UvnAf0a0BJjhbyvp02agUY9Sg6XSEZABzTO9Gm8GGKsgMqge_iAGelqRmEk7uB7fyjlsYGzqg_V0c8VRSNbXL0s6_ZXUCkpaTgKA.jpg",
-      "price": 397.0,
-      "low180": 397.0,
-      "avg180": 397.0,
-      "isLowest180": true,
-      "low60": 397.0,
-      "avg60": 397.0,
-      "daysTracked": 2,
-      "history180": [
-        397.0,
-        397.0
-      ],
-      "history60": [
-        397.0,
-        397.0
       ]
     },
     {
@@ -890,25 +890,25 @@
       ]
     },
     {
-      "id": "n11-dyson-v8-cyclone-kablosuz-dikey-şarjlı",
-      "title": "Dyson V8 Cyclone Kablosuz Dikey Şarjlı Süpürge",
+      "id": "n11-my-story-lastikli-çarşaflı-çift-kişilik",
+      "title": "My Story Lastikli Çarşaflı Çift Kişilik Nevresim Takımı",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDZ4hyT",
-      "image": "https://cdn4.telesco.pe/file/S5qg8lNrWioYlPyRLnOCTY-7lACnGPsQsMikriZ3jFrHFze6z9o5dZWxhXv9A1ySWgLbaBGM-wNuNoJ1qMj7qTZO_qox_ytFVSM0BFteI9CF5dTtJZvuiKMlqrCBXeRvCYHYQLfdjWSqkzSaQEN4Phi0iAeBokmeJcOwzE1OUE4fm2RV0Vq9SwHHDX07wTGN38zoK5-iRPp2w1IE-ELQcGibYygINtzR2uUR11zTdLvGtYcxGI67gOqglhOz4QvIP9JjmhBfNBHN_w59oyKJ4o7euhQYOw0DErSN2YXSzGU2LQZAZCs0rVB0pmshkebWkJxvvk1-PjG55klFsZPylQ.jpg",
-      "price": 13599.0,
-      "low180": 13599.0,
-      "avg180": 13599.0,
+      "url": "https://sl.n11.com/n/vE3sUhV",
+      "image": "https://cdn4.telesco.pe/file/iwrdxCwz0NVvaZSPLSLy_1hcYE2sztrCeyTEmFwmyo97UkUDndHVPZTq8b-iza54Egs2sJhDPeush-igYu-jO4bCbOi3C6DhcPBGlXB8c9q8zcUoD8oxkb_2y8o5dLyuMQCdk0sPeYo03dwGe3fuWpow5x3qZGvV3EPP--8MigjW7o27VhDti1huFqrFV5UfPhl1WuhhWP8TqSqwM3y0Y59HRLBlgFT5Y-PmmdT4zFqX7XZPu1UvnAf0a0BJjhbyvp02agUY9Sg6XSEZABzTO9Gm8GGKsgMqge_iAGelqRmEk7uB7fyjlsYGzqg_V0c8VRSNbXL0s6_ZXUCkpaTgKA.jpg",
+      "price": 397.0,
+      "low180": 397.0,
+      "avg180": 397.0,
       "isLowest180": true,
-      "low60": 13599.0,
-      "avg60": 13599.0,
+      "low60": 397.0,
+      "avg60": 397.0,
       "daysTracked": 2,
       "history180": [
-        13599.0,
-        13599.0
+        397.0,
+        397.0
       ],
       "history60": [
-        13599.0,
-        13599.0
+        397.0,
+        397.0
       ]
     },
     {
@@ -936,25 +936,25 @@
       ]
     },
     {
-      "id": "n11-citycoco-x350-pro-elektrikli-scooter",
-      "title": "Citycoco X350 Pro Elektrikli Scooter",
+      "id": "n11-dyson-v8-cyclone-kablosuz-dikey-şarjlı",
+      "title": "Dyson V8 Cyclone Kablosuz Dikey Şarjlı Süpürge",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vDSMDmt",
-      "image": "https://cdn4.telesco.pe/file/V9cABOQe9d8A505sDO2LzeXq88SQZ_6-wsW8D9X_DLfqw4qZCvVcq1DMcyU5Sp1z0ysDvrwVg123-mlav-5E3af2Rx-suNRAo5HqTsgi3aRflGeI8QVe1Vf79sFi6dYyMr5EJHFRCI4qWuSYzIVNIOpiT6YwBeuWRyhH1AZ38RkAzdY8B_JaseI0-h6prxpkQxk2ye69t3HViRgbwxfGDeLO9opsFmYrNRedDfoFfWym6iHt55d77O2Dx_1UNE2B0PwzYZcEOMxDiprGDNBqp0FZDR2bbQA3vKE0w9ArVktNnyrVP3GrbwYPFOwd8wf3ilT2uAxd4aYWuRkzrRm8yg.jpg",
-      "price": 13199.0,
-      "low180": 13199.0,
-      "avg180": 13199.0,
+      "url": "https://sl.n11.com/n/vDZ4hyT",
+      "image": "https://cdn4.telesco.pe/file/S5qg8lNrWioYlPyRLnOCTY-7lACnGPsQsMikriZ3jFrHFze6z9o5dZWxhXv9A1ySWgLbaBGM-wNuNoJ1qMj7qTZO_qox_ytFVSM0BFteI9CF5dTtJZvuiKMlqrCBXeRvCYHYQLfdjWSqkzSaQEN4Phi0iAeBokmeJcOwzE1OUE4fm2RV0Vq9SwHHDX07wTGN38zoK5-iRPp2w1IE-ELQcGibYygINtzR2uUR11zTdLvGtYcxGI67gOqglhOz4QvIP9JjmhBfNBHN_w59oyKJ4o7euhQYOw0DErSN2YXSzGU2LQZAZCs0rVB0pmshkebWkJxvvk1-PjG55klFsZPylQ.jpg",
+      "price": 13599.0,
+      "low180": 13599.0,
+      "avg180": 13599.0,
       "isLowest180": true,
-      "low60": 13199.0,
-      "avg60": 13199.0,
+      "low60": 13599.0,
+      "avg60": 13599.0,
       "daysTracked": 2,
       "history180": [
-        13199.0,
-        13199.0
+        13599.0,
+        13599.0
       ],
       "history60": [
-        13199.0,
-        13199.0
+        13599.0,
+        13599.0
       ]
     },
     {
@@ -980,25 +980,25 @@
       ]
     },
     {
-      "id": "n11-dawreek-darbeli-vidalama-st24-2-bataryalı",
-      "title": "Dawreek Darbeli Vidalama St24 (2 Bataryalı)",
+      "id": "n11-citycoco-x350-pro-elektrikli-scooter",
+      "title": "Citycoco X350 Pro Elektrikli Scooter",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vE66jvj",
-      "image": "https://cdn4.telesco.pe/file/aB0LrRH4GNZRENgaOVkpoc86UdY1rQrmjOXhT3EfozRUAH73NnHBltdalpBNhv0aBIeC0pSzW83x4aWi76y3V-Vc7OGh_sNLln3wK9dHdQffmfBX6x3m_36E_rMhaNG1iUZgj3b8-R0R0Ss8SK-pFtiImW1q1eKbz6SC3g2MDeWg0B_ZNPzYKndWK-Br6IAFPN53hwtt5-wnBPu0ZT34JX8mQolnX3Df787d8VxCmN9hRiqDqa031f7Ce3TbIFYF0GkLcOKP2_7opFXH48s3SWPNSHzlhLVwSxHelzA5Hj4a6pn_B6ewkGdxN9KkqMaCZDf2IQeEWMVxgFJRwsFggA.jpg",
-      "price": 789.0,
-      "low180": 789.0,
-      "avg180": 789.0,
+      "url": "https://sl.n11.com/n/vDSMDmt",
+      "image": "https://cdn4.telesco.pe/file/V9cABOQe9d8A505sDO2LzeXq88SQZ_6-wsW8D9X_DLfqw4qZCvVcq1DMcyU5Sp1z0ysDvrwVg123-mlav-5E3af2Rx-suNRAo5HqTsgi3aRflGeI8QVe1Vf79sFi6dYyMr5EJHFRCI4qWuSYzIVNIOpiT6YwBeuWRyhH1AZ38RkAzdY8B_JaseI0-h6prxpkQxk2ye69t3HViRgbwxfGDeLO9opsFmYrNRedDfoFfWym6iHt55d77O2Dx_1UNE2B0PwzYZcEOMxDiprGDNBqp0FZDR2bbQA3vKE0w9ArVktNnyrVP3GrbwYPFOwd8wf3ilT2uAxd4aYWuRkzrRm8yg.jpg",
+      "price": 13199.0,
+      "low180": 13199.0,
+      "avg180": 13199.0,
       "isLowest180": true,
-      "low60": 789.0,
-      "avg60": 789.0,
+      "low60": 13199.0,
+      "avg60": 13199.0,
       "daysTracked": 2,
       "history180": [
-        789.0,
-        789.0
+        13199.0,
+        13199.0
       ],
       "history60": [
-        789.0,
-        789.0
+        13199.0,
+        13199.0
       ]
     },
     {
@@ -1024,25 +1024,25 @@
       ]
     },
     {
-      "id": "n11-bissell-spotclean-mini-kablolu-taşınabilir-leke",
-      "title": "Bissell SpotClean Mini Kablolu Taşınabilir Leke ve Halı Temizleme Makinesi",
+      "id": "n11-dawreek-darbeli-vidalama-st24-2-bataryalı",
+      "title": "Dawreek Darbeli Vidalama St24 (2 Bataryalı)",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vEglI7h",
-      "image": "https://cdn4.telesco.pe/file/tx-vbHuTtVYIhr7PHMP9rf4KBVUWYp3ZymcCG2D_1nJo5VCvFTyu1U91V9Gj4ht_PnnvP4HZODKZsCbZXuTIxd7teAmRE__Mub7AOa3lUqzLFWfe6eaUi8cPcr4zqH8mU9cQA-X7OE9deW2v1TmAWhaACb4iXSWKhPG3gS7__w0ClyhzHE5vAGVn9CD4LqDllz-ArWMNYsKiCSZlXJiUZae6GYZHqpV-5n3piR1sz6Zl4ZFew-jYKZUG0TW11CXzU9zC15aQDGMDTm9X3j0l1WUE2yt9Mipw9jxbV9CjPXgHBgM9gt7vX7IySm0JicBAFE0A_38DEhJrdGSdjqWRMw.jpg",
-      "price": 3499.0,
-      "low180": 3499.0,
-      "avg180": 3499.0,
+      "url": "https://sl.n11.com/n/vE66jvj",
+      "image": "https://cdn4.telesco.pe/file/aB0LrRH4GNZRENgaOVkpoc86UdY1rQrmjOXhT3EfozRUAH73NnHBltdalpBNhv0aBIeC0pSzW83x4aWi76y3V-Vc7OGh_sNLln3wK9dHdQffmfBX6x3m_36E_rMhaNG1iUZgj3b8-R0R0Ss8SK-pFtiImW1q1eKbz6SC3g2MDeWg0B_ZNPzYKndWK-Br6IAFPN53hwtt5-wnBPu0ZT34JX8mQolnX3Df787d8VxCmN9hRiqDqa031f7Ce3TbIFYF0GkLcOKP2_7opFXH48s3SWPNSHzlhLVwSxHelzA5Hj4a6pn_B6ewkGdxN9KkqMaCZDf2IQeEWMVxgFJRwsFggA.jpg",
+      "price": 789.0,
+      "low180": 789.0,
+      "avg180": 789.0,
       "isLowest180": true,
-      "low60": 3499.0,
-      "avg60": 3499.0,
+      "low60": 789.0,
+      "avg60": 789.0,
       "daysTracked": 2,
       "history180": [
-        3499.0,
-        3499.0
+        789.0,
+        789.0
       ],
       "history60": [
-        3499.0,
-        3499.0
+        789.0,
+        789.0
       ]
     },
     {
@@ -1074,25 +1074,25 @@
       ]
     },
     {
-      "id": "n11-schafer-practi-3-lü-çelik-saklama",
-      "title": "Schafer Practi 3’lü Çelik Saklama Kabı 16-18-20 cm",
+      "id": "n11-bissell-spotclean-mini-kablolu-taşınabilir-leke",
+      "title": "Bissell SpotClean Mini Kablolu Taşınabilir Leke ve Halı Temizleme Makinesi",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vEazc9e",
-      "image": "https://cdn4.telesco.pe/file/YJdAkfKUEXR7YZApRd7I0rqBcFvNl7pL_Izjd7PhavIHP67tbtbT7uxSsuPc4CZn8WLrv7lh9tFaiodu1dFR0KrM2xaErnp0du-GktnL4P3DY5YcBwEjx8EwF3TcWvZwPGNbsq9f2t7cBJBEbL091rx0QxeMcxz2gLcaXVgjnkPbxTzmIgnR8L4ukIN9hB7Amo-vsobBtWI4zyNR-ZyhF86odqvFXBDZNjY56Y8ULU9KSgxLUmJRKlh5DGs8_yW-7Rd1HlhVIeLiIKagBpi2uqQFOk6EKQo-ajZe1e8qvS9X1kW5nQzlK1t60VGVw1KOYICDIPcU93J8zaTezGveZw.jpg",
-      "price": 300.0,
-      "low180": 300.0,
-      "avg180": 300.0,
+      "url": "https://sl.n11.com/n/vEglI7h",
+      "image": "https://cdn4.telesco.pe/file/tx-vbHuTtVYIhr7PHMP9rf4KBVUWYp3ZymcCG2D_1nJo5VCvFTyu1U91V9Gj4ht_PnnvP4HZODKZsCbZXuTIxd7teAmRE__Mub7AOa3lUqzLFWfe6eaUi8cPcr4zqH8mU9cQA-X7OE9deW2v1TmAWhaACb4iXSWKhPG3gS7__w0ClyhzHE5vAGVn9CD4LqDllz-ArWMNYsKiCSZlXJiUZae6GYZHqpV-5n3piR1sz6Zl4ZFew-jYKZUG0TW11CXzU9zC15aQDGMDTm9X3j0l1WUE2yt9Mipw9jxbV9CjPXgHBgM9gt7vX7IySm0JicBAFE0A_38DEhJrdGSdjqWRMw.jpg",
+      "price": 3499.0,
+      "low180": 3499.0,
+      "avg180": 3499.0,
       "isLowest180": true,
-      "low60": 300.0,
-      "avg60": 300.0,
+      "low60": 3499.0,
+      "avg60": 3499.0,
       "daysTracked": 2,
       "history180": [
-        300.0,
-        300.0
+        3499.0,
+        3499.0
       ],
       "history60": [
-        300.0,
-        300.0
+        3499.0,
+        3499.0
       ]
     },
     {
@@ -1115,6 +1115,50 @@
       "history60": [
         3919.0,
         3199.0
+      ]
+    },
+    {
+      "id": "n11-schafer-practi-3-lü-çelik-saklama",
+      "title": "Schafer Practi 3’lü Çelik Saklama Kabı 16-18-20 cm",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEazc9e",
+      "image": "https://cdn4.telesco.pe/file/YJdAkfKUEXR7YZApRd7I0rqBcFvNl7pL_Izjd7PhavIHP67tbtbT7uxSsuPc4CZn8WLrv7lh9tFaiodu1dFR0KrM2xaErnp0du-GktnL4P3DY5YcBwEjx8EwF3TcWvZwPGNbsq9f2t7cBJBEbL091rx0QxeMcxz2gLcaXVgjnkPbxTzmIgnR8L4ukIN9hB7Amo-vsobBtWI4zyNR-ZyhF86odqvFXBDZNjY56Y8ULU9KSgxLUmJRKlh5DGs8_yW-7Rd1HlhVIeLiIKagBpi2uqQFOk6EKQo-ajZe1e8qvS9X1kW5nQzlK1t60VGVw1KOYICDIPcU93J8zaTezGveZw.jpg",
+      "price": 300.0,
+      "low180": 300.0,
+      "avg180": 300.0,
+      "isLowest180": true,
+      "low60": 300.0,
+      "avg60": 300.0,
+      "daysTracked": 2,
+      "history180": [
+        300.0,
+        300.0
+      ],
+      "history60": [
+        300.0,
+        300.0
+      ]
+    },
+    {
+      "id": "amazon-adidas-terrex-rockadia-m-unisex-outdoor",
+      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı KJ0412 Siyah",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0HD7N59YK?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/rfda19MU_QjWcCVSErkdCXfLJNkxS8uX5HfgHA16z-gMjW5wWOxE4p-bWqHQ751Zx9J1ZJCvGRPeMEKML69bbN5zbLw0GHL8FT6R4sPIkmFNbzVtzs0wK0VL7PfnW3clb4Ldz59K5rly8MVMfhFS1HVPcG3tm16RIZ0f9_akH8qSElsCmsaLqZ029vwCS8_298qzM6XByZTgbpl8q0rA-2rbGRcaComY9pNVBNB_SZj69h6bx_22Eu879d-XvFwEfFAdyV45WN-eagbPfnkAg48dFIhQ6tDYCTIZdhE_SSd-5z45kgQZCAfEU0-6BfbBKkoNUsDMExU2QBgIagzSKQ.jpg",
+      "price": 2182.0,
+      "low180": 2182.0,
+      "avg180": 2413.0,
+      "isLowest180": true,
+      "low60": 2182.0,
+      "avg60": 2413.0,
+      "daysTracked": 2,
+      "history180": [
+        2644.0,
+        2182.0
+      ],
+      "history60": [
+        2644.0,
+        2182.0
       ]
     },
     {
@@ -1239,7 +1283,7 @@
       "id": "amazon-philips-baristina-espresso-makinesi",
       "title": "Philips Baristina Espresso Makinesi",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?btn_type=ss&btn_ref=srctok-7885d52354f1abf6&th=1",
+      "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?btn_type=ss&btn_ref=srctok-4834d712bc40e851&th=1",
       "image": "https://cdn4.telesco.pe/file/Ilb16oYiv3RBQdHvwUdPpZ-8AT8nj3Q2ognLgh_0yvfnR1RBsFRo2ddD3KqOgEDdrO8c0IWDM-vVg0-hl6M1Ln1f-d3Z9wsJ-wpYGUt21NesBIbdmJwZX9D8Ev6X7GSkTMTd7_n42hj-wHRbumu19xwn1mvpTWhccIevcKo2Sm1TAVFCDMV4T-IyMPWhLDNDNTymRehwpNrTRcXvcHVU05qRFZn88gWFlP3zbN-Id5XM7F-Ae4BVSCnyphFgDp4mLuZlMKNgBtks1gvWusffJReRzERs6iXOs603wEnqveib_8gNRuqM4JXxNZvRxgQ-qxfmSH_qVsa3VOLJJ53qdQ.jpg",
       "price": 7799.0,
       "low180": 7799.0,
@@ -1505,23 +1549,25 @@
     },
     {
       "id": "amazon-schoner",
-      "title": "SCHONER",
+      "title": "Tekrar Stokta",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H4NB753C?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/CCKdMmnbjVKLfJ_U99rl37eoqmX4fiIpgHibPzOgkCMWasbh8-sDoDKi_uQaAGhJjOHIiDg1M1ttKcyeaUkOTbyjDT512LL2LxJu-s2cPlHW32AUDQKYQX2vAmiPJZDI_sbZeI-Ek97UnHSQ2u6WmRs__22X8pkqtbXeILPNjxSYpRZ5AgQjRya9jw84usJni06R5R6aKgD3qAtiABDqJPcVb3wqOJJ8Xv-JpcXjfVFA6N6z7heK3hKmR5sbaL5-g22pl4pkOVovTiNXnbjocaCIV5Um4FdMiVo1z71Ow4cfyevs0QROYyrGIM60Z7b7LJUzqVwr-i3ioNl6uxGDEQ.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0H4NB753C/ref=cm_sw_r_as_gl_api_gl_i_dl_GBH2B9QCP95W0WGZPFWD?btn_type=ss&btn_ref=srctok-4a05e9edc21638da",
+      "image": "https://cdn4.telesco.pe/file/Q2AY-SqqN3i43Wy_wUIAKeFdIhNOzX2hFHuTyGM7CNWWI_RvwL8NC8q9NtQJ1QRTF19ZYPlzO7Rne7ZQtj1U45bKRzEfUvTUJx-YfuNvPuEvkLlH9_HlduvTW-CbX5A04cJWgwvFswOGpfN_OIJMP_8c47x64t8fIXts-ewi1R31ob7cwsUFWetuLaVk-RbxrliGfpWk2cqUi4lIA7yVZgvIY6WVtxA9Dfn4lMLqGDUxJ68RMkyPe0ERSr5PfvnEIEZHGnKCB8Ko_5pMUKGI1TttloKLf0EW7NbSraoJC2JY0t4ss9_38JU1HjSkmMP_56spP_M6gJW7NmHUIKfgvw.jpg",
       "price": 9999.0,
       "low180": 9999.0,
       "avg180": 9999.0,
       "isLowest180": true,
       "low60": 9999.0,
       "avg60": 9999.0,
-      "daysTracked": 3,
+      "daysTracked": 4,
       "history180": [
+        9999.0,
         9999.0,
         9999.0,
         9999.0
       ],
       "history60": [
+        9999.0,
         9999.0,
         9999.0,
         9999.0
@@ -4468,23 +4514,23 @@
       ]
     },
     {
-      "id": "amazon-adidas-terrex-rockadia-m-unisex-outdoor",
-      "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı KJ0412 Siyah",
+      "id": "amazon-kurukahveci-mehmet-efendi-colombia-çekirdek-kahve",
+      "title": "Kurukahveci Mehmet Efendi Colombia Çekirdek Kahve 1000g",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HD7QWNT4?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/a7DPsVVCxiODixPE832TbZmMNEf7nYXeR_0U2mzWeWbzwDa-zpNjRMCcozt1CNaUJGiYGu8AXa5ax57YX9o4GiyRRRtV1ysoM9gbsWoaN6Y7qCQ1_PZ3to0a31Oz1BY3TjtftPyV9JdXgx5wpfOpSb8Gg6BqfJ4kvD_IbAFwdT2Lv3cs7lu00IU8wrxrAuW0OWLansxKEzy1TeyZ2kdDP9MMQl3kaxoWditCXhNkRUR32Lq6HSN8b7fFwZ1Ev-IgFIRDyQLeLYXTVic9JkuUxP6k1sUxec8o_-3QOAlGnwXUF8vK7789mOUmPHVAjN8lZ-SuJ25daVVmWktMg8rm-Q.jpg",
-      "price": 2644.0,
-      "low180": 2644.0,
-      "avg180": 2644.0,
+      "url": "https://www.amazon.com.tr/dp/B08957CKRH?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/TBhmdHubOKpjuWI0BVnq3O18W0pl1hYlLw9Kyb3SDueRiubuXnSJ_ezf6TWEe5sCitT5vweCefd_2jN4wnPfDXDgEYBEDwNsugpQXS1sN366T-qKrIsQuTzFj5ZP2LZXMTqjd3N42DbtRWFLF9l_svDWaTrCA27kGlggg2MF2aD4QOBAtKKXCu6E9MzRaps9gDzCIQy2MWH3_5LmdsHS9HXHfMGlhP_lH7z8x5Efz7peeAcSFfBgxudY98EAECjfj0_a9SQXRuiUSK7ljY3fATT0jktPVYY_N62n8k6CHmtwUcvE2kQHBjCdDHes05BJom6yWbP7JGeOZah_I9ftBg.jpg",
+      "price": 581.0,
+      "low180": 581.0,
+      "avg180": 581.0,
       "isLowest180": true,
-      "low60": 2644.0,
-      "avg60": 2644.0,
+      "low60": 581.0,
+      "avg60": 581.0,
       "daysTracked": 1,
       "history180": [
-        2644.0
+        581.0
       ],
       "history60": [
-        2644.0
+        581.0
       ]
     },
     {
@@ -4508,23 +4554,23 @@
       ]
     },
     {
-      "id": "amazon-kurukahveci-mehmet-efendi-colombia-çekirdek-kahve",
-      "title": "Kurukahveci Mehmet Efendi Colombia Çekirdek Kahve 1000g",
+      "id": "amazon-kurukahveci-mehmet-efendi-caffe-espresso-1000",
+      "title": "Kurukahveci Mehmet Efendi Caffe Espresso 1000 gr Çekirdek Roasted Blend No 3",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B08957CKRH?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/TBhmdHubOKpjuWI0BVnq3O18W0pl1hYlLw9Kyb3SDueRiubuXnSJ_ezf6TWEe5sCitT5vweCefd_2jN4wnPfDXDgEYBEDwNsugpQXS1sN366T-qKrIsQuTzFj5ZP2LZXMTqjd3N42DbtRWFLF9l_svDWaTrCA27kGlggg2MF2aD4QOBAtKKXCu6E9MzRaps9gDzCIQy2MWH3_5LmdsHS9HXHfMGlhP_lH7z8x5Efz7peeAcSFfBgxudY98EAECjfj0_a9SQXRuiUSK7ljY3fATT0jktPVYY_N62n8k6CHmtwUcvE2kQHBjCdDHes05BJom6yWbP7JGeOZah_I9ftBg.jpg",
-      "price": 581.0,
-      "low180": 581.0,
-      "avg180": 581.0,
+      "url": "https://www.amazon.com.tr/dp/B0CGLRZD5Q?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/nfSFm5G3jhcCegtIcgQ7dVcK80BACF9NbBySS44-ldxYesAVC3hN6S4PkOldAQ-6XPgy7Rm9ZANEAMAGAC-5tZ2lITkZNnPAGOAWBatOFKtF-9NvuiB7uD5ctqdwAMktqMXd1s3-FfS82x49xOZzk3KfBQTxnKtlZa7itHuSWblklQTG-D80VQiFdaCOUbfZmZd-B78ScpXzxkNQkQ2h1qspdfjyWeJROcdqkeAcLWPCh26CMEGEx2qgeLvRo38ZEiz8XWtWD6WkTo8EU06hT5GDyNXQ5I_Z9PS0jLZ0Qi8nVpS2zM0hmJedKpbmu2v9rmQ57dN4qOHtrjgA76MVYg.jpg",
+      "price": 567.0,
+      "low180": 567.0,
+      "avg180": 567.0,
       "isLowest180": true,
-      "low60": 581.0,
-      "avg60": 581.0,
+      "low60": 567.0,
+      "avg60": 567.0,
       "daysTracked": 1,
       "history180": [
-        581.0
+        567.0
       ],
       "history60": [
-        581.0
+        567.0
       ]
     },
     {
@@ -4548,23 +4594,23 @@
       ]
     },
     {
-      "id": "amazon-kurukahveci-mehmet-efendi-caffe-espresso-1000",
-      "title": "Kurukahveci Mehmet Efendi Caffe Espresso 1000 gr Çekirdek Roasted Blend No 3",
+      "id": "amazon-amazon-kişisel-bakım-kozmetik-alışverişlerinizde-geçerli",
+      "title": "Amazon Kişisel Bakım & Kozmetik Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CGLRZD5Q?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/nfSFm5G3jhcCegtIcgQ7dVcK80BACF9NbBySS44-ldxYesAVC3hN6S4PkOldAQ-6XPgy7Rm9ZANEAMAGAC-5tZ2lITkZNnPAGOAWBatOFKtF-9NvuiB7uD5ctqdwAMktqMXd1s3-FfS82x49xOZzk3KfBQTxnKtlZa7itHuSWblklQTG-D80VQiFdaCOUbfZmZd-B78ScpXzxkNQkQ2h1qspdfjyWeJROcdqkeAcLWPCh26CMEGEx2qgeLvRo38ZEiz8XWtWD6WkTo8EU06hT5GDyNXQ5I_Z9PS0jLZ0Qi8nVpS2zM0hmJedKpbmu2v9rmQ57dN4qOHtrjgA76MVYg.jpg",
-      "price": 567.0,
-      "low180": 567.0,
-      "avg180": 567.0,
+      "url": "https://www.amazon.com.tr/",
+      "image": "https://cdn4.telesco.pe/file/RUFNGr6n66tiHXW1DDX4YmWtpGWBqmbiT3lqsCcj4O-vKdhxqtHgNm-04tYL7LkOIt1sa-Q1t22RrqEk8-I7bJiqX_8JLX285fZ6cIlC1shhqHFb41O0_z1fRX8w7QSw-ASG-2irFWym7bMw-KuTvJb8GkOQOoIKghhulXoCiFpjGkbhnxjF4kcAa8ntUQCp_XSn6rv9-XDFI_MW8THB038YAMA2mpI7OnsfOHsiKTxj-LyfVeC0qcvm4bWDPE2iF5Wweg2DHBD3A5hUuHakA5KztDaCjiI0JTzPd_Mr6A5kzNVD1NQPBrBvQM-2nV9-rqDvkcMw5seUQtJ_ZyaaYw.jpg",
+      "price": 200.0,
+      "low180": 200.0,
+      "avg180": 200.0,
       "isLowest180": true,
-      "low60": 567.0,
-      "avg60": 567.0,
+      "low60": 200.0,
+      "avg60": 200.0,
       "daysTracked": 1,
       "history180": [
-        567.0
+        200.0
       ],
       "history60": [
-        567.0
+        200.0
       ]
     },
     {
@@ -4588,23 +4634,23 @@
       ]
     },
     {
-      "id": "amazon-amazon-kişisel-bakım-kozmetik-alışverişlerinizde-geçerli",
-      "title": "Amazon Kişisel Bakım & Kozmetik Alışverişlerinizde Geçerli 600 TL'ye 200 TL İndirim Kodu",
+      "id": "amazon-sandisk-256gb-ultra-slider-usb-type",
+      "title": "SanDisk 256GB Ultra Slider USB Type-C Flash Sürücü - 400MB/s'ye kadar, USB 3.2 Gen 1, Geri",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/",
-      "image": "https://cdn4.telesco.pe/file/RUFNGr6n66tiHXW1DDX4YmWtpGWBqmbiT3lqsCcj4O-vKdhxqtHgNm-04tYL7LkOIt1sa-Q1t22RrqEk8-I7bJiqX_8JLX285fZ6cIlC1shhqHFb41O0_z1fRX8w7QSw-ASG-2irFWym7bMw-KuTvJb8GkOQOoIKghhulXoCiFpjGkbhnxjF4kcAa8ntUQCp_XSn6rv9-XDFI_MW8THB038YAMA2mpI7OnsfOHsiKTxj-LyfVeC0qcvm4bWDPE2iF5Wweg2DHBD3A5hUuHakA5KztDaCjiI0JTzPd_Mr6A5kzNVD1NQPBrBvQM-2nV9-rqDvkcMw5seUQtJ_ZyaaYw.jpg",
-      "price": 200.0,
-      "low180": 200.0,
-      "avg180": 200.0,
+      "url": "https://www.amazon.com.tr/dp/B0CP62S615?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/HPOYNa2rN8dEIp3Dt0OuI61QwRE2QPCgw66y9wCYgw4n853Dsb6r2zPlnh28Hhc1H7Q5YVqihHf0lVId49gV3aUN6tskFLZVg6UPWyFI9itGHWPI3KrrZ6qfFKehougAcRmO58pEFEERCBzpMoIhAdM_oBKwLmQqHo4kUYXsSuI4PybTqPLjm23mDlE8q6-UCvVuub2ljlwtdyRXLM3YWsyJYMbQanTQ_EuYsC_WtzM__FckTvFvZLfTJPzwFzaNJZmZtdZNnIY8f26frvKj8ln-F8VKZUvrWLquypKc_VA8fxOMCB_hT7lySVfg2BKqignn2I2VhEHuNg_1gMDbXQ.jpg",
+      "price": 1085.0,
+      "low180": 1085.0,
+      "avg180": 1085.0,
       "isLowest180": true,
-      "low60": 200.0,
-      "avg60": 200.0,
+      "low60": 1085.0,
+      "avg60": 1085.0,
       "daysTracked": 1,
       "history180": [
-        200.0
+        1085.0
       ],
       "history60": [
-        200.0
+        1085.0
       ]
     },
     {
@@ -4628,23 +4674,23 @@
       ]
     },
     {
-      "id": "amazon-sandisk-256gb-ultra-slider-usb-type",
-      "title": "SanDisk 256GB Ultra Slider USB Type-C Flash Sürücü - 400MB/s'ye kadar, USB 3.2 Gen 1, Geri",
+      "id": "amazon-amazon-moda-alışverişlerinizde-geçerli-800-tl",
+      "title": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CP62S615?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/HPOYNa2rN8dEIp3Dt0OuI61QwRE2QPCgw66y9wCYgw4n853Dsb6r2zPlnh28Hhc1H7Q5YVqihHf0lVId49gV3aUN6tskFLZVg6UPWyFI9itGHWPI3KrrZ6qfFKehougAcRmO58pEFEERCBzpMoIhAdM_oBKwLmQqHo4kUYXsSuI4PybTqPLjm23mDlE8q6-UCvVuub2ljlwtdyRXLM3YWsyJYMbQanTQ_EuYsC_WtzM__FckTvFvZLfTJPzwFzaNJZmZtdZNnIY8f26frvKj8ln-F8VKZUvrWLquypKc_VA8fxOMCB_hT7lySVfg2BKqignn2I2VhEHuNg_1gMDbXQ.jpg",
-      "price": 1085.0,
-      "low180": 1085.0,
-      "avg180": 1085.0,
+      "url": "https://www.amazon.com.tr/",
+      "image": "https://cdn4.telesco.pe/file/bPSH16IEXPAuFbi3lFALKnck466azKSehRGgcJTv2O_Ku_1Y_y-WOOCH8kU_4zU6aywAOmOKU39Zvib_RYkujqMUd_wgUT2dk238gy2t81bKMt1ufj3bozTWyvfDkxqiJmCpc4QyLvLR7cKlSn7OuLs3ZvxyXOMwAR4Y_unyefRK2qxuDTL9rgDaedj1RjJyiOuWCShUOi4vO6bLobRcXrKHAwZGOui_jMfEHDeDQFJGCIsCiem8EhRC_qQ3ZgkSpbwwZ2EdhDo7vEd004D4V5VFQAf2L4FJkC0TrZ-a7R7KQwpuHeCcIRwRe4FiyYvgMGMwYXhPFPTmkmFtiaIXuw.jpg",
+      "price": 200.0,
+      "low180": 200.0,
+      "avg180": 200.0,
       "isLowest180": true,
-      "low60": 1085.0,
-      "avg60": 1085.0,
+      "low60": 200.0,
+      "avg60": 200.0,
       "daysTracked": 1,
       "history180": [
-        1085.0
+        200.0
       ],
       "history60": [
-        1085.0
+        200.0
       ]
     },
     {
@@ -4668,23 +4714,23 @@
       ]
     },
     {
-      "id": "amazon-amazon-moda-alışverişlerinizde-geçerli-800-tl",
-      "title": "Amazon Moda Alışverişlerinizde Geçerli 800 TL'ye 200 TL İndirim Kodu",
+      "id": "amazon-under-armour-ua-w-phade-rn",
+      "title": "Under Armour UA W Phade RN 3 Spor AyakkabıKadın",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/",
-      "image": "https://cdn4.telesco.pe/file/bPSH16IEXPAuFbi3lFALKnck466azKSehRGgcJTv2O_Ku_1Y_y-WOOCH8kU_4zU6aywAOmOKU39Zvib_RYkujqMUd_wgUT2dk238gy2t81bKMt1ufj3bozTWyvfDkxqiJmCpc4QyLvLR7cKlSn7OuLs3ZvxyXOMwAR4Y_unyefRK2qxuDTL9rgDaedj1RjJyiOuWCShUOi4vO6bLobRcXrKHAwZGOui_jMfEHDeDQFJGCIsCiem8EhRC_qQ3ZgkSpbwwZ2EdhDo7vEd004D4V5VFQAf2L4FJkC0TrZ-a7R7KQwpuHeCcIRwRe4FiyYvgMGMwYXhPFPTmkmFtiaIXuw.jpg",
-      "price": 200.0,
-      "low180": 200.0,
-      "avg180": 200.0,
+      "url": "https://www.amazon.com.tr/dp/B0DN1DMVQY?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Mv5rAMYfk2h-NXrFGqZ8ohLpw3vOoFoKOmMfYBKDPGfZdd97blM1xMqGCxTlOOHfNH_2m1KCVdu5QxtWe_UMbgpL-6OaXhOq9XWJZEyYU-V2q0uX3pmpEC062Nl6sDG7l4Idfvrc1_GMXseUnqEe2356TElHlsCpZyMrTgk9C2j-W8zXu8mTLBhXb-oqqziLPA00bru6ylGv8t2JyVYmOLu4wAHwhbFZJuQInDEUqaSlX1m5bkE_5ydsV272ElvI9KTauT4X93hm2UAM2YNivHdmdzoBD_g7_IXoEbLDkeFHg56P14g5qT7xEVgfe7_t5lOQ0H2xKE5gMSeSIWIk9Q.jpg",
+      "price": 957.0,
+      "low180": 957.0,
+      "avg180": 957.0,
       "isLowest180": true,
-      "low60": 200.0,
-      "avg60": 200.0,
+      "low60": 957.0,
+      "avg60": 957.0,
       "daysTracked": 1,
       "history180": [
-        200.0
+        957.0
       ],
       "history60": [
-        200.0
+        957.0
       ]
     },
     {
@@ -4708,23 +4754,23 @@
       ]
     },
     {
-      "id": "amazon-under-armour-ua-w-phade-rn",
-      "title": "Under Armour UA W Phade RN 3 Spor AyakkabıKadın",
+      "id": "amazon-hot-wheels-t-rex-ve-i",
+      "title": "Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun Seti Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DN1DMVQY?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/Mv5rAMYfk2h-NXrFGqZ8ohLpw3vOoFoKOmMfYBKDPGfZdd97blM1xMqGCxTlOOHfNH_2m1KCVdu5QxtWe_UMbgpL-6OaXhOq9XWJZEyYU-V2q0uX3pmpEC062Nl6sDG7l4Idfvrc1_GMXseUnqEe2356TElHlsCpZyMrTgk9C2j-W8zXu8mTLBhXb-oqqziLPA00bru6ylGv8t2JyVYmOLu4wAHwhbFZJuQInDEUqaSlX1m5bkE_5ydsV272ElvI9KTauT4X93hm2UAM2YNivHdmdzoBD_g7_IXoEbLDkeFHg56P14g5qT7xEVgfe7_t5lOQ0H2xKE5gMSeSIWIk9Q.jpg",
-      "price": 957.0,
-      "low180": 957.0,
-      "avg180": 957.0,
+      "url": "https://www.amazon.com.tr/dp/B0D7PVKGG7?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/WuvGaIcCVDMgjXY2ttOaELhv5LFSam2TTCT56ZTPJVmPTv5pNy2Xhb_nCIDbEsBd4vL6E8qNXT31liwiclpAsSs4U1eOiLsPLHd5Z7-nlrStTaVkdgjXXdGXGgTJaCvd43fnkHqLnlYJQE2uBa2_GxaQLFmuOwxplvR1xxg0YUqAx-BGMkF_4WTAj4ICqDAMIDSzL42JY91fUET9u82nz3OoP4BHO4LjI6lrB798O-Ib1sl-614RzjC3kzAXJDVslRkc7BTOAEli8wU_mBtsoR_2fctmxau7N942FLW7klno-e1G7FJ1oB3BDMR_bnbGNN30Bisg01dzCKiJG1SZ5g.jpg",
+      "price": 1299.0,
+      "low180": 1299.0,
+      "avg180": 1299.0,
       "isLowest180": true,
-      "low60": 957.0,
-      "avg60": 957.0,
+      "low60": 1299.0,
+      "avg60": 1299.0,
       "daysTracked": 1,
       "history180": [
-        957.0
+        1299.0
       ],
       "history60": [
-        957.0
+        1299.0
       ]
     },
     {
@@ -4748,23 +4794,23 @@
       ]
     },
     {
-      "id": "amazon-hot-wheels-t-rex-ve-i",
-      "title": "Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun Seti Hot Wheels T-Rex ve İtfaiye İstasyonu Oyun",
+      "id": "amazon-arko-men-sensitive-hassas-ciltler-için",
+      "title": "Arko Men Sensitive Hassas Ciltler için 90 gr Tıraş Kremi",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0D7PVKGG7?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/WuvGaIcCVDMgjXY2ttOaELhv5LFSam2TTCT56ZTPJVmPTv5pNy2Xhb_nCIDbEsBd4vL6E8qNXT31liwiclpAsSs4U1eOiLsPLHd5Z7-nlrStTaVkdgjXXdGXGgTJaCvd43fnkHqLnlYJQE2uBa2_GxaQLFmuOwxplvR1xxg0YUqAx-BGMkF_4WTAj4ICqDAMIDSzL42JY91fUET9u82nz3OoP4BHO4LjI6lrB798O-Ib1sl-614RzjC3kzAXJDVslRkc7BTOAEli8wU_mBtsoR_2fctmxau7N942FLW7klno-e1G7FJ1oB3BDMR_bnbGNN30Bisg01dzCKiJG1SZ5g.jpg",
-      "price": 1299.0,
-      "low180": 1299.0,
-      "avg180": 1299.0,
+      "url": "https://www.amazon.com.tr/dp/B0CHB427XY?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/WGT6fjMpjQe51T6fwo3j7KKPWBe7lZwLi8-5L70m2mysg8L4yQtmzmudIqJIH-oo1wbLadly8RJJ2aHDDQWQG9WG99gXjCdCCY4lw6q8VJx8cykAVHYc36gpcjaFj7XfJ5lMPneq86w-aYahOel-4d-qFqhiJ_1dz4d7wr4kzwXsCtozwy8CNX168NEqRpZFX-d49zuedI4UPPFR7Me5eRbdfIhPfCAVFjWwoAMeo_azOafn1V4DHndcEDqvqFySOkkCN8qTONbHql3NHk_RIV1jV41q3W3_ItUayAyfAAbY4UfeI5nQG4G3KVYPrVAWjjq9Iq0lKzO0KVJnXwagWQ.jpg",
+      "price": 35.0,
+      "low180": 35.0,
+      "avg180": 35.0,
       "isLowest180": true,
-      "low60": 1299.0,
-      "avg60": 1299.0,
+      "low60": 35.0,
+      "avg60": 35.0,
       "daysTracked": 1,
       "history180": [
-        1299.0
+        35.0
       ],
       "history60": [
-        1299.0
+        35.0
       ]
     },
     {
@@ -4788,23 +4834,23 @@
       ]
     },
     {
-      "id": "amazon-arko-men-sensitive-hassas-ciltler-için",
-      "title": "Arko Men Sensitive Hassas Ciltler için 90 gr Tıraş Kremi",
+      "id": "amazon-danone-disney-muzlu-süt-6x180-ml",
+      "title": "Danone Disney Muzlu Süt 6X180 ML",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CHB427XY?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/WGT6fjMpjQe51T6fwo3j7KKPWBe7lZwLi8-5L70m2mysg8L4yQtmzmudIqJIH-oo1wbLadly8RJJ2aHDDQWQG9WG99gXjCdCCY4lw6q8VJx8cykAVHYc36gpcjaFj7XfJ5lMPneq86w-aYahOel-4d-qFqhiJ_1dz4d7wr4kzwXsCtozwy8CNX168NEqRpZFX-d49zuedI4UPPFR7Me5eRbdfIhPfCAVFjWwoAMeo_azOafn1V4DHndcEDqvqFySOkkCN8qTONbHql3NHk_RIV1jV41q3W3_ItUayAyfAAbY4UfeI5nQG4G3KVYPrVAWjjq9Iq0lKzO0KVJnXwagWQ.jpg",
-      "price": 35.0,
-      "low180": 35.0,
-      "avg180": 35.0,
+      "url": "https://www.amazon.com.tr/dp/B08X4LWK9M?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/mu1ZOIDN1CxXite7ohTbOYxqomcUr4xttoTMMSGUgmEcS7RXsSXNaMsANcZke7e60gyJwzcrNohADgH1c92oX4L6mZUhh0oiJ0ZSsHOCqtJaVf6l1koXzyLWnR2cxz6v0XMmMXT4tvL0IRnRWbLQZ5xfiiGvqGBcghDiOfZ6gmrpNOBwLtXbLasivDV4yhuhYLZ9WCRPJYC__ONmvVreSqNC5bdYikgBAm_t_k3yb8hfpkCcbMPWtFj5ZBxJE8AS4K5i461LSvt759gaugveXyrsVGN8lL7y_ATRYamt_Y5yIHFYOecwmPES41e5CGuzxlWoLVy7UVhE5KoJTwqDlA.jpg",
+      "price": 78.0,
+      "low180": 78.0,
+      "avg180": 78.0,
       "isLowest180": true,
-      "low60": 35.0,
-      "avg60": 35.0,
+      "low60": 78.0,
+      "avg60": 78.0,
       "daysTracked": 1,
       "history180": [
-        35.0
+        78.0
       ],
       "history60": [
-        35.0
+        78.0
       ]
     },
     {
@@ -4828,23 +4874,23 @@
       ]
     },
     {
-      "id": "amazon-danone-disney-muzlu-süt-6x180-ml",
-      "title": "Danone Disney Muzlu Süt 6X180 ML",
+      "id": "amazon-amazonda-mobil-uygulamaya-özel-500-tl",
+      "title": "Amazonda Mobil Uygulamaya Özel 500 TL Kupon Kazanma Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B08X4LWK9M?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/mu1ZOIDN1CxXite7ohTbOYxqomcUr4xttoTMMSGUgmEcS7RXsSXNaMsANcZke7e60gyJwzcrNohADgH1c92oX4L6mZUhh0oiJ0ZSsHOCqtJaVf6l1koXzyLWnR2cxz6v0XMmMXT4tvL0IRnRWbLQZ5xfiiGvqGBcghDiOfZ6gmrpNOBwLtXbLasivDV4yhuhYLZ9WCRPJYC__ONmvVreSqNC5bdYikgBAm_t_k3yb8hfpkCcbMPWtFj5ZBxJE8AS4K5i461LSvt759gaugveXyrsVGN8lL7y_ATRYamt_Y5yIHFYOecwmPES41e5CGuzxlWoLVy7UVhE5KoJTwqDlA.jpg",
-      "price": 78.0,
-      "low180": 78.0,
-      "avg180": 78.0,
+      "url": "https://www.amazon.com.tr/b/?_encoding=UTF8&node=205045669031&content-id=amzn1.sym.b8207b44-9486-4c11-9948-6eae984c5db8",
+      "image": "https://cdn4.telesco.pe/file/iMlW0GfSUQ21tQWzgQ2mNrqZyQ1Tkclt4ROo5grse_KGTgcz9FHJza299Gtm89lks7zI-bSySfHSsOK4sQNNkEPmFFEU4oCtPFifll97hDNK1YEZD3ALMbkGqZY7WcdRgFH6Bi4_r2QBZhTUnGyp3BtGnPfF5PzYu1n08ysO5jNeeLZ2zGqVEQajRPrDCj5hq8eCDYxGJTgP2lsz2nWEknugYp0kueHS-JGKLN5HZbMqcEBr8L4tfA03EQ22M9UY3Yn07OZx3tyjiEKJmnqzqpNZgXMU0QXwU25fjndc8HuMJT_djqEOXboS6yVf3rViROK-La7U4V9lFm2pY6pOYw.jpg",
+      "price": 500.0,
+      "low180": 500.0,
+      "avg180": 500.0,
       "isLowest180": true,
-      "low60": 78.0,
-      "avg60": 78.0,
+      "low60": 500.0,
+      "avg60": 500.0,
       "daysTracked": 1,
       "history180": [
-        78.0
+        500.0
       ],
       "history60": [
-        78.0
+        500.0
       ]
     },
     {
@@ -4868,23 +4914,23 @@
       ]
     },
     {
-      "id": "amazon-amazonda-mobil-uygulamaya-özel-500-tl",
-      "title": "Amazonda Mobil Uygulamaya Özel 500 TL Kupon Kazanma Fırsatı!",
+      "id": "amazon-lipton-ice-tea-mango-ve-egzotik",
+      "title": "Lipton Ice Tea Mango ve Egzotik Meyve 1.5L, İçecek",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/b/?_encoding=UTF8&node=205045669031&content-id=amzn1.sym.b8207b44-9486-4c11-9948-6eae984c5db8",
-      "image": "https://cdn4.telesco.pe/file/iMlW0GfSUQ21tQWzgQ2mNrqZyQ1Tkclt4ROo5grse_KGTgcz9FHJza299Gtm89lks7zI-bSySfHSsOK4sQNNkEPmFFEU4oCtPFifll97hDNK1YEZD3ALMbkGqZY7WcdRgFH6Bi4_r2QBZhTUnGyp3BtGnPfF5PzYu1n08ysO5jNeeLZ2zGqVEQajRPrDCj5hq8eCDYxGJTgP2lsz2nWEknugYp0kueHS-JGKLN5HZbMqcEBr8L4tfA03EQ22M9UY3Yn07OZx3tyjiEKJmnqzqpNZgXMU0QXwU25fjndc8HuMJT_djqEOXboS6yVf3rViROK-La7U4V9lFm2pY6pOYw.jpg",
-      "price": 500.0,
-      "low180": 500.0,
-      "avg180": 500.0,
+      "url": "https://www.amazon.com.tr/dp/B0DM5THY33?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/lP6N8VBU22q81rt88vGzpZhqh6w4pt2_czFyx3KUOcBf5Teqt4vudwrKO0WGW9qnUxmZGNrL0AIVbrK6-SWMdaM2ffW7I1nTCshYSlO6ZVnmNv-W3t7K8Omj9kATI9RUVJGuEyPk5d5EWzNxLovC0E67K6swOkkzmg-DYmFHU8lQlCfjSadZngVC4Kc2JO7OeeFz6STheOexR-AH9UD0pfMaXu0sAJJWZPJKokWHR6kJFkLdawfhKreaSvC3k-WHqlKZ3jDTLoTjWpo2c3c3qle5q_RRliVkjHrVo5YV9bwpPuQ8su4VTcc0vz8dUgW-T349uXG28wOHBVxyqWy3JQ.jpg",
+      "price": 36.0,
+      "low180": 36.0,
+      "avg180": 36.0,
       "isLowest180": true,
-      "low60": 500.0,
-      "avg60": 500.0,
+      "low60": 36.0,
+      "avg60": 36.0,
       "daysTracked": 1,
       "history180": [
-        500.0
+        36.0
       ],
       "history60": [
-        500.0
+        36.0
       ]
     },
     {
@@ -4908,23 +4954,23 @@
       ]
     },
     {
-      "id": "amazon-lipton-ice-tea-mango-ve-egzotik",
-      "title": "Lipton Ice Tea Mango ve Egzotik Meyve 1.5L, İçecek",
+      "id": "amazon-sırma-c-tuzlu-yeşil-erik-aromalı",
+      "title": "Sırma C+ Tuzlu Yeşil Erik Aromalı Maden Suyu (24x200 ml)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DM5THY33?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/lP6N8VBU22q81rt88vGzpZhqh6w4pt2_czFyx3KUOcBf5Teqt4vudwrKO0WGW9qnUxmZGNrL0AIVbrK6-SWMdaM2ffW7I1nTCshYSlO6ZVnmNv-W3t7K8Omj9kATI9RUVJGuEyPk5d5EWzNxLovC0E67K6swOkkzmg-DYmFHU8lQlCfjSadZngVC4Kc2JO7OeeFz6STheOexR-AH9UD0pfMaXu0sAJJWZPJKokWHR6kJFkLdawfhKreaSvC3k-WHqlKZ3jDTLoTjWpo2c3c3qle5q_RRliVkjHrVo5YV9bwpPuQ8su4VTcc0vz8dUgW-T349uXG28wOHBVxyqWy3JQ.jpg",
-      "price": 36.0,
-      "low180": 36.0,
-      "avg180": 36.0,
+      "url": "https://www.amazon.com.tr/dp/B0HT3V2FDD?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Fvdx2yhg3WwjWdRK9TfZmAzXS3uExi05OVMfcqBt3q7FoWrmZcgeKUv98DpPgeiPXjICbcEz3XStDMnX_LAfxMogmjDUmFrW5qIoLGJ3x-N6jezbvP8XSMqrhD0sGfigjce9_kPMmrbMo4qTtPb87BltwWN1CZWnq58rfuSFCKPQp_Id_feeWiqJzuZCicC-YQu4Jdxb9TgLdShLcOk4RoU3doPFsYi1CgrOqGFjcUCIuknLatMurxGXUdcbCmeMwZWIoWvNC39xOGt3qi0B46VCEtLyX5B380wHXQhwda35QQOPrF1te4NG8sEk_hFsNVPdKS3Il_RxNOpkUhmR7Q.jpg",
+      "price": 192.0,
+      "low180": 192.0,
+      "avg180": 192.0,
       "isLowest180": true,
-      "low60": 36.0,
-      "avg60": 36.0,
+      "low60": 192.0,
+      "avg60": 192.0,
       "daysTracked": 1,
       "history180": [
-        36.0
+        192.0
       ],
       "history60": [
-        36.0
+        192.0
       ]
     },
     {
@@ -4948,23 +4994,23 @@
       ]
     },
     {
-      "id": "amazon-sırma-c-tuzlu-yeşil-erik-aromalı",
-      "title": "Sırma C+ Tuzlu Yeşil Erik Aromalı Maden Suyu (24x200 ml)",
+      "id": "amazon-dermokil-kolajen-ve-siyah-sarımsak-sağlıklı",
+      "title": "Dermokil Kolajen ve Siyah Sarımsak Sağlıklı Uzama Etkili Şampuan 1 L",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HT3V2FDD?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/Fvdx2yhg3WwjWdRK9TfZmAzXS3uExi05OVMfcqBt3q7FoWrmZcgeKUv98DpPgeiPXjICbcEz3XStDMnX_LAfxMogmjDUmFrW5qIoLGJ3x-N6jezbvP8XSMqrhD0sGfigjce9_kPMmrbMo4qTtPb87BltwWN1CZWnq58rfuSFCKPQp_Id_feeWiqJzuZCicC-YQu4Jdxb9TgLdShLcOk4RoU3doPFsYi1CgrOqGFjcUCIuknLatMurxGXUdcbCmeMwZWIoWvNC39xOGt3qi0B46VCEtLyX5B380wHXQhwda35QQOPrF1te4NG8sEk_hFsNVPdKS3Il_RxNOpkUhmR7Q.jpg",
-      "price": 192.0,
-      "low180": 192.0,
-      "avg180": 192.0,
+      "url": "https://www.amazon.com.tr/dp/B0F7RYZNXT?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Od-A_pzE126uDam5JBldkfrCWFyC5Vx3y_LDenOr4CuC4pPOnQLN4pMOIwAsprY3h9ke4gwGsW8C_0KT5MqfjlCWxyCqNmpslggdLOmY4qwtUNEXyJgHBhFVBFXlEQJ7Ug9yDpcqDWGr5kPPAe3_lfMJXl2_HVMjjzJXKxmWnVBfQmE1fKWzxzhJ9M6CM_NmAi3mppElqtvm7V9IH_TxdxWhuP3z9ukhMUUese21pKfQqxPFqbc3SZ7z9wTnTobokLtSsCmdV_ANywBEDAbPYjIsLSSRqSW5sVUU7tAJri0J2ZP2AwIBLjE8BpyVoBad4DqHmu21_SsBtz3HG4Ax_w.jpg",
+      "price": 53.0,
+      "low180": 53.0,
+      "avg180": 53.0,
       "isLowest180": true,
-      "low60": 192.0,
-      "avg60": 192.0,
+      "low60": 53.0,
+      "avg60": 53.0,
       "daysTracked": 1,
       "history180": [
-        192.0
+        53.0
       ],
       "history60": [
-        192.0
+        53.0
       ]
     },
     {
@@ -4988,23 +5034,23 @@
       ]
     },
     {
-      "id": "amazon-dermokil-kolajen-ve-siyah-sarımsak-sağlıklı",
-      "title": "Dermokil Kolajen ve Siyah Sarımsak Sağlıklı Uzama Etkili Şampuan 1 L",
+      "id": "amazon-anisah-coffee-african-hills-öğütülmüş-filtre",
+      "title": "Anisah Coffee African Hills Öğütülmüş Filtre Kahve 500gr Doğu Afrika Blendi Medium Roast%1",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0F7RYZNXT?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/Od-A_pzE126uDam5JBldkfrCWFyC5Vx3y_LDenOr4CuC4pPOnQLN4pMOIwAsprY3h9ke4gwGsW8C_0KT5MqfjlCWxyCqNmpslggdLOmY4qwtUNEXyJgHBhFVBFXlEQJ7Ug9yDpcqDWGr5kPPAe3_lfMJXl2_HVMjjzJXKxmWnVBfQmE1fKWzxzhJ9M6CM_NmAi3mppElqtvm7V9IH_TxdxWhuP3z9ukhMUUese21pKfQqxPFqbc3SZ7z9wTnTobokLtSsCmdV_ANywBEDAbPYjIsLSSRqSW5sVUU7tAJri0J2ZP2AwIBLjE8BpyVoBad4DqHmu21_SsBtz3HG4Ax_w.jpg",
-      "price": 53.0,
-      "low180": 53.0,
-      "avg180": 53.0,
+      "url": "https://www.amazon.com.tr/dp/B0D97PS6PR?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/pGrqxK6HmcENn2HVGy-dQJlVHYheZUWtd3jy2NlGlAZYmaLXFND65jiGfeAD768FdVDe8_sM3wUbunsC7c3ZdieWCWSCNsbCYPmiRFhK1aghpm1e9O-D8nANs39c7iRZOXpz910NsbluThoMqgVNHOLXrcy5SyyGp0Cb49NfscBmZZsnCW4DWQDlmjH7KKo0J2p5WBNx7T8GyshFbi9liiDGH8PMfq1x2euN0bhy9Tlwm9T5D0daL8sH13yy7khtsWqwXw_vHX86nPtmzYKVmP0eDtCzdxPLoajibC1RUm4lzqEsUCTnCmFiF8kvskHlqPYTVMvSME0eQvyUaWTbbw.jpg",
+      "price": 228.0,
+      "low180": 228.0,
+      "avg180": 228.0,
       "isLowest180": true,
-      "low60": 53.0,
-      "avg60": 53.0,
+      "low60": 228.0,
+      "avg60": 228.0,
       "daysTracked": 1,
       "history180": [
-        53.0
+        228.0
       ],
       "history60": [
-        53.0
+        228.0
       ]
     },
     {
@@ -5028,23 +5074,23 @@
       ]
     },
     {
-      "id": "amazon-anisah-coffee-african-hills-öğütülmüş-filtre",
-      "title": "Anisah Coffee African Hills Öğütülmüş Filtre Kahve 500gr Doğu Afrika Blendi Medium Roast%1",
+      "id": "amazon-anisah-coffee-colombia-öğütülmüş-filtre-kahve",
+      "title": "Anisah Coffee Colombia Öğütülmüş Filtre Kahve 250gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0D97PS6PR?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/pGrqxK6HmcENn2HVGy-dQJlVHYheZUWtd3jy2NlGlAZYmaLXFND65jiGfeAD768FdVDe8_sM3wUbunsC7c3ZdieWCWSCNsbCYPmiRFhK1aghpm1e9O-D8nANs39c7iRZOXpz910NsbluThoMqgVNHOLXrcy5SyyGp0Cb49NfscBmZZsnCW4DWQDlmjH7KKo0J2p5WBNx7T8GyshFbi9liiDGH8PMfq1x2euN0bhy9Tlwm9T5D0daL8sH13yy7khtsWqwXw_vHX86nPtmzYKVmP0eDtCzdxPLoajibC1RUm4lzqEsUCTnCmFiF8kvskHlqPYTVMvSME0eQvyUaWTbbw.jpg",
-      "price": 228.0,
-      "low180": 228.0,
-      "avg180": 228.0,
+      "url": "https://www.amazon.com.tr/dp/B0B88DJKV2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/mEAoKOuRWgQbTuq294uEmWyI8pRtCwYV42OVlllp30ffqPQdIWSFIRi4j_LKju4rkjg5feBCIzipalbY5B3nVwvUnwf3lWX-b9zzFu5TvNxnJbLbZ7-zc70GT3PU07Dj0MjUu3b6-DpZ9LjIFBfLEvIG0pWrhcD8Vc0vc6ZjYd94ma-WQ4_gkmYsqzYy6nGoZQybq6dm0T4mEDwGuDyDtXEvRmPXi26xs331BerUPpkJp9PG_YXMnDas0HHzojdNukSSRCodVgGShxlVOpHaZT-GgMPSU1pSiMFsRSZjCARSG3ae3pIpoU9_d-HiL2Pc-bA2BeS1zucAlhGIAzsu2g.jpg",
+      "price": 125.0,
+      "low180": 125.0,
+      "avg180": 125.0,
       "isLowest180": true,
-      "low60": 228.0,
-      "avg60": 228.0,
+      "low60": 125.0,
+      "avg60": 125.0,
       "daysTracked": 1,
       "history180": [
-        228.0
+        125.0
       ],
       "history60": [
-        228.0
+        125.0
       ]
     },
     {
@@ -5068,23 +5114,23 @@
       ]
     },
     {
-      "id": "amazon-anisah-coffee-colombia-öğütülmüş-filtre-kahve",
-      "title": "Anisah Coffee Colombia Öğütülmüş Filtre Kahve 250gr",
+      "id": "amazon-hardline-nutrition-progainer-çikolatalı-1406-gr",
+      "title": "Hardline Nutrition Progainer Çikolatalı 1406 Gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0B88DJKV2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/mEAoKOuRWgQbTuq294uEmWyI8pRtCwYV42OVlllp30ffqPQdIWSFIRi4j_LKju4rkjg5feBCIzipalbY5B3nVwvUnwf3lWX-b9zzFu5TvNxnJbLbZ7-zc70GT3PU07Dj0MjUu3b6-DpZ9LjIFBfLEvIG0pWrhcD8Vc0vc6ZjYd94ma-WQ4_gkmYsqzYy6nGoZQybq6dm0T4mEDwGuDyDtXEvRmPXi26xs331BerUPpkJp9PG_YXMnDas0HHzojdNukSSRCodVgGShxlVOpHaZT-GgMPSU1pSiMFsRSZjCARSG3ae3pIpoU9_d-HiL2Pc-bA2BeS1zucAlhGIAzsu2g.jpg",
-      "price": 125.0,
-      "low180": 125.0,
-      "avg180": 125.0,
+      "url": "https://www.amazon.com.tr/dp/B07JC75RL7?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/c1PFJmxdY7qJE3w1ewFyjl4sMF1IKfSmgHcsToXtcE3aNOEtOzE7RT-R6j4wbCbLzFAFSRrWhThHxid1RYfExMpl2jU5JcZUnUaRG5a_p97vTjaoqI_4akiJhZnbTTVB3CLCIg-1s8t8CQIK3wsBNcKPk1MovdN9clHlSj7GAvs3ziX0Tygm_HcYX6Xj1TeriLtm1o13zX4_jqsy2fONrTwlSZx3SzDyW4UcesvLyqjCgXMGKdnMWgz7b8AlJQiIaqHr1Vo_ykjeU1goHr4-jxKnnEDYenXtUJD-k0hNQ_Ng3Qs2rIbcEHpy-_ifyNNtjvyhjoZbfM37HhM0gXradw.jpg",
+      "price": 637.0,
+      "low180": 637.0,
+      "avg180": 637.0,
       "isLowest180": true,
-      "low60": 125.0,
-      "avg60": 125.0,
+      "low60": 637.0,
+      "avg60": 637.0,
       "daysTracked": 1,
       "history180": [
-        125.0
+        637.0
       ],
       "history60": [
-        125.0
+        637.0
       ]
     },
     {
@@ -5108,23 +5154,23 @@
       ]
     },
     {
-      "id": "amazon-hardline-nutrition-progainer-çikolatalı-1406-gr",
-      "title": "Hardline Nutrition Progainer Çikolatalı 1406 Gr",
+      "id": "amazon-mahmood-tea-super-opa-seylan-çay",
+      "title": "Mahmood Tea Super Opa Seylan Çay 800 Gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07JC75RL7?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/c1PFJmxdY7qJE3w1ewFyjl4sMF1IKfSmgHcsToXtcE3aNOEtOzE7RT-R6j4wbCbLzFAFSRrWhThHxid1RYfExMpl2jU5JcZUnUaRG5a_p97vTjaoqI_4akiJhZnbTTVB3CLCIg-1s8t8CQIK3wsBNcKPk1MovdN9clHlSj7GAvs3ziX0Tygm_HcYX6Xj1TeriLtm1o13zX4_jqsy2fONrTwlSZx3SzDyW4UcesvLyqjCgXMGKdnMWgz7b8AlJQiIaqHr1Vo_ykjeU1goHr4-jxKnnEDYenXtUJD-k0hNQ_Ng3Qs2rIbcEHpy-_ifyNNtjvyhjoZbfM37HhM0gXradw.jpg",
-      "price": 637.0,
-      "low180": 637.0,
-      "avg180": 637.0,
+      "url": "https://www.amazon.com.tr/dp/B09VPVQ7BF?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/TVJmMyz8J3RP4HXw_shQQ7tsZtyRHf24DB9uf6qsyapO3UzZuomL0X5RnMwD708yzzEM9tIMcYKbQugUYL9XvUxazP11_u1HB2zIBEGqcDtemt8qK72xDLmyOiYxbwmwoe6bDj20d2bqDxDmZ48xByKO_UuTEghKtsOjsZcuZIE8lNh_d-f6_eqZALIZ_zK18by8OUuiuVlUL7RrRnvJFB5CtYjZNHTBerbH_WNaLSJ9vtDriZ96wnb7-MRAGQ4yAfbCLTbokCfTfLWD-aniu7uvf5AxwyswV2G3raD4woojFUM1QPLj3SnHeazsHDfmi0wh9Hi632kTgnckp_91aQ.jpg",
+      "price": 423.0,
+      "low180": 423.0,
+      "avg180": 423.0,
       "isLowest180": true,
-      "low60": 637.0,
-      "avg60": 637.0,
+      "low60": 423.0,
+      "avg60": 423.0,
       "daysTracked": 1,
       "history180": [
-        637.0
+        423.0
       ],
       "history60": [
-        637.0
+        423.0
       ]
     },
     {
@@ -5148,23 +5194,23 @@
       ]
     },
     {
-      "id": "amazon-mahmood-tea-super-opa-seylan-çay",
-      "title": "Mahmood Tea Super Opa Seylan Çay 800 Gr",
+      "id": "amazon-hugo-boss-the-scent-parfum-edp",
+      "title": "Hugo Boss The Scent Parfum Edp 100 ml Erkek Parfümü, 5003250271",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B09VPVQ7BF?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/TVJmMyz8J3RP4HXw_shQQ7tsZtyRHf24DB9uf6qsyapO3UzZuomL0X5RnMwD708yzzEM9tIMcYKbQugUYL9XvUxazP11_u1HB2zIBEGqcDtemt8qK72xDLmyOiYxbwmwoe6bDj20d2bqDxDmZ48xByKO_UuTEghKtsOjsZcuZIE8lNh_d-f6_eqZALIZ_zK18by8OUuiuVlUL7RrRnvJFB5CtYjZNHTBerbH_WNaLSJ9vtDriZ96wnb7-MRAGQ4yAfbCLTbokCfTfLWD-aniu7uvf5AxwyswV2G3raD4woojFUM1QPLj3SnHeazsHDfmi0wh9Hi632kTgnckp_91aQ.jpg",
-      "price": 423.0,
-      "low180": 423.0,
-      "avg180": 423.0,
+      "url": "https://www.amazon.com.tr/dp/B09NS3DJY4?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/OmkkW46AaMjnAlKlDFZaF8hUksL_u912v4Bdlf36oisG2bf2hqx_O1Wm5flxYWMrGJcesGBwawLKU387ve4DKF8lXAXeDmYOURBgJ6_3dkpHwCEv7Dh3G1IMEYJS9TvahoWsKuM1Nd1X4TI2qv4QAwd9beseq8JnI6p-or1kZjW70iVkjxBkBhoqpqG-TuWo7htH_65kIdyZhYE_R_IzZNWQgSiIpDv68u2ydlZVioE7bz08FcoYXItgYm-MpIcHO6LXe2EWB-r1YOyQVr7-sB1fc_pmeXUt3ZqJazqmC-ki6oGF99ybp_lKbHBHMX-4boffENdZpG3L4eq0_pi0aQ.jpg",
+      "price": 2484.0,
+      "low180": 2484.0,
+      "avg180": 2484.0,
       "isLowest180": true,
-      "low60": 423.0,
-      "avg60": 423.0,
+      "low60": 2484.0,
+      "avg60": 2484.0,
       "daysTracked": 1,
       "history180": [
-        423.0
+        2484.0
       ],
       "history60": [
-        423.0
+        2484.0
       ]
     },
     {
@@ -5188,23 +5234,23 @@
       ]
     },
     {
-      "id": "amazon-hugo-boss-the-scent-parfum-edp",
-      "title": "Hugo Boss The Scent Parfum Edp 100 ml Erkek Parfümü, 5003250271",
+      "id": "amazon-burberry-hero-edp-erkek-parfümü-150",
+      "title": "Burberry Hero EDP Erkek Parfümü 150 ml",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B09NS3DJY4?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/OmkkW46AaMjnAlKlDFZaF8hUksL_u912v4Bdlf36oisG2bf2hqx_O1Wm5flxYWMrGJcesGBwawLKU387ve4DKF8lXAXeDmYOURBgJ6_3dkpHwCEv7Dh3G1IMEYJS9TvahoWsKuM1Nd1X4TI2qv4QAwd9beseq8JnI6p-or1kZjW70iVkjxBkBhoqpqG-TuWo7htH_65kIdyZhYE_R_IzZNWQgSiIpDv68u2ydlZVioE7bz08FcoYXItgYm-MpIcHO6LXe2EWB-r1YOyQVr7-sB1fc_pmeXUt3ZqJazqmC-ki6oGF99ybp_lKbHBHMX-4boffENdZpG3L4eq0_pi0aQ.jpg",
-      "price": 2484.0,
-      "low180": 2484.0,
-      "avg180": 2484.0,
+      "url": "https://www.amazon.com.tr/dp/B0B8NK58YZ?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/kmE-ilDUEnb5tvjuwSjErJa7JwPecG4tsRTXHMFLdvq--FLpchDPeaOiZOM6DksWC2onxK-95B90C_sqJ_WJeGSYkgJhR2egYYTaY24QNJTocc3LM-hq9dNhwYL5XdUPm4xq0BLHza802WKKc1eV81J55ysluJ7PsTbh6H9OD22a0qOTpO3aFUKpO5mseOaR4ubRWpr-FXX_Q1ejYwbEzyxTyCpaseLZetzr1GNcCvQXJocZFQC4Z91cWKNo1emNqzy5yeFr4ILbANZKA3M9RY1mT_tdD4sIJvmu4jR2k_bmpaSAU7ugRuPrabY4u5fUlKKMLWFt9tAVwAmonkxl1A.jpg",
+      "price": 3307.0,
+      "low180": 3307.0,
+      "avg180": 3307.0,
       "isLowest180": true,
-      "low60": 2484.0,
-      "avg60": 2484.0,
+      "low60": 3307.0,
+      "avg60": 3307.0,
       "daysTracked": 1,
       "history180": [
-        2484.0
+        3307.0
       ],
       "history60": [
-        2484.0
+        3307.0
       ]
     },
     {
@@ -5228,23 +5274,23 @@
       ]
     },
     {
-      "id": "amazon-burberry-hero-edp-erkek-parfümü-150",
-      "title": "Burberry Hero EDP Erkek Parfümü 150 ml",
+      "id": "amazon-the-humble-co-diş-beyazlatma-bandı",
+      "title": "The Humble Co. Diş Beyazlatma Bandı (Nane) Teeth Whitening Strips (Fresh Mint) 14 uygulama",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0B8NK58YZ?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/kmE-ilDUEnb5tvjuwSjErJa7JwPecG4tsRTXHMFLdvq--FLpchDPeaOiZOM6DksWC2onxK-95B90C_sqJ_WJeGSYkgJhR2egYYTaY24QNJTocc3LM-hq9dNhwYL5XdUPm4xq0BLHza802WKKc1eV81J55ysluJ7PsTbh6H9OD22a0qOTpO3aFUKpO5mseOaR4ubRWpr-FXX_Q1ejYwbEzyxTyCpaseLZetzr1GNcCvQXJocZFQC4Z91cWKNo1emNqzy5yeFr4ILbANZKA3M9RY1mT_tdD4sIJvmu4jR2k_bmpaSAU7ugRuPrabY4u5fUlKKMLWFt9tAVwAmonkxl1A.jpg",
-      "price": 3307.0,
-      "low180": 3307.0,
-      "avg180": 3307.0,
+      "url": "https://www.amazon.com.tr/dp/B0FPQV3HDJ?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/R0wjI4Fv-pVZqQ9KuibhPSLlbA5cufOwFUL7rO1_H32bIgy40hZz9uTIn3CXHQdIwZXrrUXJ2XQzM3Aw_Hn7pRX2XLVMUYB_bjaEGs9dIHey7QH4E4uQk1O3LhWc_irDih4UkcoAtxzu4NcuSSdxqupsy20LcR3Kx1_j2NP0mTXWgY1MuPaID_FFg_sYQ5GWasz32OBYu2ZqT1FgaCxgPbDwXzVQTKauUX98L2lx4svBD-Ex12-3QU6ujeMUMXUT-WtknqfC6ovVB8PqKhD5RZaK45-boo_Nu55lpHrDl5Pv6eDkDASeIoLZE0vPxCGFMCvmerXKk-q0Ue6Dkrkqag.jpg",
+      "price": 290.0,
+      "low180": 290.0,
+      "avg180": 290.0,
       "isLowest180": true,
-      "low60": 3307.0,
-      "avg60": 3307.0,
+      "low60": 290.0,
+      "avg60": 290.0,
       "daysTracked": 1,
       "history180": [
-        3307.0
+        290.0
       ],
       "history60": [
-        3307.0
+        290.0
       ]
     },
     {
@@ -5268,23 +5314,23 @@
       ]
     },
     {
-      "id": "amazon-the-humble-co-diş-beyazlatma-bandı",
-      "title": "The Humble Co. Diş Beyazlatma Bandı (Nane) Teeth Whitening Strips (Fresh Mint) 14 uygulama",
+      "id": "amazon-fellas-granola-antep-fıstığı-ve-kakao",
+      "title": "Fellas Granola Antep Fıstığı ve Kakao 200 gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FPQV3HDJ?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/R0wjI4Fv-pVZqQ9KuibhPSLlbA5cufOwFUL7rO1_H32bIgy40hZz9uTIn3CXHQdIwZXrrUXJ2XQzM3Aw_Hn7pRX2XLVMUYB_bjaEGs9dIHey7QH4E4uQk1O3LhWc_irDih4UkcoAtxzu4NcuSSdxqupsy20LcR3Kx1_j2NP0mTXWgY1MuPaID_FFg_sYQ5GWasz32OBYu2ZqT1FgaCxgPbDwXzVQTKauUX98L2lx4svBD-Ex12-3QU6ujeMUMXUT-WtknqfC6ovVB8PqKhD5RZaK45-boo_Nu55lpHrDl5Pv6eDkDASeIoLZE0vPxCGFMCvmerXKk-q0Ue6Dkrkqag.jpg",
-      "price": 290.0,
-      "low180": 290.0,
-      "avg180": 290.0,
+      "url": "https://www.amazon.com.tr/dp/B0DRVZHS6V?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/OmEmE2T7unsLFB7wUOlsCkbr5pyz_Crnep61hLs8QjGS5p7yRUFByWQzypl1D0-ccLNoK4l_IVemVoZRTh2dUMPRAsRnlM2I8iVFncOXgZOXDpXcBmugP2FIT1sUanCsScTCkCLN3vk5dL35Ct7m4DvCyMj9v3_J6Ob9HixE455C3CvuMh8DEpvH8NqsYsy2cYqYrgjt64dUoLSrBDb7rpS80g0P0pTMFx1LFMP_F0c4y91De4ftRqTz0x0IdbVn81_ZdvysnMLH6MrOFxp3IqFkbmuLscMIX-6S6oV48NgHoeCcvBfJnzPRL60Mc1Z0JWG8KFB4fr5QiiqGgMFxNQ.jpg",
+      "price": 116.0,
+      "low180": 116.0,
+      "avg180": 116.0,
       "isLowest180": true,
-      "low60": 290.0,
-      "avg60": 290.0,
+      "low60": 116.0,
+      "avg60": 116.0,
       "daysTracked": 1,
       "history180": [
-        290.0
+        116.0
       ],
       "history60": [
-        290.0
+        116.0
       ]
     },
     {
@@ -5308,23 +5354,23 @@
       ]
     },
     {
-      "id": "amazon-fellas-granola-antep-fıstığı-ve-kakao",
-      "title": "Fellas Granola Antep Fıstığı ve Kakao 200 gr",
+      "id": "amazon-amazon-günlük-i-htiyaç-ürünlerinde-geçerli",
+      "title": "Amazon Günlük İhtiyaç Ürünlerinde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DRVZHS6V?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/OmEmE2T7unsLFB7wUOlsCkbr5pyz_Crnep61hLs8QjGS5p7yRUFByWQzypl1D0-ccLNoK4l_IVemVoZRTh2dUMPRAsRnlM2I8iVFncOXgZOXDpXcBmugP2FIT1sUanCsScTCkCLN3vk5dL35Ct7m4DvCyMj9v3_J6Ob9HixE455C3CvuMh8DEpvH8NqsYsy2cYqYrgjt64dUoLSrBDb7rpS80g0P0pTMFx1LFMP_F0c4y91De4ftRqTz0x0IdbVn81_ZdvysnMLH6MrOFxp3IqFkbmuLscMIX-6S6oV48NgHoeCcvBfJnzPRL60Mc1Z0JWG8KFB4fr5QiiqGgMFxNQ.jpg",
-      "price": 116.0,
-      "low180": 116.0,
-      "avg180": 116.0,
+      "url": "https://www.amazon.com.tr/",
+      "image": "https://cdn4.telesco.pe/file/fwA42zZqx5gSg-r8BxOqMgWPawu9Jfn2cn6tWugVKPWiIVavwSfQ0hEVtKSavIJHXN_LED7LQ8IP6xuUO1uP88t3Dt133tmQtoMOo3Y1BzELS_ocK39lydwmnZX8sfNy97Dc3GdI3nT7QooPSzeVWzdTrf6MLbHwLG8ORpL8kvpJALWTvQzNM3jQORGkcwFWM6qrRZ81hyj1Vs4nm6sKFKUoaaRAgo1_0A-DcZqy_1MvlJzLkOSFm-qLsNHhgbL12PdI0nuqzvrvgCYxgCXK8Rochi5oMSNyK5t23hBnETlkGyvn9BFzEWOcPrtupoCB6xvyT5v8WOocM_CxElliIQ.jpg",
+      "price": 100.0,
+      "low180": 100.0,
+      "avg180": 100.0,
       "isLowest180": true,
-      "low60": 116.0,
-      "avg60": 116.0,
+      "low60": 100.0,
+      "avg60": 100.0,
       "daysTracked": 1,
       "history180": [
-        116.0
+        100.0
       ],
       "history60": [
-        116.0
+        100.0
       ]
     },
     {
@@ -5348,23 +5394,23 @@
       ]
     },
     {
-      "id": "amazon-amazon-günlük-i-htiyaç-ürünlerinde-geçerli",
-      "title": "Amazon Günlük İhtiyaç Ürünlerinde Geçerli 300 TL'ye 100 TL İndirim Kodu",
+      "id": "amazon-selpak-kaşmir-katkılı-3-katlı-tuvalet",
+      "title": "Selpak Kaşmir Katkılı 3 Katlı Tuvalet Kağıdı 32'li",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/",
-      "image": "https://cdn4.telesco.pe/file/fwA42zZqx5gSg-r8BxOqMgWPawu9Jfn2cn6tWugVKPWiIVavwSfQ0hEVtKSavIJHXN_LED7LQ8IP6xuUO1uP88t3Dt133tmQtoMOo3Y1BzELS_ocK39lydwmnZX8sfNy97Dc3GdI3nT7QooPSzeVWzdTrf6MLbHwLG8ORpL8kvpJALWTvQzNM3jQORGkcwFWM6qrRZ81hyj1Vs4nm6sKFKUoaaRAgo1_0A-DcZqy_1MvlJzLkOSFm-qLsNHhgbL12PdI0nuqzvrvgCYxgCXK8Rochi5oMSNyK5t23hBnETlkGyvn9BFzEWOcPrtupoCB6xvyT5v8WOocM_CxElliIQ.jpg",
-      "price": 100.0,
-      "low180": 100.0,
-      "avg180": 100.0,
+      "url": "https://www.amazon.com.tr/dp/B0GFBD5LS2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Rn-PxwaieBgVfhmtEsnpgU96EYYqFVjXjXVcqwCG9Vgo93qZRzPiOozIE0BduzBmd7_XXZ1ZGBri1VsqOr7Fdfnrg3PxA8Egn-SO8eC1j7zjcOtBGZnRkdtIjO7CpSKJ0SAWco349P0mPOjk7Bpix6pUB67GVW-p2iI5NmfL4PW6QYNxHOykqDzWjYsnhxQ26Hd12fbCnxG4zIOLbmAmG_KOgc-GnBxlI_UURLK35JQVsxvlXMCK_24scEC62zgCnyNB21mm8eUp3Slt3dsND9Ffov90HR9LzvaG9P7PPHcVdJD9msv1qK0fYEYdFdVDgUxWJJOHV1I5DOQkB3xxXw.jpg",
+      "price": 222.0,
+      "low180": 222.0,
+      "avg180": 222.0,
       "isLowest180": true,
-      "low60": 100.0,
-      "avg60": 100.0,
+      "low60": 222.0,
+      "avg60": 222.0,
       "daysTracked": 1,
       "history180": [
-        100.0
+        222.0
       ],
       "history60": [
-        100.0
+        222.0
       ]
     },
     {
@@ -5388,23 +5434,23 @@
       ]
     },
     {
-      "id": "amazon-selpak-kaşmir-katkılı-3-katlı-tuvalet",
-      "title": "Selpak Kaşmir Katkılı 3 Katlı Tuvalet Kağıdı 32'li",
+      "id": "amazon-pantene-onarıcı-koruyucu-şampuan-625-ml",
+      "title": "PANTENE Onarıcı & Koruyucu Şampuan 625 ml",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0GFBD5LS2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/Rn-PxwaieBgVfhmtEsnpgU96EYYqFVjXjXVcqwCG9Vgo93qZRzPiOozIE0BduzBmd7_XXZ1ZGBri1VsqOr7Fdfnrg3PxA8Egn-SO8eC1j7zjcOtBGZnRkdtIjO7CpSKJ0SAWco349P0mPOjk7Bpix6pUB67GVW-p2iI5NmfL4PW6QYNxHOykqDzWjYsnhxQ26Hd12fbCnxG4zIOLbmAmG_KOgc-GnBxlI_UURLK35JQVsxvlXMCK_24scEC62zgCnyNB21mm8eUp3Slt3dsND9Ffov90HR9LzvaG9P7PPHcVdJD9msv1qK0fYEYdFdVDgUxWJJOHV1I5DOQkB3xxXw.jpg",
-      "price": 222.0,
-      "low180": 222.0,
-      "avg180": 222.0,
+      "url": "https://www.amazon.com.tr/dp/B0DSQ6GKQV?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/nNA98KViV2cZKouJAImAn4nCpCwnprcy1_Ti33OGZ7An4uKV28_oqyzbz-pTLsbQCtCMCrbmbkvBBwektJLjsTdYM2BJ8xegjACIlCh2rPzLvZzH-KSrYys1IuUtzVF6ydPoZiGig6YYwuolYSGzXgcoIidQj6cOjWEC5OX3TuwcIYTmbEm5SkUhSbylxcaTBc-XP60hOymi5tnI8uE-itM9__CsywJ6Pb06fjoM4hnVHabB2v-1kBJ4Od-nSjV7YZ4qLHeS7Wqpvj6wnRuRqZLvC1xCXmQoX7k5XxdxQpZCtrWDI2H5l2WQSNBjJb5NDPGY90lNEuOiFw6dJLlE7Q.jpg",
+      "price": 108.0,
+      "low180": 108.0,
+      "avg180": 108.0,
       "isLowest180": true,
-      "low60": 222.0,
-      "avg60": 222.0,
+      "low60": 108.0,
+      "avg60": 108.0,
       "daysTracked": 1,
       "history180": [
-        222.0
+        108.0
       ],
       "history60": [
-        222.0
+        108.0
       ]
     },
     {
@@ -5428,23 +5474,23 @@
       ]
     },
     {
-      "id": "amazon-pantene-onarıcı-koruyucu-şampuan-625-ml",
-      "title": "PANTENE Onarıcı & Koruyucu Şampuan 625 ml",
+      "id": "amazon-deconox-paslanmaz-çelik-5-li-mutfak",
+      "title": "Deconox Paslanmaz Çelik 5’li Mutfak Seti, Paslanmaz Çelik Rende, Çırpıcı, Soyucu, Servis v",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DSQ6GKQV?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/nNA98KViV2cZKouJAImAn4nCpCwnprcy1_Ti33OGZ7An4uKV28_oqyzbz-pTLsbQCtCMCrbmbkvBBwektJLjsTdYM2BJ8xegjACIlCh2rPzLvZzH-KSrYys1IuUtzVF6ydPoZiGig6YYwuolYSGzXgcoIidQj6cOjWEC5OX3TuwcIYTmbEm5SkUhSbylxcaTBc-XP60hOymi5tnI8uE-itM9__CsywJ6Pb06fjoM4hnVHabB2v-1kBJ4Od-nSjV7YZ4qLHeS7Wqpvj6wnRuRqZLvC1xCXmQoX7k5XxdxQpZCtrWDI2H5l2WQSNBjJb5NDPGY90lNEuOiFw6dJLlE7Q.jpg",
-      "price": 108.0,
-      "low180": 108.0,
-      "avg180": 108.0,
+      "url": "https://www.amazon.com.tr/dp/B0CZ14NPDP?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/HLNHej0gW-CODhx9Md0PRt0xPt82GwauZ1RPJbdhCOSRh4QE6ajP0Dal27MlFr1yZv620lbOHujXi3KD996Eb3YVjobA1w0eDsifakNBES9yjLyHnM15i7yrf9pCKEckjyLiHrS7YYdSAMOCHvmwM6Vj0VKcacJwl80OnyvWJGc6yFbTevwbze_3jzFYipmybo8sWZedzSFaJckBDz0Xyq7UAxeAQMXk6GG9LzQ-RxWK8aiTSi3XE6c4qbuWRTQS0e7lpOlPXXt7nicpLn0hyyt1VCnhTGM0mBUAlxV5it4YMw7kn4ByfPCI93537YLVB1gHRuGXwfGV-be2JeVb_A.jpg",
+      "price": 255.0,
+      "low180": 255.0,
+      "avg180": 255.0,
       "isLowest180": true,
-      "low60": 108.0,
-      "avg60": 108.0,
+      "low60": 255.0,
+      "avg60": 255.0,
       "daysTracked": 1,
       "history180": [
-        108.0
+        255.0
       ],
       "history60": [
-        108.0
+        255.0
       ]
     },
     {
@@ -5468,23 +5514,23 @@
       ]
     },
     {
-      "id": "amazon-deconox-paslanmaz-çelik-5-li-mutfak",
-      "title": "Deconox Paslanmaz Çelik 5’li Mutfak Seti, Paslanmaz Çelik Rende, Çırpıcı, Soyucu, Servis v",
+      "id": "amazon-dardanel-kalite-tonla-zeytin-yağlı-ton",
+      "title": "DARDANEL Kalite Tonla Zeytin Yağlı Ton Balığı 2x140 gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CZ14NPDP?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/HLNHej0gW-CODhx9Md0PRt0xPt82GwauZ1RPJbdhCOSRh4QE6ajP0Dal27MlFr1yZv620lbOHujXi3KD996Eb3YVjobA1w0eDsifakNBES9yjLyHnM15i7yrf9pCKEckjyLiHrS7YYdSAMOCHvmwM6Vj0VKcacJwl80OnyvWJGc6yFbTevwbze_3jzFYipmybo8sWZedzSFaJckBDz0Xyq7UAxeAQMXk6GG9LzQ-RxWK8aiTSi3XE6c4qbuWRTQS0e7lpOlPXXt7nicpLn0hyyt1VCnhTGM0mBUAlxV5it4YMw7kn4ByfPCI93537YLVB1gHRuGXwfGV-be2JeVb_A.jpg",
-      "price": 255.0,
-      "low180": 255.0,
-      "avg180": 255.0,
+      "url": "https://www.amazon.com.tr/dp/B0CMHKV6D2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/dDgKVuSYqZQD0i1v5VGR5rIT4-OhZdgmD8FrdIoA7P1j4iyXx2_-cMQbSewCmy0r4L8tPsdC7HNSr-mAvPeGTJq4fMMT_vyW_5TQXLP2Y545oo-iwRdh3p0Q8hIE94KxYnzxEU6yyroM8jwtQAx9fL-D2tW2cX2tQo6v05uS0gND3tUxdZMRKfnDW1v6ilK_Rwyk9Mc2UyPwzzBreb2kSQw7oBJWhOmvE9NAco06RS5DzQyieXW6k80kxEl1rz0m-cKw955W_LMrI9iTTPuHqfPDGaJZdcDmvuIUXfowW4AhFQ7eAuavcHxXuPmMcW_4jiY-zJMEahJFS7iVyHDA9w.jpg",
+      "price": 170.0,
+      "low180": 170.0,
+      "avg180": 170.0,
       "isLowest180": true,
-      "low60": 255.0,
-      "avg60": 255.0,
+      "low60": 170.0,
+      "avg60": 170.0,
       "daysTracked": 1,
       "history180": [
-        255.0
+        170.0
       ],
       "history60": [
-        255.0
+        170.0
       ]
     },
     {
@@ -5508,23 +5554,23 @@
       ]
     },
     {
-      "id": "amazon-dardanel-kalite-tonla-zeytin-yağlı-ton",
-      "title": "DARDANEL Kalite Tonla Zeytin Yağlı Ton Balığı 2x140 gr",
+      "id": "amazon-milka-üzümlü-fındıklı-tablet-çikolata-80g",
+      "title": "Milka Üzümlü Fındıklı Tablet Çikolata 80g",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CMHKV6D2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/dDgKVuSYqZQD0i1v5VGR5rIT4-OhZdgmD8FrdIoA7P1j4iyXx2_-cMQbSewCmy0r4L8tPsdC7HNSr-mAvPeGTJq4fMMT_vyW_5TQXLP2Y545oo-iwRdh3p0Q8hIE94KxYnzxEU6yyroM8jwtQAx9fL-D2tW2cX2tQo6v05uS0gND3tUxdZMRKfnDW1v6ilK_Rwyk9Mc2UyPwzzBreb2kSQw7oBJWhOmvE9NAco06RS5DzQyieXW6k80kxEl1rz0m-cKw955W_LMrI9iTTPuHqfPDGaJZdcDmvuIUXfowW4AhFQ7eAuavcHxXuPmMcW_4jiY-zJMEahJFS7iVyHDA9w.jpg",
-      "price": 170.0,
-      "low180": 170.0,
-      "avg180": 170.0,
+      "url": "https://www.amazon.com.tr/dp/B0BN42XMJH?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/iEe7x3qPbOb0kiRmUUaXi3ZA5wrQWvXTWGVzpyxkflYaTXcqEDHVcQC-DDB0Mob4egINx4lNfWpJl-B2f0VcMM__NGdfGU8r1685HxrKXK-7s_EJdFHcFgucf1UVfpf7vnWfyWh4WBp7nqWPjAzh3NGVA6r8ClY0ic4u3gNFVzvtoeAjnzMHi3Wu8HSWEK5sUQ1tLmez3QH0fWdqmH2j2wrIL0eGBr3XmNAlp8psRMajxrZ09Ryy6LioiLcXY8eVw6JaBH5J7Mk2-eBXFevWojOAxkKcUUXp0Pa221RigOR08lI-uYxooNFUDhp9Qu_4RteP8VLvz-4Am5gTBETn3A.jpg",
+      "price": 59.0,
+      "low180": 59.0,
+      "avg180": 59.0,
       "isLowest180": true,
-      "low60": 170.0,
-      "avg60": 170.0,
+      "low60": 59.0,
+      "avg60": 59.0,
       "daysTracked": 1,
       "history180": [
-        170.0
+        59.0
       ],
       "history60": [
-        170.0
+        59.0
       ]
     },
     {
@@ -5548,11 +5594,11 @@
       ]
     },
     {
-      "id": "amazon-milka-üzümlü-fındıklı-tablet-çikolata-80g",
-      "title": "Milka Üzümlü Fındıklı Tablet Çikolata 80g",
+      "id": "amazon-milka-çilekli-tablet-çikolata-100g",
+      "title": "Milka Çilekli Tablet Çikolata 100g",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0BN42XMJH?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/iEe7x3qPbOb0kiRmUUaXi3ZA5wrQWvXTWGVzpyxkflYaTXcqEDHVcQC-DDB0Mob4egINx4lNfWpJl-B2f0VcMM__NGdfGU8r1685HxrKXK-7s_EJdFHcFgucf1UVfpf7vnWfyWh4WBp7nqWPjAzh3NGVA6r8ClY0ic4u3gNFVzvtoeAjnzMHi3Wu8HSWEK5sUQ1tLmez3QH0fWdqmH2j2wrIL0eGBr3XmNAlp8psRMajxrZ09Ryy6LioiLcXY8eVw6JaBH5J7Mk2-eBXFevWojOAxkKcUUXp0Pa221RigOR08lI-uYxooNFUDhp9Qu_4RteP8VLvz-4Am5gTBETn3A.jpg",
+      "url": "https://www.amazon.com.tr/dp/B07XVM9D29?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/P6xxJHCtyCH_EWs4mmtuzLIxZocuaBsMEHSz_EuzUNkWy-jMLSSVf4ZwiBFdDkufg8KwqCGy-pfCR5jLRxnGht9RWrYMrSUTvRzwbXyRqGmI059j9p8IcnBY9lrbsAnWinHzAtPr7bBYc8SUdl1q_iZgMLQaWB2dwlmjVDSTrVNmgjNifpzubwIrPjedqnmZldNxQHtm7n-zl14cZF_FSRZH_YXOfePhVh-gm6pXMNXsErSvh-VFJnVeAQrRVJrFkVhmfSA2Z3EF6BXQUaS8aTNlW8qhDA-TebvCtoqtfDsjGpfAHnaV8TGQZca-dW0-HDL9v35p9YTc-p2_4o2ReA.jpg",
       "price": 59.0,
       "low180": 59.0,
       "avg180": 59.0,
@@ -5588,23 +5634,23 @@
       ]
     },
     {
-      "id": "amazon-milka-çilekli-tablet-çikolata-100g",
-      "title": "Milka Çilekli Tablet Çikolata 100g",
+      "id": "amazon-milka-çikolata-rüyası-tablet-100g",
+      "title": "Milka Çikolata Rüyası Tablet 100g",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07XVM9D29?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/P6xxJHCtyCH_EWs4mmtuzLIxZocuaBsMEHSz_EuzUNkWy-jMLSSVf4ZwiBFdDkufg8KwqCGy-pfCR5jLRxnGht9RWrYMrSUTvRzwbXyRqGmI059j9p8IcnBY9lrbsAnWinHzAtPr7bBYc8SUdl1q_iZgMLQaWB2dwlmjVDSTrVNmgjNifpzubwIrPjedqnmZldNxQHtm7n-zl14cZF_FSRZH_YXOfePhVh-gm6pXMNXsErSvh-VFJnVeAQrRVJrFkVhmfSA2Z3EF6BXQUaS8aTNlW8qhDA-TebvCtoqtfDsjGpfAHnaV8TGQZca-dW0-HDL9v35p9YTc-p2_4o2ReA.jpg",
-      "price": 59.0,
-      "low180": 59.0,
-      "avg180": 59.0,
+      "url": "https://www.amazon.com.tr/dp/B0BN43C9XP?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/ok3684nWkjuOQe-CdgCllLcIbb1YXBC9pU_9Ts2Pl5R6s_cacX3LIRNpFF-JO0Hayv8dA1CTRK9dRzcI_EfBO1QSBRFs0D1cjD2V4TTZ5Duoo8ZR5FJ3Os5zSNeLP0sTwoMmj0TJpvCxZ-xZC_QnnU6wB1Ykzarrrs6NsHrKbOtm-bJLeSNZKaTpNL6lje_bD9-sdm0Fxx6RgxZh_bCK4dBexW68l_J9lqssm6SEBczRUAcY3mLI7WzriaxoJxfLEsF-Kzb_0x7eWvjOG_VgR66oQkrE5Mtixy1J8cBZDit-scuYwq1dwZ8O-mRGGuoV888KsML2rz27H1RGa32i_Q.jpg",
+      "price": 58.0,
+      "low180": 58.0,
+      "avg180": 58.0,
       "isLowest180": true,
-      "low60": 59.0,
-      "avg60": 59.0,
+      "low60": 58.0,
+      "avg60": 58.0,
       "daysTracked": 1,
       "history180": [
-        59.0
+        58.0
       ],
       "history60": [
-        59.0
+        58.0
       ]
     },
     {
@@ -5628,23 +5674,23 @@
       ]
     },
     {
-      "id": "amazon-milka-çikolata-rüyası-tablet-100g",
-      "title": "Milka Çikolata Rüyası Tablet 100g",
+      "id": "amazon-sığır-parça-etli-yetişkin-kedi-konserve",
+      "title": "Sığır Parça Etli Yetişkin Kedi Konserve 400 Gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0BN43C9XP?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/ok3684nWkjuOQe-CdgCllLcIbb1YXBC9pU_9Ts2Pl5R6s_cacX3LIRNpFF-JO0Hayv8dA1CTRK9dRzcI_EfBO1QSBRFs0D1cjD2V4TTZ5Duoo8ZR5FJ3Os5zSNeLP0sTwoMmj0TJpvCxZ-xZC_QnnU6wB1Ykzarrrs6NsHrKbOtm-bJLeSNZKaTpNL6lje_bD9-sdm0Fxx6RgxZh_bCK4dBexW68l_J9lqssm6SEBczRUAcY3mLI7WzriaxoJxfLEsF-Kzb_0x7eWvjOG_VgR66oQkrE5Mtixy1J8cBZDit-scuYwq1dwZ8O-mRGGuoV888KsML2rz27H1RGa32i_Q.jpg",
-      "price": 58.0,
-      "low180": 58.0,
-      "avg180": 58.0,
+      "url": "https://www.amazon.com.tr/dp/B09BJ1FYSM?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Kv_17ewGeXD0YnM8mQ6E8wyUBAaMRdckjq9V6-kXW0hSnsD1KoRGwk2Nxm0umlffW9vNAv9aWOtsewobjjIx0Zk9y9Pf0vO3bDjo0kjLGo_MMl-nazL2Y-7Py3LzOg-Jmu_8n72AWLJ56Krvb2TAS0mnEDG2RkDFbaGKAHFcRwSQeQ9870q0A0aEqOO7HRN4HiY7rtkHSzZLMZ7aC_1GbzH4IIuycmPd4c7PfLpHGWdzjyH0atieR6EQPOhcFL5vTdQfLJCUCyo1U53Y_5nOvBwtRG3eamT_LP8_3QYGU4t7KtgW28otKooMG0CiVVi8DNxCKc2QQhqPPX_HL0u6Tg.jpg",
+      "price": 33.0,
+      "low180": 33.0,
+      "avg180": 33.0,
       "isLowest180": true,
-      "low60": 58.0,
-      "avg60": 58.0,
+      "low60": 33.0,
+      "avg60": 33.0,
       "daysTracked": 1,
       "history180": [
-        58.0
+        33.0
       ],
       "history60": [
-        58.0
+        33.0
       ]
     },
     {
@@ -5668,23 +5714,23 @@
       ]
     },
     {
-      "id": "amazon-sığır-parça-etli-yetişkin-kedi-konserve",
-      "title": "Sığır Parça Etli Yetişkin Kedi Konserve 400 Gr",
+      "id": "amazon-efor-prime-label-demlik-poşet-çay",
+      "title": "Efor Prime Label Demlik Poşet Çay 48X3,2 g",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B09BJ1FYSM?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/Kv_17ewGeXD0YnM8mQ6E8wyUBAaMRdckjq9V6-kXW0hSnsD1KoRGwk2Nxm0umlffW9vNAv9aWOtsewobjjIx0Zk9y9Pf0vO3bDjo0kjLGo_MMl-nazL2Y-7Py3LzOg-Jmu_8n72AWLJ56Krvb2TAS0mnEDG2RkDFbaGKAHFcRwSQeQ9870q0A0aEqOO7HRN4HiY7rtkHSzZLMZ7aC_1GbzH4IIuycmPd4c7PfLpHGWdzjyH0atieR6EQPOhcFL5vTdQfLJCUCyo1U53Y_5nOvBwtRG3eamT_LP8_3QYGU4t7KtgW28otKooMG0CiVVi8DNxCKc2QQhqPPX_HL0u6Tg.jpg",
-      "price": 33.0,
-      "low180": 33.0,
-      "avg180": 33.0,
+      "url": "https://www.amazon.com.tr/dp/B0FHQJM7FB?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/WJbhtQNN2luApcoQHKF3Y70T9cFIWh_LC65A5a3fYB73qzytk78V_RE1Axa4loGmjz6HDwJJJoFmSAmzmkLqp4hKpYHp4_VpcjjmX-1ZFCqizL3VfNxh3QcTwN3oqLgI6DyqfiWwLXaKGarhwWYblkdafZ-ObMTxkw69EPNymyX3BPyfVKDn5de-h61dLKJ5tUBzSnyQz6a3eFkQEjsel8Ijk96dnJ9FN2HErTnaV7u5IuDxUPcLTXgg0Uqw_Kk1JfE5-0NoQ2RI3l9zMlQBxg9-6CmHoLqqpiMN0tH7VmuxBuClOkuiErG0ux82ABVxFOCXN0mtyLA9GP_uzFn6XQ.jpg",
+      "price": 56.0,
+      "low180": 56.0,
+      "avg180": 56.0,
       "isLowest180": true,
-      "low60": 33.0,
-      "avg60": 33.0,
+      "low60": 56.0,
+      "avg60": 56.0,
       "daysTracked": 1,
       "history180": [
-        33.0
+        56.0
       ],
       "history60": [
-        33.0
+        56.0
       ]
     },
     {
@@ -5708,23 +5754,23 @@
       ]
     },
     {
-      "id": "amazon-efor-prime-label-demlik-poşet-çay",
-      "title": "Efor Prime Label Demlik Poşet Çay 48X3,2 g",
+      "id": "amazon-vasagle-çalışma-masası-2-si-frenli",
+      "title": "Vasagle Çalışma Masası, 2'Si Frenli Toplam 4 Tekerlekli Bilgisayar Masası, Pc Masası, Pürü",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FHQJM7FB?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/WJbhtQNN2luApcoQHKF3Y70T9cFIWh_LC65A5a3fYB73qzytk78V_RE1Axa4loGmjz6HDwJJJoFmSAmzmkLqp4hKpYHp4_VpcjjmX-1ZFCqizL3VfNxh3QcTwN3oqLgI6DyqfiWwLXaKGarhwWYblkdafZ-ObMTxkw69EPNymyX3BPyfVKDn5de-h61dLKJ5tUBzSnyQz6a3eFkQEjsel8Ijk96dnJ9FN2HErTnaV7u5IuDxUPcLTXgg0Uqw_Kk1JfE5-0NoQ2RI3l9zMlQBxg9-6CmHoLqqpiMN0tH7VmuxBuClOkuiErG0ux82ABVxFOCXN0mtyLA9GP_uzFn6XQ.jpg",
-      "price": 56.0,
-      "low180": 56.0,
-      "avg180": 56.0,
+      "url": "https://www.amazon.com.tr/dp/B00QGNQY6O?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/LhTq5O_jMmUGGeS47esxxfpu94B9pNIB_x-7HTgH4UQjJJ_EyTYJz3pW9l7HtsBB-S_M3mRJsfuiptXRrhtm_QNgxHgMVQS53PruzZzDmxctJoDRde2HLcL7SF92rIX46O0UC5Qx3KMpe8NNvXr6K_LpDjE6hlj_D7CioBrBqD-EUEbvhRY0NFkW0kdDbuLlbG1LhotqYHhbphHT02e-gxOIR1_N627b-Jib9KjJ3ncZd0ocehv17FW6swgAZIJG2FFHevzauO1kGJZTUhoIqvlbBLuhOmIhlNWWSkzqzfhb8-6LeRe_ZDcZxH7kwuw7FRHjIHsIi9cSy6Z8BcSRcw.jpg",
+      "price": 2449.0,
+      "low180": 2449.0,
+      "avg180": 2449.0,
       "isLowest180": true,
-      "low60": 56.0,
-      "avg60": 56.0,
+      "low60": 2449.0,
+      "avg60": 2449.0,
       "daysTracked": 1,
       "history180": [
-        56.0
+        2449.0
       ],
       "history60": [
-        56.0
+        2449.0
       ]
     },
     {
@@ -5748,23 +5794,23 @@
       ]
     },
     {
-      "id": "amazon-vasagle-çalışma-masası-2-si-frenli",
-      "title": "Vasagle Çalışma Masası, 2'Si Frenli Toplam 4 Tekerlekli Bilgisayar Masası, Pc Masası, Pürü",
+      "id": "amazon-araç-oto-süpürgesi-şarjlı-120w-6",
+      "title": "Araç Oto Süpürgesi Şarjlı 120W 6.000Pa – Üfleme Özellikli Mini El Süpürgesi Oto Ofis Klavy",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B00QGNQY6O?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/LhTq5O_jMmUGGeS47esxxfpu94B9pNIB_x-7HTgH4UQjJJ_EyTYJz3pW9l7HtsBB-S_M3mRJsfuiptXRrhtm_QNgxHgMVQS53PruzZzDmxctJoDRde2HLcL7SF92rIX46O0UC5Qx3KMpe8NNvXr6K_LpDjE6hlj_D7CioBrBqD-EUEbvhRY0NFkW0kdDbuLlbG1LhotqYHhbphHT02e-gxOIR1_N627b-Jib9KjJ3ncZd0ocehv17FW6swgAZIJG2FFHevzauO1kGJZTUhoIqvlbBLuhOmIhlNWWSkzqzfhb8-6LeRe_ZDcZxH7kwuw7FRHjIHsIi9cSy6Z8BcSRcw.jpg",
-      "price": 2449.0,
-      "low180": 2449.0,
-      "avg180": 2449.0,
+      "url": "https://www.amazon.com.tr/dp/B0H2G8N15V?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/MuJMHPmAFU5958OpE62mn2iqDSbkZHnCtYdx4wSAh_a-3EQJ1jl9dfqGcBPAYvXNKOHarhX50fBo23CEbxQZxRAY3zCIXsFFs8wgbSLV_hPhZ6dx1RqoN-KS6sXQ4ToKxuIFxwBdOlNSNH-kq_xqV5ADVh9KDNZ5d1vWM94WjUufGzuDPzLU-QxRY0Bcw9HhrMw23vZ_EZ3WDsu5t-SyXPTsbDCWXhkUjw5JhNiF82Bj-aUK6VlAg-HfyZzeNXtKTwM53n37AYMuTmDL2umUzw5RNvuBiRDM7FZukj5-QVLH9CnY8AtcAbe2PyD-kKF1JWfBhEf1G7z-VzbYNXpJ7A.jpg",
+      "price": 300.0,
+      "low180": 300.0,
+      "avg180": 300.0,
       "isLowest180": true,
-      "low60": 2449.0,
-      "avg60": 2449.0,
+      "low60": 300.0,
+      "avg60": 300.0,
       "daysTracked": 1,
       "history180": [
-        2449.0
+        300.0
       ],
       "history60": [
-        2449.0
+        300.0
       ]
     },
     {
@@ -5788,23 +5834,23 @@
       ]
     },
     {
-      "id": "amazon-araç-oto-süpürgesi-şarjlı-120w-6",
-      "title": "Araç Oto Süpürgesi Şarjlı 120W 6.000Pa – Üfleme Özellikli Mini El Süpürgesi Oto Ofis Klavy",
+      "id": "amazon-gigabyte-anakart-amd-am5-matx-b850m",
+      "title": "GIGABYTE ANAKART AMD AM5 MATX B850M EAGLE WF7",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H2G8N15V?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/MuJMHPmAFU5958OpE62mn2iqDSbkZHnCtYdx4wSAh_a-3EQJ1jl9dfqGcBPAYvXNKOHarhX50fBo23CEbxQZxRAY3zCIXsFFs8wgbSLV_hPhZ6dx1RqoN-KS6sXQ4ToKxuIFxwBdOlNSNH-kq_xqV5ADVh9KDNZ5d1vWM94WjUufGzuDPzLU-QxRY0Bcw9HhrMw23vZ_EZ3WDsu5t-SyXPTsbDCWXhkUjw5JhNiF82Bj-aUK6VlAg-HfyZzeNXtKTwM53n37AYMuTmDL2umUzw5RNvuBiRDM7FZukj5-QVLH9CnY8AtcAbe2PyD-kKF1JWfBhEf1G7z-VzbYNXpJ7A.jpg",
-      "price": 300.0,
-      "low180": 300.0,
-      "avg180": 300.0,
+      "url": "https://www.amazon.com.tr/dp/B0GJ6Q88HB?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/WJw38U_qt0XZ8bTk0HNYF97buGShWO6Q6vxP9yCmWkPl3OJfVoK5S7nc6qUbnfG43PvOGLCPkRyjpYhusC1-t-vb_e--v3bk5gdMIqXG2-Mbn5qMlAzb8hyyGdErf1k6CubVg-HTkLeQ4pZxkztQcAnRDmV_c9ek_whT3XpwUOaal5ZpSpt9WMhOzqeMTaS4Qxc-6NB1yi46Bm20oKRnQv_dy7NlgI9ITIf1RKRJKRsPML25hWRe2-V-fEGcx_qdCJqpMeMzcTWVWI7pi0zBtqJFjp5F80sbovp6NW7htpdFKzZZFFO5aHboieQMGEv_PMddxS8phE4PHaHzMeocHw.jpg",
+      "price": 8500.0,
+      "low180": 8500.0,
+      "avg180": 8500.0,
       "isLowest180": true,
-      "low60": 300.0,
-      "avg60": 300.0,
+      "low60": 8500.0,
+      "avg60": 8500.0,
       "daysTracked": 1,
       "history180": [
-        300.0
+        8500.0
       ],
       "history60": [
-        300.0
+        8500.0
       ]
     },
     {
@@ -5828,23 +5874,23 @@
       ]
     },
     {
-      "id": "amazon-gigabyte-anakart-amd-am5-matx-b850m",
-      "title": "GIGABYTE ANAKART AMD AM5 MATX B850M EAGLE WF7",
+      "id": "amazon-beypazarı-karadut-frenk-aromalı-maden-suyu",
+      "title": "Beypazarı Karadut Frenk Aromalı Maden Suyu (24x200ml)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0GJ6Q88HB?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/WJw38U_qt0XZ8bTk0HNYF97buGShWO6Q6vxP9yCmWkPl3OJfVoK5S7nc6qUbnfG43PvOGLCPkRyjpYhusC1-t-vb_e--v3bk5gdMIqXG2-Mbn5qMlAzb8hyyGdErf1k6CubVg-HTkLeQ4pZxkztQcAnRDmV_c9ek_whT3XpwUOaal5ZpSpt9WMhOzqeMTaS4Qxc-6NB1yi46Bm20oKRnQv_dy7NlgI9ITIf1RKRJKRsPML25hWRe2-V-fEGcx_qdCJqpMeMzcTWVWI7pi0zBtqJFjp5F80sbovp6NW7htpdFKzZZFFO5aHboieQMGEv_PMddxS8phE4PHaHzMeocHw.jpg",
-      "price": 8500.0,
-      "low180": 8500.0,
-      "avg180": 8500.0,
+      "url": "https://www.amazon.com.tr/dp/B08YK1NW98?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Z4c0z8OeC8a3Z2s4TAPxbU1tLOfSDEje4MT9WKhgUwsl-Qalsaghbhnp8W_r6Jh0cuwb3GsrjUAwn9s_OkbFmbwiCvoYxgXY6C9IklGMv8AsYDCvsNnC-w6C2zDjZXVKhPK2f_x2_YIVWVmjuJfAHo7h-KoCNtJgIeUD5gQ28uN24JGhf_0sbsxKBVt37TiOEN3hKLFI6Gx4q3u8ldi3J1pX4Y9HMjtVLeccWFbA_v8odH5fymaA96_0XHnjQDuoQ-TLdyjz_QFNgd8WCpiLgU_Y2DVfD1sInCbL5MMUDCH5Sra-wKeYogcyGZyiOJXha2x6WEzw1yzRmrudvd84-A.jpg",
+      "price": 215.0,
+      "low180": 215.0,
+      "avg180": 215.0,
       "isLowest180": true,
-      "low60": 8500.0,
-      "avg60": 8500.0,
+      "low60": 215.0,
+      "avg60": 215.0,
       "daysTracked": 1,
       "history180": [
-        8500.0
+        215.0
       ],
       "history60": [
-        8500.0
+        215.0
       ]
     },
     {
@@ -5868,23 +5914,23 @@
       ]
     },
     {
-      "id": "amazon-beypazarı-karadut-frenk-aromalı-maden-suyu",
-      "title": "Beypazarı Karadut Frenk Aromalı Maden Suyu (24x200ml)",
+      "id": "amazon-balparmak-çıtkapak-yayla-çiçek-balı-600",
+      "title": "Balparmak Çıtkapak Yayla Çiçek Balı 600 gr",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B08YK1NW98?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/Z4c0z8OeC8a3Z2s4TAPxbU1tLOfSDEje4MT9WKhgUwsl-Qalsaghbhnp8W_r6Jh0cuwb3GsrjUAwn9s_OkbFmbwiCvoYxgXY6C9IklGMv8AsYDCvsNnC-w6C2zDjZXVKhPK2f_x2_YIVWVmjuJfAHo7h-KoCNtJgIeUD5gQ28uN24JGhf_0sbsxKBVt37TiOEN3hKLFI6Gx4q3u8ldi3J1pX4Y9HMjtVLeccWFbA_v8odH5fymaA96_0XHnjQDuoQ-TLdyjz_QFNgd8WCpiLgU_Y2DVfD1sInCbL5MMUDCH5Sra-wKeYogcyGZyiOJXha2x6WEzw1yzRmrudvd84-A.jpg",
-      "price": 215.0,
-      "low180": 215.0,
-      "avg180": 215.0,
+      "url": "https://www.amazon.com.tr/dp/B07D8Y1K3C?btn_type=ss&btn_ref=srctok-02f3955be9b1e182&th=1",
+      "image": "https://cdn4.telesco.pe/file/Ypjzi2Uwd08jOgQqaP_NCBJckdRSw7zStU3frG5QvX8O6GPXLzYLNFz4ptzic70nNnaXhwmoe62d5O5vMl8XUiwtz5F9A4ONDFBxZ3Lm-5KMnrOET4g5Ia3OFUrTwDyMZIpME8gIZ6xUpxc4Zx2AQb4QIarSWqt32aaxwQMa1Tr3_abiJPnnioRh9QSPcc9FgsdAyrB1dGLagr9wUj4t1d_wgTbiJZ2phVw1outihUKADyxHMoz1vLLGz_wlYZ9rF-lPPQThU-q4b_NWSqLoyN6DLSwtizW3ILMfCiTpnVBzmAfGj4vzy9NlizDcYa5gKsAE5IlVy5g7O0xUrJDnIg.jpg",
+      "price": 350.0,
+      "low180": 350.0,
+      "avg180": 350.0,
       "isLowest180": true,
-      "low60": 215.0,
-      "avg60": 215.0,
+      "low60": 350.0,
+      "avg60": 350.0,
       "daysTracked": 1,
       "history180": [
-        215.0
+        350.0
       ],
       "history60": [
-        215.0
+        350.0
       ]
     },
     {
@@ -5908,23 +5954,23 @@
       ]
     },
     {
-      "id": "amazon-balparmak-çıtkapak-yayla-çiçek-balı-600",
-      "title": "Balparmak Çıtkapak Yayla Çiçek Balı 600 gr",
+      "id": "amazon-fusetea-kavun-ve-çilek-aromalı-soğuk",
+      "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07D8Y1K3C?btn_type=ss&btn_ref=srctok-02f3955be9b1e182&th=1",
-      "image": "https://cdn4.telesco.pe/file/Ypjzi2Uwd08jOgQqaP_NCBJckdRSw7zStU3frG5QvX8O6GPXLzYLNFz4ptzic70nNnaXhwmoe62d5O5vMl8XUiwtz5F9A4ONDFBxZ3Lm-5KMnrOET4g5Ia3OFUrTwDyMZIpME8gIZ6xUpxc4Zx2AQb4QIarSWqt32aaxwQMa1Tr3_abiJPnnioRh9QSPcc9FgsdAyrB1dGLagr9wUj4t1d_wgTbiJZ2phVw1outihUKADyxHMoz1vLLGz_wlYZ9rF-lPPQThU-q4b_NWSqLoyN6DLSwtizW3ILMfCiTpnVBzmAfGj4vzy9NlizDcYa5gKsAE5IlVy5g7O0xUrJDnIg.jpg",
-      "price": 350.0,
-      "low180": 350.0,
-      "avg180": 350.0,
+      "url": "https://www.amazon.com.tr/dp/B0DXFR7W9V?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/dNsOT1uyQunDuwLus53PaWkRAzoiUhkjXhcLDDwegamyZgdj7n0PLtEICq3DF1Z01CA62hk0c1-yrXB4K1lL2Qfomn5utH4hMYCuV_5xf8y-blacWcbpVGbsWELjSlv9g08MFOEIXxqYsNlPA1yO0A1IYQql7wITfcZHgdIOMyCZnAi2j1mCCiS8xojWA9eKLS7ZEjGgkrNz4p2TkTQYIq3-O0YNennBMbydih1gmjx5BVbOSBWwq_6T9RZKjwNHgALxK6P_EjfR-SGjAXFttsBqJ4imYg8RIpg_TUBNx6IOmrjeRfOMhcLoGq0icFYSIfsjHP0h0YwqhLuaxuwXFw.jpg",
+      "price": 326.0,
+      "low180": 326.0,
+      "avg180": 326.0,
       "isLowest180": true,
-      "low60": 350.0,
-      "avg60": 350.0,
+      "low60": 326.0,
+      "avg60": 326.0,
       "daysTracked": 1,
       "history180": [
-        350.0
+        326.0
       ],
       "history60": [
-        350.0
+        326.0
       ]
     },
     {
@@ -5948,23 +5994,23 @@
       ]
     },
     {
-      "id": "amazon-fusetea-kavun-ve-çilek-aromalı-soğuk",
-      "title": "Fusetea Kavun ve Çilek Aromalı Soğuk Çay Kutu 12x330 ml",
+      "id": "amazon-pınar-3-3-yağlı-süt-1",
+      "title": "Pınar %3.3 Yağlı Süt 1 L",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DXFR7W9V?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/dNsOT1uyQunDuwLus53PaWkRAzoiUhkjXhcLDDwegamyZgdj7n0PLtEICq3DF1Z01CA62hk0c1-yrXB4K1lL2Qfomn5utH4hMYCuV_5xf8y-blacWcbpVGbsWELjSlv9g08MFOEIXxqYsNlPA1yO0A1IYQql7wITfcZHgdIOMyCZnAi2j1mCCiS8xojWA9eKLS7ZEjGgkrNz4p2TkTQYIq3-O0YNennBMbydih1gmjx5BVbOSBWwq_6T9RZKjwNHgALxK6P_EjfR-SGjAXFttsBqJ4imYg8RIpg_TUBNx6IOmrjeRfOMhcLoGq0icFYSIfsjHP0h0YwqhLuaxuwXFw.jpg",
-      "price": 326.0,
-      "low180": 326.0,
-      "avg180": 326.0,
+      "url": "https://www.amazon.com.tr/dp/B005OTWZE6?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/H1_guUKV9rXA6EaCte4kRvAF75ho2LhCwu-UdAGK0bEQ4iT-tq5cuyZ4b7fRJNOvRDT6ttpMT15U9FLsmLJ6yFCg5CkyPhSC180esmU_Xv2k2sEbgCZfUOge7Dct6hZVweRhvTnNT6vcjK_5IEclwamR31PKX1LEjQrLSn5WsN6EI9Ii96Y8MBTRlt7sFdIiPHtrTySmBxDX1osLCY6YS5C42V_sJNiH2DaHtoRjJkElzePwg726gBsShtrVqhWqGoYhiw_VnNUlVgfWS_XKi4-cQtZcLW0WXhTkGjktIGjbIKSduIjiVsnB5vyCOzVUs87p4s_bAnCrm1QKo-sMNw.jpg",
+      "price": 48.0,
+      "low180": 48.0,
+      "avg180": 48.0,
       "isLowest180": true,
-      "low60": 326.0,
-      "avg60": 326.0,
+      "low60": 48.0,
+      "avg60": 48.0,
       "daysTracked": 1,
       "history180": [
-        326.0
+        48.0
       ],
       "history60": [
-        326.0
+        48.0
       ]
     },
     {
@@ -5985,26 +6031,6 @@
       ],
       "history60": [
         400.0
-      ]
-    },
-    {
-      "id": "amazon-pınar-3-3-yağlı-süt-1",
-      "title": "Pınar %3.3 Yağlı Süt 1 L",
-      "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B005OTWZE6?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-      "image": "https://cdn4.telesco.pe/file/H1_guUKV9rXA6EaCte4kRvAF75ho2LhCwu-UdAGK0bEQ4iT-tq5cuyZ4b7fRJNOvRDT6ttpMT15U9FLsmLJ6yFCg5CkyPhSC180esmU_Xv2k2sEbgCZfUOge7Dct6hZVweRhvTnNT6vcjK_5IEclwamR31PKX1LEjQrLSn5WsN6EI9Ii96Y8MBTRlt7sFdIiPHtrTySmBxDX1osLCY6YS5C42V_sJNiH2DaHtoRjJkElzePwg726gBsShtrVqhWqGoYhiw_VnNUlVgfWS_XKi4-cQtZcLW0WXhTkGjktIGjbIKSduIjiVsnB5vyCOzVUs87p4s_bAnCrm1QKo-sMNw.jpg",
-      "price": 48.0,
-      "low180": 48.0,
-      "avg180": 48.0,
-      "isLowest180": true,
-      "low60": 48.0,
-      "avg60": 48.0,
-      "daysTracked": 1,
-      "history180": [
-        48.0
-      ],
-      "history60": [
-        48.0
       ]
     },
     {
@@ -10911,7 +10937,7 @@
       "id": "amazon-amazon-mutfak-alışverişlerinizde-geçerli-2-000",
       "title": "Amazon Mutfak Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-0ae59e78cb2c76b6",
+      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-5765b6251c989405",
       "image": "https://cdn4.telesco.pe/file/qfmPtb6iDXqU3ElMH065pkg3MhU0cjgdd16hmZssLJivY94EkkGj1oX6Ud6nRTgvn0-OUI6A0qfPD4ABAFxtfeUAhLwmh473PPmYE2SnoOydua5BSontz1erAdfGt5KOYPys1ZTIYqUs8m6MhOWifpPzDK4JoCrHciNBL-PGkSx1wfLWenjG9aS_QucwNRUwqu7ulZ0NpJ124crJkDRonUsog_nPO5y7xeJM7riw02jY73lx4inEfeb-9JKGcC-6aBOlb46a-8Z5DrHUkG1jvXPiFI9GJ1TsfnBvTmGFixNVDmlLMGacry_WR6OxJsKmapH_BifCz1uMe1HuFPLjIA.jpg",
       "price": 400.0,
       "low180": 400.0,
@@ -11071,7 +11097,7 @@
       "id": "amazon-salomon-erkek-xa-pro-3d-arazi",
       "title": "kod bitti",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DYDWWMB3?btn_type=ss&btn_ref=srctok-0fc61352665c5d3f&th=1&psc=1",
+      "url": "https://www.amazon.com.tr/dp/B0DYDWWMB3?btn_type=ss&btn_ref=srctok-17d439c1656d6921&th=1&psc=1",
       "image": "https://cdn4.telesco.pe/file/G7pA4-DlkU3jqtx1qLxGxgMDdWxlLnEwNIpfdLHSjFczIKkEJ2XXG-7MvOd_Y8sTNyjox3i5mN7AEo4puSOPJtKG3vbOKWU22NN6YkC75xjITEmsUCF-3X58hYbjL4LQejZdXVI6yIndj28H2_8j38XnO6Yvzpin64AgHqoffGWSoPzlaiguHaDzqNLZ9fnn4OJucZeSL7BMsIWXsE4dtvAlmT1GG5_CVH1G8KavSDmyhlz99zV2Nr3TTWL-tHMLEXyMcPNAEeXbd7X4uN8TTDKiIludGXfa42_yaLGzYTzaM8EdrJ_qHhutl8vWLtxJGIyh_q0lHVgZREsy17Xljw.jpg",
       "price": 3417.0,
       "low180": 3417.0,
@@ -12131,8 +12157,8 @@
       "id": "amazon-powertec-tr-701-profesyonel-saç-kurutma",
       "title": "Powertec TR-701 Profesyonel Saç Kurutma & Fön Makinesi",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07K9985B9/ref=cm_sw_r_as_gl_api_gl_i_B2W9FTQ7JVXM6Z612KKQ?btn_type=ss&btn_ref=srctok-14d33a9627468649",
-      "image": "https://cdn4.telesco.pe/file/YoHcTWVrjxOQejwBStOMpvGSqlr7cZz3yXE3Q0r_CX0v4EllPUBStZfN-rUOjO5BiyMN7XOftf2HSkrzkBgu6yuUqPd_zgn-pFx0i3RnWoKIGpyalIfeKh5_UnSn_wQSGZTOUUAqi4BeeZqVsdAwV47K3EKR8jFoBKGplGp9vGHcX6-yEY1J5f9uKBzyO1p-THKxzOQkz3MkmpKlmv57IYyUy4ODOdcmjiKCJln8QKQ8rU5_agfdszgjMu9ieWZqHne38Gm96l0QCNtqEpcOC1F0mxFZvYZ1mx37MZ7x73NPcxp_WAIbI5UKZqnE2QKyzxvbN-1jAHQDEXYyBj8APA.jpg",
+      "url": "https://www.amazon.com.tr/dp/B07K9985B9?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/hH0alGYgVy3KIClbEg3wLE0XnCAFs7UVpGpd99e89ZubWB4MXwMoWB6ip2J7tgLuHI06yey1Oxd5DTrea568OBOfBVrwITh_W1-m_a43qrRsZt3ADzuGYCixtwfFNVttTUhQ64X1HXqsgziLH_KiQm63mFJxjuJUdkCs66BjicM6jKQ0OITBYZPpjbwFuy3AOhTrSug4N4L7FhFZFzWrQZyZSdRLYhNAkJwufRDP4Go097dBqbdmXPQmlUtEbwK3zviizI8gHR2S3C52TxYeljmHHDRZ9Ihy3logNYR0aJYw2DTlpQCHXVQwG4jTh9dfeKCfILKuhAAtw51AnJ4cSA.jpg",
       "price": 737.0,
       "low180": 737.0,
       "avg180": 737.0,
@@ -12149,10 +12175,10 @@
     },
     {
       "id": "amazon-philips-5000serisi-10in1-erkek-bakım-seti",
-      "title": "Philips 5000 Series MG5922/15 10in1 Islak Kuru Erkek Bakım Seti",
+      "title": "Philips 5000Serisi 10in1, Erkek Bakım Seti,Yüz/Saç/Vücut/Sakal Tıraş Makinesi, Islak&Kuru,",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0G8CGL9TN/ref=cm_sw_r_as_gl_api_gl_i_dl_ZZRSG221ABJNM40SZF1G?btn_type=ss&btn_ref=srctok-67e9d512f52889fc",
-      "image": "https://cdn4.telesco.pe/file/CaHUPRkYLiUFq_WKe1luUcZYADV5X7yEKcy6Zo8P49yiy6TwrlBxq8eZRB5OGl7s-6Kk8H_QAKtT335PZu6LlJ3lurmNkWgj379Qj3rX5gxKgnVmgbo9R3RCeNHFhCrOuCl3XO7ZNgd7-8PaXq9s4RUveB0VmPCbWjXuizG4r5ZrYh-9_fLN6SaZ6hXsd5ZKulkAqwgdy_VdAV0PNmnKTX-UvUfDqlleDeVLp9rdkIu_dAaMJJhtr6KpTFHe_S3mFzhPf9HxPN1fGgW5jfM_Ge_2wewpwg2PEWMoOkOGgPeN8sB5QssLLge13O0MkikedDqr057YFVXNAb-wCu-dTA.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0G8CGL9TN?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Dqd8cIE2WkTE9UVWxuDuCRNuZ0EmOhlQVIfVx4XZ5bCPy0iRW-PobbCZh0fk-14m4ocJN2ohWZ7UXpEtrbk10eUkzcbrLpxgWZzFIcmWV-hpX5Xls30KsWUcaXcBoky4ftbGHIYq9Ftv6dI1Q8iVTnCHinxaSv23i0QHLDVucAADDb7znaXulBIOGq5HBouAVgIT3uT4Qgr6vb7RzYvHmglkJFLM_YB72WViICcm0JVUboM_9bJuQn0mXk5kdApWkq9hsSXUtyHPO7q8dbTadBCQzwWxlgPK5uzV0lq4wONGhJZYAlMRIwqyE6_yt3mOHDBkq4Ww5AKrFbdnkH9nLQ.jpg",
       "price": 1305.0,
       "low180": 1305.0,
       "avg180": 1305.0,
@@ -12311,7 +12337,7 @@
       "id": "amazon-toshiba-canvio-partner-2-tb-taşınabilir",
       "title": "Toshiba Canvio Partner 2 TB taşınabilir 2, 5 inç harici HDD",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0BGXZRKQN/ref=cm_sw_r_as_gl_api_gl_i_dl_0V01VBJFX4JSGXC309ZC?btn_type=ss&btn_ref=srctok-57aff3a949967a03",
+      "url": "https://www.amazon.com.tr/dp/B0BGXZRKQN/ref=cm_sw_r_as_gl_api_gl_i_dl_0V01VBJFX4JSGXC309ZC?btn_type=ss&btn_ref=srctok-42122e7c7a909d11",
       "image": "https://cdn4.telesco.pe/file/Elz6BWWuFNTEBdsz61Ha24GKi6Tnj2iIyLnuMQ2rYwzgp13B_9PnbAuCFOTEIgD_fZTKozepJGNuCbNMnZ4ZMGvcZSNIAeM3RJTfFlAbVLdXccs020RTR7GJM0Rq9y4uGNbC6wpa0cyr-MCwZ7vU8CjeeAz54xpgALFFt2nqdrKi3Tef5ww-jAy6HGhtby-B8q6kNd0QKeNbIgG_Xv_KnBJQvqOfCUC6OVxTE-dKgKvemr2WcAA7NR-w-FOb_LSGpEVi_wvGfuNelmjO9XIwPziiJTkPQG85S_I3T8OfaLxcRdzQbMPE4gFuW_5iRAS6-LLU4Yuvk4uBCOTmzxa5SQ.jpg",
       "price": 4499.0,
       "low180": 4499.0,
@@ -12345,6 +12371,106 @@
       ],
       "history60": [
         14199.0
+      ]
+    },
+    {
+      "id": "amazon-asus-rog-pelta-beyaz-kablosuz-oyun",
+      "title": "ASUS ROG Pelta Beyaz Kablosuz Oyun Kulaklığı (BT Mikrofon | Speednova 2.4GHz, USB-C, Hafif",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0FLDBZMWP?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/JCAetHLFBQMbwo3_rY-mnaHnvy5NdyoYGDlaQ4uFDRVP0kK0RJbChuyDKivPQPyEECx4f43JSmxKiBfHnN7kObXykepFQ5D5vI8ubouv211qK-YugVCr96_FDvgAJgXTrA9uCcQ7t514DoYVi1iusWmLpKB2pWD27tPsuOZwDOGOUebSZEyG2w_NoFMxOSd4NW1Rx5Lnrzw4AmOmoXpA_P1uVyhinBPZyI_tqD5Ru_m9RGeKZUO-XJEBJsj6KQkd9fo972e7osITxwyu0IESAfvKOvUBqOwEFbwwmMnHngpzg3pCCQGqGxvsVjh6TsnV8CQserBzVqcPLl6K0injJQ.jpg",
+      "price": 4689.0,
+      "low180": 4689.0,
+      "avg180": 4689.0,
+      "isLowest180": true,
+      "low60": 4689.0,
+      "avg60": 4689.0,
+      "daysTracked": 1,
+      "history180": [
+        4689.0
+      ],
+      "history60": [
+        4689.0
+      ]
+    },
+    {
+      "id": "amazon-adidas-terrex-hikster-lt-w-unisex",
+      "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı KJ3091 Kahverengi",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0HTS2DCVR?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/QSjf8HgY0a0vXzkURfHnmoVvm6PgS8Unkj0HB8meTjTVwsR489MyvOkOLqWJyI-5fjSb3WWrWFaiWR8VSQKElHmhcPHSf_DBO2xBL8-gRzERN9l36jsmUBva1UVEs3sAdpvdm7SpRPdvucM0deIvVBCvJZBnuYzfAt01HLeCwoACly51vD_eEJkyvhbePixn_woPhyJbEoyJCfj7mfSRwCKSbCj9NOHvTysYzPAjO7x0em5AEpNi132xlwV6WK0u5HTSypBlFb3X_Gezzwwd5ikiQol0AOHnAaAOresdWsfYAKG54WAg3E8UwPcWWNLcm9tU7POnjG26WDzK48meDg.jpg",
+      "price": 2319.0,
+      "low180": 2319.0,
+      "avg180": 2319.0,
+      "isLowest180": true,
+      "low60": 2319.0,
+      "avg60": 2319.0,
+      "daysTracked": 1,
+      "history180": [
+        2319.0
+      ],
+      "history60": [
+        2319.0
+      ]
+    },
+    {
+      "id": "amazon-adidas-terrex-rockadia-w-unisex-outdoor",
+      "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı KZ9170 Siyah",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0H7SHNKDW?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/lHgAgTZuK6CgqQHaKm9U5IErQPka6iHvCN5UQa0GkQtyv1G11mlz4Ad8iTHKpEmTKV8iuA7D4bs2N9JNXdtO-luXh6s9CeiK6b-Bfpjv9Ttpzkb_JNv70mf0qihOS76yt6M8wtajoM9oDjGkLUs_rCtc9HJyIyJhJtYhWzIngd3PV2IJYae7b5YXFniIoOGglFwWgUsFiBB6kOjvJfgSnKphpGFOZU8qgHFIWN287uGKqCoXWBN8iptdoD2cnAl9ADgKZVCqcHUx-NdNtvy9-ZxIfT-isxmu4QkJBd2Jy2rCe-omORkKNxIWKCIyCjkbIIieo1GQFbIn48LKSGpZlA.jpg",
+      "price": 1983.0,
+      "low180": 1983.0,
+      "avg180": 1983.0,
+      "isLowest180": true,
+      "low60": 1983.0,
+      "avg60": 1983.0,
+      "daysTracked": 1,
+      "history180": [
+        1983.0
+      ],
+      "history60": [
+        1983.0
+      ]
+    },
+    {
+      "id": "amazon-adidas-terrex-hikster-lt-outdoor-ayakkabı",
+      "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0HTS7XH97/ref=cm_sw_r_as_gl_api_gl_i_dl_P4FNAHGRAD0WAVB7Z68J?btn_type=ss&btn_ref=srctok-4e7f8e4253d22f88",
+      "image": "https://cdn4.telesco.pe/file/MD-wO99UMNuHSA9jZ3AjgWq8EojEGJEq3hYKYPtvUpgLYSXLoRqSSXbVb9cVTBudfx6mRKoWMDg2YrWz0qJVcrpmp1WoipQ2aYZBUNZx93iTSSM6nMMQ4loDSGDqZz_HPe1icLiA_2gDhyTGXnu8gvhEP9uyw0XXBO6DyCnMIggui2vc2Sl5b_rYacbbpIubgHaJ_Gwutl6bR7lcH2XdcD6qgVvhI2TwQEA8FCx3GzvME925WjUQ4RmK12V6pX5WjXaWyjnLXkTsAbNpoUQ_0KiP7nRbrWBkLgCy9xiodc2VRvWdMO3HHmfpKjths3dOB2FKrsWlrbZln2GDjJzzjQ.jpg",
+      "price": 2319.0,
+      "low180": 2319.0,
+      "avg180": 2319.0,
+      "isLowest180": true,
+      "low60": 2319.0,
+      "avg60": 2319.0,
+      "daysTracked": 1,
+      "history180": [
+        2319.0
+      ],
+      "history60": [
+        2319.0
+      ]
+    },
+    {
+      "id": "amazon-adidas-terrex-rockadia-erkek-outdoor-ayakkabı",
+      "title": "Adidas Terrex Rockadia Erkek Outdoor Ayakkabı",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0HD7RHRRW/ref=cm_sw_r_as_gl_api_gl_i_JGV24QKXABNM56KVRDFT?btn_type=ss&btn_ref=srctok-4c2aadb7dfc2d39d",
+      "image": "https://cdn4.telesco.pe/file/q9DBNyUae9s60X0nPotxRwZZfIKx2byiOkY__8rOFgmS-FQKLXl3k_fqF5tGCy8rdk7gWVRoc5DhgHhoMgF261exK7Ne6SaJO6EpHByvH6YbTZG7hWSc5xJ4lQtWTtEOnIBP1O2IyccPgqfmGJ3imQxUg6pLWwNsiuIWzdQkkNuNDjzaAG_UmMILATFxTJXilFsiuzbn3q5DUI8eBgNRNv4ZUdtdnISw6fgo27zbk9eUuEDqMy89F3W20nI4rV2scPo8PnQOZRVIo0SWvk4y4dQl4w4uHfR7VwWllmTAlmDi1c5ZNa-5a-4wuwrkGeohvga-iozr0Mk7ETxWZZlSRg.jpg",
+      "price": 2182.0,
+      "low180": 2182.0,
+      "avg180": 2182.0,
+      "isLowest180": true,
+      "low60": 2182.0,
+      "avg60": 2182.0,
+      "daysTracked": 1,
+      "history180": [
+        2182.0
+      ],
+      "history60": [
+        2182.0
       ]
     },
     {
@@ -12419,7 +12545,7 @@
       "id": "amazon-63-187",
       "title": "62429₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HCZ6NCYX/ref=cm_sw_r_as_gl_apa_gl_i_dl_RXQ8AA99KDPXNDV3GYB8?btn_type=ss&btn_ref=srctok-05c6145df6d6fa4e",
+      "url": "https://www.amazon.com.tr/dp/B0HCZ6NCYX/ref=cm_sw_r_as_gl_apa_gl_i_dl_RXQ8AA99KDPXNDV3GYB8?btn_type=ss&btn_ref=srctok-0855fa9e4c3bb4e5",
       "image": "https://cdn4.telesco.pe/file/FoNzLvtpdPpbgHPLnSCzXnwzoXFxBdcWJwIv-BrbRN8N32A4uIqepmZ5Y7YUEa2A811FC82flu3_5YFXHozlfNC5KS7Mmk_s4AuYMfgDKQrTxT8Y3WG--qRBicrNnqxLqjpsxA29SCc6GA3jc46htdI9xyJIhnUavXy4eu8AZqvLDradXWG68fUvyNodDJnYtgfkFD2eX8lli5Yte_JndQ8_x9o16REeWCv6-EyWbEtCyYOosw20nEkYgUk4FTM4ca8MPUwfOxMEZUX_sLAKph_hy3ljhhzLI4THxRthM03jUXd1gD67k2xEaZGHd7HwJvd9o7lW0Bk6NwC6g-WCGQ.jpg",
       "price": 62429.0,
       "low180": 62000.0,
@@ -12469,7 +12595,7 @@
       "id": "amazon-72419-tl",
       "title": "72419 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68/ref=cm_sw_r_as_gl_apa_gl_i_dl_YX8JHBJ70GR7GJNM8PJ1?btn_type=ss&btn_ref=srctok-05d3f5b0747c02ed",
+      "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68/ref=cm_sw_r_as_gl_apa_gl_i_dl_YX8JHBJ70GR7GJNM8PJ1?btn_type=ss&btn_ref=srctok-269a619f149e6304",
       "image": "https://cdn4.telesco.pe/file/terffXfvvBUrIu4ljMyJoEsT7h8pFni84fhJz8B2FnqHkmhoVqVC02my8STY31GMgP7RnyMAzHs2oN_YImJDThBwQW-CHN34tcLyN9nEPHIi7evQSKCjZ9qMOIAJUv3RA9fXWSgfCBaWM8I8aTL6RoTkW9csVA-RDAmzTd_k5l36EIvc0docTAI7YmjJe7YSRpc1G8z1rNEjxzkeSYyhVEwgt9walwizdAMllQwO8KPXFjtIyfZj7ijxLLz0MUjKMb7bdYUtD4x4U439jnXlu8UkQBIHlv4rBgZXX8j42dblKf3ZM78Km182Kmh2nAv0hnm7fOZumzL9y3UblsymzA.jpg",
       "price": 72419.0,
       "low180": 71000.0,
@@ -12761,7 +12887,7 @@
       "id": "amazon-223724",
       "title": "223724₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN835C4F?content-id=amzn1.sym.be428933-1aa4-4a8c-8400-3d55c10feed9&psc=1&btn_type=ss&btn_ref=srctok-5f51c4cf748fd056",
+      "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN835C4F?content-id=amzn1.sym.be428933-1aa4-4a8c-8400-3d55c10feed9&psc=1&btn_type=ss&btn_ref=srctok-2e9641eaee6b2dd9",
       "image": "",
       "price": 223724.0,
       "low180": 2200.0,

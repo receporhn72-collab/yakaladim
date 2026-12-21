@@ -330,9 +330,9 @@
     "lastSeen": "2026-12-16"
   },
   "amazon-schoner": {
-    "title": "SCHONER",
+    "title": "Tekrar Stokta",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0H4NB753C?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "url": "https://www.amazon.com.tr/dp/B0H4NB753C/ref=cm_sw_r_as_gl_api_gl_i_dl_GBH2B9QCP95W0WGZPFWD?btn_type=ss&btn_ref=srctok-4a05e9edc21638da",
     "points": [
       {
         "date": "2026-12-16",
@@ -345,10 +345,14 @@
       {
         "date": "2026-12-18",
         "price": 9999.0
+      },
+      {
+        "date": "2026-12-21",
+        "price": 9999.0
       }
     ],
-    "image": "https://cdn4.telesco.pe/file/CCKdMmnbjVKLfJ_U99rl37eoqmX4fiIpgHibPzOgkCMWasbh8-sDoDKi_uQaAGhJjOHIiDg1M1ttKcyeaUkOTbyjDT512LL2LxJu-s2cPlHW32AUDQKYQX2vAmiPJZDI_sbZeI-Ek97UnHSQ2u6WmRs__22X8pkqtbXeILPNjxSYpRZ5AgQjRya9jw84usJni06R5R6aKgD3qAtiABDqJPcVb3wqOJJ8Xv-JpcXjfVFA6N6z7heK3hKmR5sbaL5-g22pl4pkOVovTiNXnbjocaCIV5Um4FdMiVo1z71Ow4cfyevs0QROYyrGIM60Z7b7LJUzqVwr-i3ioNl6uxGDEQ.jpg",
-    "lastSeen": "2026-12-18"
+    "image": "https://cdn4.telesco.pe/file/Q2AY-SqqN3i43Wy_wUIAKeFdIhNOzX2hFHuTyGM7CNWWI_RvwL8NC8q9NtQJ1QRTF19ZYPlzO7Rne7ZQtj1U45bKRzEfUvTUJx-YfuNvPuEvkLlH9_HlduvTW-CbX5A04cJWgwvFswOGpfN_OIJMP_8c47x64t8fIXts-ewi1R31ob7cwsUFWetuLaVk-RbxrliGfpWk2cqUi4lIA7yVZgvIY6WVtxA9Dfn4lMLqGDUxJ68RMkyPe0ERSr5PfvnEIEZHGnKCB8Ko_5pMUKGI1TttloKLf0EW7NbSraoJC2JY0t4ss9_38JU1HjSkmMP_56spP_M6gJW7NmHUIKfgvw.jpg",
+    "lastSeen": "2026-12-21"
   },
   "amazon-glade-çubuklu-oda-kokusu-cherry-bloom": {
     "title": "Glade Çubuklu Oda Kokusu Cherry Bloom 100 ml, 40 Gün Etkili",
@@ -1708,7 +1712,7 @@
   "amazon-anthony-jackson-ultra-hafif-abs-valiz": {
     "title": "2.059,92 TL (",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0FKH96YTH/ref=cm_sw_r_as_gl_apa_gl_i_dl_WNX2XFSYWKPFJYRP23K2?btn_type=ss&btn_ref=srctok-04a317e899e9fa74",
+    "url": "https://www.amazon.com.tr/dp/B0FKH96YTH/ref=cm_sw_r_as_gl_apa_gl_i_dl_WNX2XFSYWKPFJYRP23K2?btn_type=ss&btn_ref=srctok-73309c843140ea64",
     "image": "https://cdn4.telesco.pe/file/i62sLFbgdE0EBoLZpMzNyvLaCbhLp1YOLg5nk5uKJtWqejYCwdC9V3vUh_1a3cxl81bKlVj_AEEF3tZMD4M5_YNaDgsZUjPmyP5a9bcJZ7trItlDfrSlKL04-UYHaOkOTN9yD__nB8bLsbgPnE7sEpSly1gX8RQmlULp3_EjgZwNtCH1wZIP8jR6Cc0_yNjveX65REgrYqn74bQ96Zic9apglwGrLQ2RbMHhYKA-dzqXu8r3LFhFv2Bt5BNuYo1O3st7fHqJ5YU3LrkBVYZLbOb2T9QeemKgomAoaJed58jYls24lJttL3I7Kqprf5OvIizPa13ezFWbpFTn0CipVA.jpg",
     "lastSeen": "2026-12-19",
     "points": [
@@ -1734,13 +1738,17 @@
   "amazon-adidas-terrex-rockadia-m-unisex-outdoor": {
     "title": "Adidas TERREX ROCKADIA M Unisex Outdoor Ayakkabısı KJ0412 Siyah",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0HD7QWNT4?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
-    "image": "https://cdn4.telesco.pe/file/a7DPsVVCxiODixPE832TbZmMNEf7nYXeR_0U2mzWeWbzwDa-zpNjRMCcozt1CNaUJGiYGu8AXa5ax57YX9o4GiyRRRtV1ysoM9gbsWoaN6Y7qCQ1_PZ3to0a31Oz1BY3TjtftPyV9JdXgx5wpfOpSb8Gg6BqfJ4kvD_IbAFwdT2Lv3cs7lu00IU8wrxrAuW0OWLansxKEzy1TeyZ2kdDP9MMQl3kaxoWditCXhNkRUR32Lq6HSN8b7fFwZ1Ev-IgFIRDyQLeLYXTVic9JkuUxP6k1sUxec8o_-3QOAlGnwXUF8vK7789mOUmPHVAjN8lZ-SuJ25daVVmWktMg8rm-Q.jpg",
-    "lastSeen": "2026-12-14",
+    "url": "https://www.amazon.com.tr/dp/B0HD7N59YK?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "image": "https://cdn4.telesco.pe/file/rfda19MU_QjWcCVSErkdCXfLJNkxS8uX5HfgHA16z-gMjW5wWOxE4p-bWqHQ751Zx9J1ZJCvGRPeMEKML69bbN5zbLw0GHL8FT6R4sPIkmFNbzVtzs0wK0VL7PfnW3clb4Ldz59K5rly8MVMfhFS1HVPcG3tm16RIZ0f9_akH8qSElsCmsaLqZ029vwCS8_298qzM6XByZTgbpl8q0rA-2rbGRcaComY9pNVBNB_SZj69h6bx_22Eu879d-XvFwEfFAdyV45WN-eagbPfnkAg48dFIhQ6tDYCTIZdhE_SSd-5z45kgQZCAfEU0-6BfbBKkoNUsDMExU2QBgIagzSKQ.jpg",
+    "lastSeen": "2026-12-21",
     "points": [
       {
         "date": "2026-12-14",
         "price": 2644.0
+      },
+      {
+        "date": "2026-12-21",
+        "price": 2182.0
       }
     ]
   },
@@ -3829,7 +3837,7 @@
   "amazon-stanley-iceflow-flip-straw-pipetli-termos": {
     "title": "Stanley IceFlow Flip Straw Pipetli Termos 0,47 L – Siyah",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/STANLEY-IceFlowTM-AerolightTM-Pipetli-Termos/dp/B0FQJXVT4M?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-7ea2a4d240350a77",
+    "url": "https://www.amazon.com.tr/STANLEY-IceFlowTM-AerolightTM-Pipetli-Termos/dp/B0FQJXVT4M?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-00c5a23ae97289ec",
     "image": "https://cdn4.telesco.pe/file/c55_IewmScnRaJ48s7SvDmZbe6ANtc1JS6Migf_-KlqhNnvqe2FDBwgZtc7_Aij94Lkduz0HtGuzNbCd9F2b8OnBM2HtfUadZ0t1NfGx65zlHhz2xsmyiIDxMZO3mGu9Y1iZaadrKwONRe9N5fUhpwaoHdrs8yh1oRfRFa_Jzh4J7ekHHuWI23DaMKJq7Lsf22iBruKJ3gd8ef7W7FL1zW6wMB6p1yP4_wwyxNMXvzR_hqXYvOwNQnIHAofBHXwe0Sqx8n7yNyfm9LqzUzMcEkEiXQTsKE3Sj7qNlJyatdm1iLOtXxLsoig_i4FVKAO49gXGNrU_EGX_Q190cNF-qg.jpg",
     "lastSeen": "2026-12-18",
     "points": [
@@ -4882,7 +4890,7 @@
   "amazon-223724": {
     "title": "223724₺ (",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN835C4F?content-id=amzn1.sym.be428933-1aa4-4a8c-8400-3d55c10feed9&psc=1&btn_type=ss&btn_ref=srctok-5f51c4cf748fd056",
+    "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN835C4F?content-id=amzn1.sym.be428933-1aa4-4a8c-8400-3d55c10feed9&psc=1&btn_type=ss&btn_ref=srctok-2e9641eaee6b2dd9",
     "image": "",
     "lastSeen": "2026-12-21",
     "points": [
@@ -4907,7 +4915,7 @@
   "amazon-72419-tl": {
     "title": "72419 TL (",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68/ref=cm_sw_r_as_gl_apa_gl_i_dl_YX8JHBJ70GR7GJNM8PJ1?btn_type=ss&btn_ref=srctok-05d3f5b0747c02ed",
+    "url": "https://www.amazon.com.tr/dp/B0HCZ4NQ68/ref=cm_sw_r_as_gl_apa_gl_i_dl_YX8JHBJ70GR7GJNM8PJ1?btn_type=ss&btn_ref=srctok-269a619f149e6304",
     "image": "https://cdn4.telesco.pe/file/terffXfvvBUrIu4ljMyJoEsT7h8pFni84fhJz8B2FnqHkmhoVqVC02my8STY31GMgP7RnyMAzHs2oN_YImJDThBwQW-CHN34tcLyN9nEPHIi7evQSKCjZ9qMOIAJUv3RA9fXWSgfCBaWM8I8aTL6RoTkW9csVA-RDAmzTd_k5l36EIvc0docTAI7YmjJe7YSRpc1G8z1rNEjxzkeSYyhVEwgt9walwizdAMllQwO8KPXFjtIyfZj7ijxLLz0MUjKMb7bdYUtD4x4U439jnXlu8UkQBIHlv4rBgZXX8j42dblKf3ZM78Km182Kmh2nAv0hnm7fOZumzL9y3UblsymzA.jpg",
     "lastSeen": "2026-12-19",
     "points": [
@@ -4928,7 +4936,7 @@
   "amazon-63-187": {
     "title": "62429₺ (",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0HCZ6NCYX/ref=cm_sw_r_as_gl_apa_gl_i_dl_RXQ8AA99KDPXNDV3GYB8?btn_type=ss&btn_ref=srctok-05c6145df6d6fa4e",
+    "url": "https://www.amazon.com.tr/dp/B0HCZ6NCYX/ref=cm_sw_r_as_gl_apa_gl_i_dl_RXQ8AA99KDPXNDV3GYB8?btn_type=ss&btn_ref=srctok-0855fa9e4c3bb4e5",
     "image": "https://cdn4.telesco.pe/file/FoNzLvtpdPpbgHPLnSCzXnwzoXFxBdcWJwIv-BrbRN8N32A4uIqepmZ5Y7YUEa2A811FC82flu3_5YFXHozlfNC5KS7Mmk_s4AuYMfgDKQrTxT8Y3WG--qRBicrNnqxLqjpsxA29SCc6GA3jc46htdI9xyJIhnUavXy4eu8AZqvLDradXWG68fUvyNodDJnYtgfkFD2eX8lli5Yte_JndQ8_x9o16REeWCv6-EyWbEtCyYOosw20nEkYgUk4FTM4ca8MPUwfOxMEZUX_sLAKph_hy3ljhhzLI4THxRthM03jUXd1gD67k2xEaZGHd7HwJvd9o7lW0Bk6NwC6g-WCGQ.jpg",
     "lastSeen": "2026-12-19",
     "points": [
@@ -8267,7 +8275,7 @@
   "amazon-amazon-mutfak-alışverişlerinizde-geçerli-2-000": {
     "title": "Amazon Mutfak Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-0ae59e78cb2c76b6",
+    "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-5765b6251c989405",
     "image": "https://cdn4.telesco.pe/file/qfmPtb6iDXqU3ElMH065pkg3MhU0cjgdd16hmZssLJivY94EkkGj1oX6Ud6nRTgvn0-OUI6A0qfPD4ABAFxtfeUAhLwmh473PPmYE2SnoOydua5BSontz1erAdfGt5KOYPys1ZTIYqUs8m6MhOWifpPzDK4JoCrHciNBL-PGkSx1wfLWenjG9aS_QucwNRUwqu7ulZ0NpJ124crJkDRonUsog_nPO5y7xeJM7riw02jY73lx4inEfeb-9JKGcC-6aBOlb46a-8Z5DrHUkG1jvXPiFI9GJ1TsfnBvTmGFixNVDmlLMGacry_WR6OxJsKmapH_BifCz1uMe1HuFPLjIA.jpg",
     "lastSeen": "2026-12-19",
     "points": [
@@ -8444,7 +8452,7 @@
   "amazon-salomon-erkek-xa-pro-3d-arazi": {
     "title": "kod bitti",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0DYDWWMB3?btn_type=ss&btn_ref=srctok-0fc61352665c5d3f&th=1&psc=1",
+    "url": "https://www.amazon.com.tr/dp/B0DYDWWMB3?btn_type=ss&btn_ref=srctok-17d439c1656d6921&th=1&psc=1",
     "image": "https://cdn4.telesco.pe/file/G7pA4-DlkU3jqtx1qLxGxgMDdWxlLnEwNIpfdLHSjFczIKkEJ2XXG-7MvOd_Y8sTNyjox3i5mN7AEo4puSOPJtKG3vbOKWU22NN6YkC75xjITEmsUCF-3X58hYbjL4LQejZdXVI6yIndj28H2_8j38XnO6Yvzpin64AgHqoffGWSoPzlaiguHaDzqNLZ9fnn4OJucZeSL7BMsIWXsE4dtvAlmT1GG5_CVH1G8KavSDmyhlz99zV2Nr3TTWL-tHMLEXyMcPNAEeXbd7X4uN8TTDKiIludGXfa42_yaLGzYTzaM8EdrJ_qHhutl8vWLtxJGIyh_q0lHVgZREsy17Xljw.jpg",
     "lastSeen": "2026-12-20",
     "points": [
@@ -8704,7 +8712,7 @@
   "amazon-philips-600-serisi-ac0651-10-hava": {
     "title": "Philips 600 serisi AC0651/10 Hava Temizleyici",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?btn_type=ss&btn_ref=srctok-0b0b2ce1f0005e85&th=1",
+    "url": "https://www.amazon.com.tr/dp/B0CCF2NKCW?btn_type=ss&btn_ref=srctok-155f49ce18f4662f&th=1",
     "image": "https://cdn4.telesco.pe/file/aZeOBvayduRtWzzBJuwWgtYMwCGoPHnStGCI_0h9PB3pQ9xHbkueg8U9Uv0TUfMuBawL22jWYWitRjpm2Fk8DIzj9O_g6fHD3is_TE_h12BKPL6igP_3yWuq_38RPtJMOfcg-wU29zmuguO_tF95lds2WwLcJgjgrI1-Vbuoj5ot_KlC9BfaYwM84BfK35mG9bEsfaYP2hk_SUApy3lYqkQFtB8Zp-XhqI33BzKhUgjj9aUvClAXPQO3oSiUKHhiS0ho51f_1NtmzSo8-ae2wVZVITybH9coIrfnPTXsCkbG77i-XVMQYwhYvEuqwqO8IPiGJ5M3oDC4-6tbHmNUAg.jpg",
     "lastSeen": "2026-12-21",
     "points": [
@@ -8735,7 +8743,7 @@
   "amazon-philips-baristina-espresso-makinesi": {
     "title": "Philips Baristina Espresso Makinesi",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?btn_type=ss&btn_ref=srctok-7885d52354f1abf6&th=1",
+    "url": "https://www.amazon.com.tr/dp/B0D8TSNW2L?btn_type=ss&btn_ref=srctok-4834d712bc40e851&th=1",
     "image": "https://cdn4.telesco.pe/file/Ilb16oYiv3RBQdHvwUdPpZ-8AT8nj3Q2ognLgh_0yvfnR1RBsFRo2ddD3KqOgEDdrO8c0IWDM-vVg0-hl6M1Ln1f-d3Z9wsJ-wpYGUt21NesBIbdmJwZX9D8Ev6X7GSkTMTd7_n42hj-wHRbumu19xwn1mvpTWhccIevcKo2Sm1TAVFCDMV4T-IyMPWhLDNDNTymRehwpNrTRcXvcHVU05qRFZn88gWFlP3zbN-Id5XM7F-Ae4BVSCnyphFgDp4mLuZlMKNgBtks1gvWusffJReRzERs6iXOs603wEnqveib_8gNRuqM4JXxNZvRxgQ-qxfmSH_qVsa3VOLJJ53qdQ.jpg",
     "lastSeen": "2026-12-21",
     "points": [
@@ -9390,8 +9398,8 @@
   "amazon-powertec-tr-701-profesyonel-saç-kurutma": {
     "title": "Powertec TR-701 Profesyonel Saç Kurutma & Fön Makinesi",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B07K9985B9/ref=cm_sw_r_as_gl_api_gl_i_B2W9FTQ7JVXM6Z612KKQ?btn_type=ss&btn_ref=srctok-14d33a9627468649",
-    "image": "https://cdn4.telesco.pe/file/YoHcTWVrjxOQejwBStOMpvGSqlr7cZz3yXE3Q0r_CX0v4EllPUBStZfN-rUOjO5BiyMN7XOftf2HSkrzkBgu6yuUqPd_zgn-pFx0i3RnWoKIGpyalIfeKh5_UnSn_wQSGZTOUUAqi4BeeZqVsdAwV47K3EKR8jFoBKGplGp9vGHcX6-yEY1J5f9uKBzyO1p-THKxzOQkz3MkmpKlmv57IYyUy4ODOdcmjiKCJln8QKQ8rU5_agfdszgjMu9ieWZqHne38Gm96l0QCNtqEpcOC1F0mxFZvYZ1mx37MZ7x73NPcxp_WAIbI5UKZqnE2QKyzxvbN-1jAHQDEXYyBj8APA.jpg",
+    "url": "https://www.amazon.com.tr/dp/B07K9985B9?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "image": "https://cdn4.telesco.pe/file/hH0alGYgVy3KIClbEg3wLE0XnCAFs7UVpGpd99e89ZubWB4MXwMoWB6ip2J7tgLuHI06yey1Oxd5DTrea568OBOfBVrwITh_W1-m_a43qrRsZt3ADzuGYCixtwfFNVttTUhQ64X1HXqsgziLH_KiQm63mFJxjuJUdkCs66BjicM6jKQ0OITBYZPpjbwFuy3AOhTrSug4N4L7FhFZFzWrQZyZSdRLYhNAkJwufRDP4Go097dBqbdmXPQmlUtEbwK3zviizI8gHR2S3C52TxYeljmHHDRZ9Ihy3logNYR0aJYw2DTlpQCHXVQwG4jTh9dfeKCfILKuhAAtw51AnJ4cSA.jpg",
     "lastSeen": "2026-12-21",
     "points": [
       {
@@ -9401,10 +9409,10 @@
     ]
   },
   "amazon-philips-5000serisi-10in1-erkek-bakım-seti": {
-    "title": "Philips 5000 Series MG5922/15 10in1 Islak Kuru Erkek Bakım Seti",
+    "title": "Philips 5000Serisi 10in1, Erkek Bakım Seti,Yüz/Saç/Vücut/Sakal Tıraş Makinesi, Islak&Kuru,",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0G8CGL9TN/ref=cm_sw_r_as_gl_api_gl_i_dl_ZZRSG221ABJNM40SZF1G?btn_type=ss&btn_ref=srctok-67e9d512f52889fc",
-    "image": "https://cdn4.telesco.pe/file/CaHUPRkYLiUFq_WKe1luUcZYADV5X7yEKcy6Zo8P49yiy6TwrlBxq8eZRB5OGl7s-6Kk8H_QAKtT335PZu6LlJ3lurmNkWgj379Qj3rX5gxKgnVmgbo9R3RCeNHFhCrOuCl3XO7ZNgd7-8PaXq9s4RUveB0VmPCbWjXuizG4r5ZrYh-9_fLN6SaZ6hXsd5ZKulkAqwgdy_VdAV0PNmnKTX-UvUfDqlleDeVLp9rdkIu_dAaMJJhtr6KpTFHe_S3mFzhPf9HxPN1fGgW5jfM_Ge_2wewpwg2PEWMoOkOGgPeN8sB5QssLLge13O0MkikedDqr057YFVXNAb-wCu-dTA.jpg",
+    "url": "https://www.amazon.com.tr/dp/B0G8CGL9TN?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "image": "https://cdn4.telesco.pe/file/Dqd8cIE2WkTE9UVWxuDuCRNuZ0EmOhlQVIfVx4XZ5bCPy0iRW-PobbCZh0fk-14m4ocJN2ohWZ7UXpEtrbk10eUkzcbrLpxgWZzFIcmWV-hpX5Xls30KsWUcaXcBoky4ftbGHIYq9Ftv6dI1Q8iVTnCHinxaSv23i0QHLDVucAADDb7znaXulBIOGq5HBouAVgIT3uT4Qgr6vb7RzYvHmglkJFLM_YB72WViICcm0JVUboM_9bJuQn0mXk5kdApWkq9hsSXUtyHPO7q8dbTadBCQzwWxlgPK5uzV0lq4wONGhJZYAlMRIwqyE6_yt3mOHDBkq4Ww5AKrFbdnkH9nLQ.jpg",
     "lastSeen": "2026-12-21",
     "points": [
       {
@@ -9429,8 +9437,8 @@
   "amazon-oral-b-şarjlı-elektrikli-diş-fırçası": {
     "title": "Oral-B Şarjlı/Elektrikli Diş Fırçası Vitality Pro Siyah Koruma ve Temizlik",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0B51CWCN7/ref=cm_sw_r_as_gl_api_gl_i_2FXJQ6P042F2JA5788Z4?btn_type=ss&btn_ref=srctok-71848f1df01d77d2",
-    "image": "https://cdn4.telesco.pe/file/LsoldXUT5_fRK8owv3biK0yIIrdjWSa-R2PTX4cOibLlG-h-KibG8dOyXVKEusw1-IK-WZ3N4XcAfWyrGpxXl6prh3nRKqsvvmxu9bH_bq5cOGCTkPGS51FtwMbOgpOg2gOAk8jqss8Mw-j-VrQg0soZ9Roybp0Qj1ZkPptNN_mFdUoNLdfsJLYEJ5Dl8prukcIOvcrdBmhGf_GjkGDekMvxhmoranBoIXF7W9ofBFXGkT6u1jtEIZtCSvRsL-mRGB3j6CLOsEYjPPiwCi7Kxc6DUKfrop73ceXy1hrbLtRhYxnkHILg7REFK15m3Un_eeBcbq6xbkNnI7m1TDLSig.jpg",
+    "url": "https://www.amazon.com.tr/gp/product/B0B51CWCN7?smid=A1UNQM1SR2CHM&th=1&btn_type=ss&btn_ref=srctok-30117989e8cb0d67",
+    "image": "https://cdn4.telesco.pe/file/EqC3F0ggVxyM35Y3nVDFES46nHkXoicG0tG4usA4kP-Fs_c1r5gz2gJhETuKOUDDqXmAJVoox6t20jD3XCK2kD7e_IMDvXcNnMoXNvR33OcczuVbQ1W5jZBIbTsnkGCUmCmgGj3Jf5jr6V2WD5IPR7XmkhV1tlIXTz7YtuxgxMtOKansE7HFELFXgrIpYno19vM7BQfOVXJ3EZXM72s3ATAOmOIxQ5tymgwTkT-2NlSnO0V0x18lLk3NFnLmVsBtuL6IJ_Kxl9MPGi4S5huG1yE6mzRVFJbvMoNkQbWbbBQBhTv8UOL3OqI1bwU2CpZkr3Lza9cRvNJUokzmjlC7-Q.jpg",
     "lastSeen": "2026-12-21",
     "points": [
       {
@@ -9525,7 +9533,7 @@
   "amazon-toshiba-canvio-partner-2-tb-taşınabilir": {
     "title": "Toshiba Canvio Partner 2 TB taşınabilir 2, 5 inç harici HDD",
     "store": "Amazon",
-    "url": "https://www.amazon.com.tr/dp/B0BGXZRKQN/ref=cm_sw_r_as_gl_api_gl_i_dl_0V01VBJFX4JSGXC309ZC?btn_type=ss&btn_ref=srctok-57aff3a949967a03",
+    "url": "https://www.amazon.com.tr/dp/B0BGXZRKQN/ref=cm_sw_r_as_gl_api_gl_i_dl_0V01VBJFX4JSGXC309ZC?btn_type=ss&btn_ref=srctok-42122e7c7a909d11",
     "image": "https://cdn4.telesco.pe/file/Elz6BWWuFNTEBdsz61Ha24GKi6Tnj2iIyLnuMQ2rYwzgp13B_9PnbAuCFOTEIgD_fZTKozepJGNuCbNMnZ4ZMGvcZSNIAeM3RJTfFlAbVLdXccs020RTR7GJM0Rq9y4uGNbC6wpa0cyr-MCwZ7vU8CjeeAz54xpgALFFt2nqdrKi3Tef5ww-jAy6HGhtby-B8q6kNd0QKeNbIgG_Xv_KnBJQvqOfCUC6OVxTE-dKgKvemr2WcAA7NR-w-FOb_LSGpEVi_wvGfuNelmjO9XIwPziiJTkPQG85S_I3T8OfaLxcRdzQbMPE4gFuW_5iRAS6-LLU4Yuvk4uBCOTmzxa5SQ.jpg",
     "lastSeen": "2026-12-21",
     "points": [
@@ -9558,6 +9566,89 @@
       {
         "date": "2026-12-21",
         "price": 400.0
+      }
+    ]
+  },
+  "amazon-asus-rog-pelta-beyaz-kablosuz-oyun": {
+    "title": "ASUS ROG Pelta Beyaz Kablosuz Oyun Kulaklığı (BT Mikrofon | Speednova 2.4GHz, USB-C, Hafif",
+    "store": "Amazon",
+    "url": "https://www.amazon.com.tr/dp/B0FLDBZMWP?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "image": "https://cdn4.telesco.pe/file/JCAetHLFBQMbwo3_rY-mnaHnvy5NdyoYGDlaQ4uFDRVP0kK0RJbChuyDKivPQPyEECx4f43JSmxKiBfHnN7kObXykepFQ5D5vI8ubouv211qK-YugVCr96_FDvgAJgXTrA9uCcQ7t514DoYVi1iusWmLpKB2pWD27tPsuOZwDOGOUebSZEyG2w_NoFMxOSd4NW1Rx5Lnrzw4AmOmoXpA_P1uVyhinBPZyI_tqD5Ru_m9RGeKZUO-XJEBJsj6KQkd9fo972e7osITxwyu0IESAfvKOvUBqOwEFbwwmMnHngpzg3pCCQGqGxvsVjh6TsnV8CQserBzVqcPLl6K0injJQ.jpg",
+    "lastSeen": "2026-12-21",
+    "points": [
+      {
+        "date": "2026-12-21",
+        "price": 4689.0
+      }
+    ]
+  },
+  "amazon-adidas-terrex-hikster-lt-w-unisex": {
+    "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı KJ3091 Kahverengi",
+    "store": "Amazon",
+    "url": "https://www.amazon.com.tr/dp/B0HTS2DCVR?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "image": "https://cdn4.telesco.pe/file/QSjf8HgY0a0vXzkURfHnmoVvm6PgS8Unkj0HB8meTjTVwsR489MyvOkOLqWJyI-5fjSb3WWrWFaiWR8VSQKElHmhcPHSf_DBO2xBL8-gRzERN9l36jsmUBva1UVEs3sAdpvdm7SpRPdvucM0deIvVBCvJZBnuYzfAt01HLeCwoACly51vD_eEJkyvhbePixn_woPhyJbEoyJCfj7mfSRwCKSbCj9NOHvTysYzPAjO7x0em5AEpNi132xlwV6WK0u5HTSypBlFb3X_Gezzwwd5ikiQol0AOHnAaAOresdWsfYAKG54WAg3E8UwPcWWNLcm9tU7POnjG26WDzK48meDg.jpg",
+    "lastSeen": "2026-12-21",
+    "points": [
+      {
+        "date": "2026-12-21",
+        "price": 2319.0
+      }
+    ]
+  },
+  "amazon-adidas-terrex-rockadia-w-unisex-outdoor": {
+    "title": "Adidas TERREX ROCKADIA W Unisex Outdoor Ayakkabısı KZ9170 Siyah",
+    "store": "Amazon",
+    "url": "https://www.amazon.com.tr/dp/B0H7SHNKDW?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+    "image": "https://cdn4.telesco.pe/file/lHgAgTZuK6CgqQHaKm9U5IErQPka6iHvCN5UQa0GkQtyv1G11mlz4Ad8iTHKpEmTKV8iuA7D4bs2N9JNXdtO-luXh6s9CeiK6b-Bfpjv9Ttpzkb_JNv70mf0qihOS76yt6M8wtajoM9oDjGkLUs_rCtc9HJyIyJhJtYhWzIngd3PV2IJYae7b5YXFniIoOGglFwWgUsFiBB6kOjvJfgSnKphpGFOZU8qgHFIWN287uGKqCoXWBN8iptdoD2cnAl9ADgKZVCqcHUx-NdNtvy9-ZxIfT-isxmu4QkJBd2Jy2rCe-omORkKNxIWKCIyCjkbIIieo1GQFbIn48LKSGpZlA.jpg",
+    "lastSeen": "2026-12-21",
+    "points": [
+      {
+        "date": "2026-12-21",
+        "price": 1983.0
+      }
+    ]
+  },
+  "n11-u-s-polo-assn-taş-basic": {
+    "title": "U.S. Polo Assn. Taş Basic Sweatshirt",
+    "store": "n11",
+    "url": "https://sl.n11.com/n/vEstplZ",
+    "image": "https://cdn4.telesco.pe/file/lWvYL4NbuhIxkeOmmkRjNQ5adBxXv4GsPLp6wZD42FtgafRP_FRnlTXo8Qr03o1GAieFRWAmqWFAs8qlxDM6eqYGAOSI5w0PUUpZowbzxfVACr2rzt0CoCbile0QwodWN9vHiXqYJ8Bnu6aMrraY0sBqMMfSBJql3YALR31BqKXbUE8xyCbwfmyCHkXSB8YdJp9rZZ-C2v6h1Ck9d5NmQGPtHSirCVLaRqNXZ_zT-BpH2X0FrUBJ0l-Dxc7qjJJPMrTujXMFgr2ktgs04kOvCPefbNdwlZ3P009PFZf4JHPNTSa4OOohA3qx_C2FA3g7hjryV5sRnw30eNBHkraSAg.jpg",
+    "lastSeen": "2026-12-21",
+    "points": [
+      {
+        "date": "2026-12-20",
+        "price": 1070.0,
+        "source": "stated"
+      },
+      {
+        "date": "2026-12-21",
+        "price": 400.0
+      }
+    ]
+  },
+  "amazon-adidas-terrex-hikster-lt-outdoor-ayakkabı": {
+    "title": "Adidas TERREX HIKSTER LT W Unisex Outdoor Ayakkabısı",
+    "store": "Amazon",
+    "url": "https://www.amazon.com.tr/dp/B0HTS7XH97/ref=cm_sw_r_as_gl_api_gl_i_dl_P4FNAHGRAD0WAVB7Z68J?btn_type=ss&btn_ref=srctok-4e7f8e4253d22f88",
+    "image": "https://cdn4.telesco.pe/file/MD-wO99UMNuHSA9jZ3AjgWq8EojEGJEq3hYKYPtvUpgLYSXLoRqSSXbVb9cVTBudfx6mRKoWMDg2YrWz0qJVcrpmp1WoipQ2aYZBUNZx93iTSSM6nMMQ4loDSGDqZz_HPe1icLiA_2gDhyTGXnu8gvhEP9uyw0XXBO6DyCnMIggui2vc2Sl5b_rYacbbpIubgHaJ_Gwutl6bR7lcH2XdcD6qgVvhI2TwQEA8FCx3GzvME925WjUQ4RmK12V6pX5WjXaWyjnLXkTsAbNpoUQ_0KiP7nRbrWBkLgCy9xiodc2VRvWdMO3HHmfpKjths3dOB2FKrsWlrbZln2GDjJzzjQ.jpg",
+    "lastSeen": "2026-12-21",
+    "points": [
+      {
+        "date": "2026-12-21",
+        "price": 2319.0
+      }
+    ]
+  },
+  "amazon-adidas-terrex-rockadia-erkek-outdoor-ayakkabı": {
+    "title": "Adidas Terrex Rockadia Erkek Outdoor Ayakkabı",
+    "store": "Amazon",
+    "url": "https://www.amazon.com.tr/dp/B0HD7RHRRW/ref=cm_sw_r_as_gl_api_gl_i_JGV24QKXABNM56KVRDFT?btn_type=ss&btn_ref=srctok-4c2aadb7dfc2d39d",
+    "image": "https://cdn4.telesco.pe/file/q9DBNyUae9s60X0nPotxRwZZfIKx2byiOkY__8rOFgmS-FQKLXl3k_fqF5tGCy8rdk7gWVRoc5DhgHhoMgF261exK7Ne6SaJO6EpHByvH6YbTZG7hWSc5xJ4lQtWTtEOnIBP1O2IyccPgqfmGJ3imQxUg6pLWwNsiuIWzdQkkNuNDjzaAG_UmMILATFxTJXilFsiuzbn3q5DUI8eBgNRNv4ZUdtdnISw6fgo27zbk9eUuEDqMy89F3W20nI4rV2scPo8PnQOZRVIo0SWvk4y4dQl4w4uHfR7VwWllmTAlmDi1c5ZNa-5a-4wuwrkGeohvga-iozr0Mk7ETxWZZlSRg.jpg",
+    "lastSeen": "2026-12-21",
+    "points": [
+      {
+        "date": "2026-12-21",
+        "price": 2182.0
       }
     ]
   }
