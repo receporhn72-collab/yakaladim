@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:04:31.230281+00:00",
+  "updatedAt": "2026-12-22T18:57:13.080607+00:00",
   "deals": [
     {
       "id": "amazon-sirma-doğal-maden-suyu-24x200-ml",
@@ -191,8 +191,8 @@
       "id": "amazon-stanley-classic-legendary-vakumlu-çelik-termos",
       "title": "1.799 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ/ref=cm_sw_r_as_gl_apa_gl_i_7M63R7W5CTV3SSZ5FZCP?btn_type=ss&btn_ref=srctok-3551c1b9913f6fee",
-      "image": "https://cdn4.telesco.pe/file/DV05AWaoWL36Jh98u83xRr5Egf7zLziLBCIIz2mUAn55gqEsZGFTMbkvgNbz9uY4N4mBKyU3YTIInbBgKmjr12fP4TxZ3FMj5ZKXHF-yHo0xbmu-44WG-P6BYzv8HN3x_XACNolnpoWWblzzcy-JuGee5EBDBQGVsk7Yw1W9cqs7ClkdgOJjJeK0N1DdtFgtuoxJD1mjeONMnlGP9UPmyH0bsq5HSTe2URIRUJjuGTmkfsTtrEnVsZmLiGFp4Pqh3BNIEtLeYE6on8RFF-CPX3Us-uXSi0s68PisOF4qLvkS33bzYnkSvehgb4kKKHYvHTg8S3qvLmgmfc0xx7tksg.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ/ref=cm_sw_r_as_gl_apa_gl_i_7M63R7W5CTV3SSZ5FZCP?btn_type=ss&btn_ref=srctok-1aa47c31017b2994",
+      "image": "https://cdn4.telesco.pe/file/toeDQ2_RjW6KB1FhOKqXgA_7nwzjZw-Gu7e8ksx8q6d3kLTCdxDKraBQU1pXdEqMf5YaOfvE_ISKn-AmMnblGcIPCeFvaeS_GV_gjYHIqEtVzrujHmrFrwT-McFRdyr5hCoZ1Zh0dBPUAV6_ku41X8dWkhtEecVYJmZ94XZIh_tpV3oB3K5WF5fq89K7cU15KVtTRkfzUUm4E869qEYIuH1R2z7hmN3RjqQ9LUYvJvbYM4m4Mvvo2g7H7sXMJDZ2j9uIPpPSVotWZHUozkGTXvVuPzPvzcDDAzwnhjs3fBCPxheFXvLweq9-o_gRTtdjZK9Xo0pnCzVbnY8JHNkxUg.jpg",
       "price": 500.0,
       "low180": 500.0,
       "avg180": 1349.5,
@@ -1259,8 +1259,8 @@
       "id": "amazon-stanley-adventure-easy-carry-kamp-buzluğu",
       "title": "Stanley Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?btn_type=ss&btn_ref=srctok-7952c71510f92823&th=1",
-      "image": "https://cdn4.telesco.pe/file/lOvElpmu9Bn-hydojxc3w9MXwtHgcbNuJBBX-umjDf8tbG4ZvyZnxZbaQIvzvBii-9wVacgEpVa7P-PqKYvlG60wpijg3DHZBH3J4twnJYv_OlcLxn5U4yG26yAhsEr1XYrvtoY-UTi5FN7Trj1piKCP7x9mThQ46z6cB9EJ8_S49NPq6RDPgqMtBRMO-gSnwB7o4q-EWJg8brRyEtHu0R5dG2-WJPsW0kv2iyS6k13hYsAjxIHW8NI5hEXFUwOb51KKur2Duw2GK4uWmMC9xUAXXMNJc-uGfilmendUy99XfBC5d2KILj0c-szNR2GoJ4R88gwfSpuSZho0D8TIIA.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?btn_type=ss&btn_ref=srctok-7c84bd0fd1bb4eba&th=1",
+      "image": "https://cdn4.telesco.pe/file/RHoOA45lBhcv8ycFusqnn1OtWHptv1J_1p9bcCQcNiyVL9g6A6A3_6prkMzFvtCticeM0bu5bLc2GcJUITcOuH94PPCbIE25zUGCUDPuemz6DLmYcEZ7hS0MhQsnjY3tfVqr9syhgh-POo7y_nHUHFJLycgyPx46qRkI7HWIWQ721LNJFfvDWHXxAYwnExEH4OU9nYaYd3rg_ZkBGzFBkRZayDLHZjXJxTRZS6fKQjrIXLQu90Uy6m_66p4eSRuy1_5DFWekISiZ2JjhD2rPo21mHZYEOVh0vzAlJzNLKbEJJY4Axv5loZmYeEETpjncWPUk7Y68XdI7E1oW2IbbZg.jpg",
       "price": 4799.0,
       "low180": 4799.0,
       "avg180": 5299.0,
@@ -6440,6 +6440,26 @@
       ]
     },
     {
+      "id": "n11-loft-sweatshirt",
+      "title": "LOFT Sweatshirt",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEyufin",
+      "image": "https://cdn4.telesco.pe/file/qieWLeOM0zPRBi3UdGPmOsAHiGWwUFqJ4fDMnh3fydEG7yHPhYmjOw18biwFvWqV_hwwV4d0UWqfFAA3AzIEDN4FZ-Z9UoFXathjNcuY1YPsPhUVKLNRnj8SPbFaJtcYtYFX3dSsbM7cSLAch1Dv3o7V_9J-hF0g4lC01GmMo_-Jdual4883_2GHSqHybyYGD7dWXdGbQDp2mYifw5HwC3ejbWh2wTpvFEttQTiyHVWPTV6KG9Q7yn9NyfeVYPvAQf9PrN_jDKxlGdlLLwf0uor1a5RHM_7Ithvr8z77F5AMt2DU_sKWp1UoHD0yUWUuGhg6Wo9bs1CedU8kPLYoew.jpg",
+      "price": 382.0,
+      "low180": 382.0,
+      "avg180": 382.0,
+      "isLowest180": true,
+      "low60": 382.0,
+      "avg60": 382.0,
+      "daysTracked": 1,
+      "history180": [
+        382.0
+      ],
+      "history60": [
+        382.0
+      ]
+    },
+    {
       "id": "amazon-pepsi-kola-pet-4-x-1",
       "title": "Pepsi Kola Pet 4 x 1 L",
       "store": "Amazon",
@@ -6457,6 +6477,26 @@
       ],
       "history60": [
         99.0
+      ]
+    },
+    {
+      "id": "n11-tariş-natürel-birinci-zeytinyağı-2-lt",
+      "title": "Tariş Natürel Birinci Zeytinyağı 2 lt",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEyxiNy",
+      "image": "https://cdn4.telesco.pe/file/uBPFhyDg-OTZjCRFLQhYSnk78dMJhfsSO-cmcsij4P3kpbEFximnFjSpppzXRQQMrIUAhaluGqPqX9IpEmPSV2IwsFa05xUBhXExCpw7bCc46ICEu0B2dyFNFVgzfrmJ_GGWckbV3NUT9MjBGjDhX5BH6bBSDt8qxbCG3cg3i4pEmWOlHgxaYpGTXI2sPtGv9Q61pyZUnF9hHQ4Xrd9p-xnOXB-XXpWyjv127vd20XMsHsAu1xXbr_9X-PAD8nukOWdq0ZhPdaGaO47JinkiblvdBPt4IqV6Kn70VCyGCnp3J-HrZu0ZpsYKpL23PNNVdPMmNP0yI3lHt3IdeugtXw.jpg",
+      "price": 925.0,
+      "low180": 925.0,
+      "avg180": 925.0,
+      "isLowest180": true,
+      "low60": 925.0,
+      "avg60": 925.0,
+      "daysTracked": 1,
+      "history180": [
+        925.0
+      ],
+      "history60": [
+        925.0
       ]
     },
     {
@@ -11163,7 +11203,7 @@
       "id": "amazon-amazon-mutfak-alışverişlerinizde-geçerli-2-000",
       "title": "Amazon Mutfak Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-75927d8e2dfb99f8",
+      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-2f05d83aaad2acaa",
       "image": "https://cdn4.telesco.pe/file/qfmPtb6iDXqU3ElMH065pkg3MhU0cjgdd16hmZssLJivY94EkkGj1oX6Ud6nRTgvn0-OUI6A0qfPD4ABAFxtfeUAhLwmh473PPmYE2SnoOydua5BSontz1erAdfGt5KOYPys1ZTIYqUs8m6MhOWifpPzDK4JoCrHciNBL-PGkSx1wfLWenjG9aS_QucwNRUwqu7ulZ0NpJ124crJkDRonUsog_nPO5y7xeJM7riw02jY73lx4inEfeb-9JKGcC-6aBOlb46a-8Z5DrHUkG1jvXPiFI9GJ1TsfnBvTmGFixNVDmlLMGacry_WR6OxJsKmapH_BifCz1uMe1HuFPLjIA.jpg",
       "price": 400.0,
       "low180": 400.0,
@@ -12603,7 +12643,7 @@
       "id": "amazon-adidas-terrex-hikster-lt-outdoor-ayakkabı",
       "title": "Adidas Terrex Hikster LT Outdoor Ayakkabı (Kahverengi)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HTS7XH97?btn_type=ss&btn_ref=srctok-4d9b7c92d9085f0e&th=1&psc=1",
+      "url": "https://www.amazon.com.tr/dp/B0HTS7XH97?btn_type=ss&btn_ref=srctok-126ef5cce5a16cf4&th=1&psc=1",
       "image": "https://cdn4.telesco.pe/file/W7oebh-x-Ey31LdWwfmIKCqmSny1xSJPocxKAJqPoz9HjC9nFInACXaOhPk8blMBt-Vg5C7i2Zfjiv5HwvOhEM5MNWMgpSyaJJ0l-ualzlJfpLPLIASg_DJBdna7vUodvfCjxdoceYGTGPHaypVYJ-STuc2NAd8eXlgktlu-dvT-oI3-GTIIuZfKsG12ElDEikRzPI3JK9-GfXQjhlikXlngCVdoUr7Lzgh_1qYtZ76AINqU2Se0Fvd3dGTwnfSv1YI_HroPQBh5riSEtGINdKHWkak8pv_8U5yoEHhn0p7__Gqp_8Zj0ffpwH61vNsNbJwiqdfZlpGw0_TOqYReMA.jpg",
       "price": 2319.0,
       "low180": 2319.0,
@@ -12724,7 +12764,7 @@
       "title": "Amazon Alışverişlerinizde Geçerli 2.000 TL'ye 500 TL İndirim Kodu",
       "store": "Amazon",
       "url": "https://www.amazon.com.tr/",
-      "image": "https://cdn4.telesco.pe/file/NlPZy2pb2k_ws808t4ZvBztUEJWJO2bjISOhQzvIauuAShnXci56lPOYN-Kc9TtGKjyfbrpVKofkDTom59_Z9mhSMGAUKpYFJovw2JVHHF2MiCXguZqMCSZhE2oVuvN5gmwSjs0AvhsFBiDo6-AxbsM43kxqb73LznT43UsY1qtbGjyfxgc_LfY6wQq4QSxiiCliYdVpXDa0cCbTXsGiLDCmnTLlmtL5gMolwAFiyZO-mStJ1Uen12Uk9AO_7idXVRDrl8jtlyrq2j07nTt3Tm-t4zPZ3WRBu6Kw0tecesHTYBYkCtW5bWC92Nz0pCYM1Q0OCZzIEIUBmdkEwXpr4Q.jpg",
+      "image": "https://cdn4.telesco.pe/file/W8Oo6GsLcz8AX_-Zle83ax4vU0qeOc51p-vwEquiX5Jh1ztlGfA_sw7B3L3WIUO_Idu76I0LpklkMw_owZCXo0dcTuG3L5BuBFIgzfm9wk-ET9Pwtky74YlW2dWLxdtki1-3jeJMjc6VbuJeatQ9r_BhNBle4C6mk5uUfT5w-3gaeugL4lVma1J06PV7_g-4WveItZ7Ivo22dc4QYmRogCDulnf_uOTzkuUnTyJJyjaDGxry7mNtNxc8PSCwhMbcTFQf6E1wAEzlvBHebT1GRZFlBzrLaebta3kUJ2DZBkO5KbqmFioGBWUiTfRTNUZGVrPHeH9VWGSIx-IatC6czQ.jpg",
       "price": 500.0,
       "low180": 500.0,
       "avg180": 500.0,
@@ -12743,8 +12783,8 @@
       "id": "amazon-züber-ürünlerinde-i-ndirim-fırsatı",
       "title": "Züber Ürünlerinde İndirim Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2G254ZQP0O7O7?btn_type=ss&btn_ref=srctok-6839625a1512713d",
-      "image": "https://cdn4.telesco.pe/file/cUEuNTE9b11w1F2aOVKCYGqmNcZSfdsj9TwVhZNjPP9S-SZySpy-KrbzREiirmFpioUR9XgBgm8B4O8FAiiWbhxdD6wgUrxv9aBIcL56giGxUHDUZsnCpbQZZ6pIXWS0t6nXtk7W9mTuSL7Tbh8UbqmxCqbWFor2ac5zrzpPBr-SW0QSJVkmnbE15A-RCeeI39jNkxbnBGPhfY7-HFzwQLR4XgXEFF3hNPI-gagpQsHh76VID_R8k4cpHj6rP939gvz6woM4lRkMBb2YGZiFl5ArgOVcsBdjOE4vrUODuXNQlG4moloLz1wfJ_hMGSRyZqr3iMtPdqO1o1sZZtKuRg.jpg",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2G254ZQP0O7O7?btn_type=ss&btn_ref=srctok-27bce6cd803dbc29",
+      "image": "https://cdn4.telesco.pe/file/OBzRZ_fwI0lvg4ETe1x0ImsF9oGhwqOKo_31LL-fTsZCLgx52UWVIkI53xU7hJKxDHXc0TtRL3vv-TDULzvS3TjAS02AS0piYbjzstMcUqcRSmFUUcGAMVwNaOs-dOP2bzAFZmzF1F4WeAbkid7lJ0SdeWXFaYgSz7DwiCwoztO6bvu2AiysIoierl2cPwD7t913DtFOKXv62-nnmPZjYGrun5Bnp1oHdh5eCB5-QuqJPSzU7I6reE0FTqQ2BtY5CiAnpdrtf1KX1SxaixAufxB91snq4r6SMIPLISwqEkH8g5aRHfq3cKrNVcbdlGOvW1iSJh-RQISzjH8-XSSc1Q.jpg",
       "price": 100.0,
       "low180": 100.0,
       "avg180": 100.0,
@@ -13103,7 +13143,7 @@
       "id": "amazon-161499",
       "title": "161499₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0F6VVWNXQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-09789d69177c047a",
+      "url": "https://www.amazon.com.tr/dp/B0F6VVWNXQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-3590fa748ca8b4c5",
       "image": "",
       "price": 161499.0,
       "low180": 161499.0,
@@ -13123,7 +13163,7 @@
       "id": "amazon-seçili-ferrero-ürünlerinde-kupon-fırsatı",
       "title": "Seçili Ferrero Ürünlerinde Kupon Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A5N8FAAV5O0VG?btn_type=ss&btn_ref=srctok-43869fb56098a84d",
+      "url": "https://www.amazon.com.tr/promotion/psp/A5N8FAAV5O0VG?btn_type=ss&btn_ref=srctok-4610c91e7b3dd82a",
       "image": "https://cdn4.telesco.pe/file/IHhEBIc2uuHRiLlbPM6_5ljE8Iq1axj935icc4qTHhUVQM1wAJeFGmF_1Df_oquwPawoQvqMhT4f6obrjpEx9aAYaGqRyibkndxHjL6dhU-NtmqRVv8bnkiu9OMYEuDXFffZrMur7UFwqlcCi9GQ4g0GJDVWlW4-YKzZ2_AcPuRSKkraYsfD5FXCZrt_CxHRevK2n9QI9GaM6_DcaPmKc7iYEwVmZxVuxqYaW_jv6cEbsnOsqtisrdHriO9p9ZiERuYN3sBXtrvqP_D9XyQqI0c6ot8bib_BzPFFWUnmE6CQXjyBmPTaZDM7wmm3C4H_aPxpuDM5ewj7H6oTAL3zyA.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -13143,7 +13183,7 @@
       "id": "amazon-ctv-günün-laptop-önerileri-22-aralık",
       "title": "CTV Günün Laptop Önerileri (22 Aralık 2026 - Dolar : 51,42₺)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B083LFRY3S?th=1&psc=1&btn_type=ss&btn_ref=srctok-6fa2bf40d41ed6e6",
+      "url": "https://www.amazon.com.tr/dp/B083LFRY3S?th=1&psc=1&btn_type=ss&btn_ref=srctok-3a2dbb0bfed0bcca",
       "image": "",
       "price": 51.42,
       "low180": 51.42,
@@ -13163,7 +13203,7 @@
       "id": "amazon-rbt-dh-1050-1050w-kırıcı-delici",
       "title": "RBT DH-1050 1050W Kırıcı Delici – SDS-Plus, 3 Fonksiyonlu (Delme/Darbeli Delme/Kırma)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0839YF3SS/ref=cm_sw_r_as_gl_api_gl_i_dl_SMXG0BYE9QD8K6PTRA4F?btn_type=ss&btn_ref=srctok-0db0f486c7d9cd4e",
+      "url": "https://www.amazon.com.tr/dp/B0839YF3SS/ref=cm_sw_r_as_gl_api_gl_i_dl_SMXG0BYE9QD8K6PTRA4F?btn_type=ss&btn_ref=srctok-0e5d4f0c5d160d31",
       "image": "https://cdn4.telesco.pe/file/deBmbqvxmoqsL-qNP4nUqdi8yYyC5QuCzlyNpEAOIFQMUeJcVvwJEZ7HHS9qU2dozu6HE3JYQIYFkdaYJBeta740aPpgrZrPrjwWkIsxLS5icD1gdA2fVycbTIDfE-x57wkWQWfusJO9BMqpqxbcZ1iiYTqZOB592uJL7JUPPvn_nW-9tMVrAxa78FN6wuB2UgFcP5SY-IqaPemXWNDKA0Btwqk-x8qS122eEA3WPbT-pinluaQYQkHrSEZmKUQg894YDwXdxUwkpsXmvbcQtHLswJB4Bu6BI7AHlw8oER_LjjDQSVht9vlwSD7kgvC1Cl_dv3jN-WaJuf3jeSbDdA.jpg",
       "price": 2699.0,
       "low180": 2699.0,
@@ -13183,7 +13223,7 @@
       "id": "amazon-lego-31376-creator-sevimli-hamster-ile",
       "title": "LEGO 31376 Creator Sevimli Hamster ile Çiçek",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FPXD4D4B/ref=cm_sw_r_as_gl_api_gl_i_dl_AF45N6CMZVCRHDJBVNZR?btn_type=ss&btn_ref=srctok-2c89f81fd09077f5",
+      "url": "https://www.amazon.com.tr/dp/B0FPXD4D4B/ref=cm_sw_r_as_gl_api_gl_i_dl_AF45N6CMZVCRHDJBVNZR?btn_type=ss&btn_ref=srctok-45c45e71d8c38b82",
       "image": "https://cdn4.telesco.pe/file/BeqbfXALnmL8iUt-oR4ZI_pkFXpO_l1WX75UGzDMj9yVjNpkTDPR0VoWZ-T2enGpAY9SOTb0Mr-yLy6jbyS6nwvyXiGx6_WoYTjNyW83OsdEvhy2UgDbgV8Z1AMPD3nQZbiBljbE1xpgrQoDH_PYY51BipTkECvQnaafxcaxYBehlsEnPRMszgrDJh7HIvVRhhOE99DOnZOqNBAPedWVW4ZG3F5LXCYfDBEPRdgEX-W9t0PzgVQ0hLq0cpJ2k6qiOnt3xn3X8VBhvgHmdERwBWzJuuR2-uF9tMcPOAEZCfrjAEWUa_BgFbS1om3Wp04mt0IQeUILUKCLy4WcSDeXMw.jpg",
       "price": 369.0,
       "low180": 369.0,
@@ -13243,7 +13283,7 @@
       "id": "amazon-faber-castell-teknik-çizim-kalemi-0",
       "title": "Faber-Castell Teknik Çizim Kalemi, 0.5 mm Uç, Su ve Işık Geçirmez Mürekkep",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B000SHVJ9G/ref=cm_sw_r_as_gl_api_gl_i_dl_CHPGP5AN1AE6660REP8A?btn_type=ss&btn_ref=srctok-0b6913ea3de7a9a7",
+      "url": "https://www.amazon.com.tr/dp/B000SHVJ9G/ref=cm_sw_r_as_gl_api_gl_i_dl_CHPGP5AN1AE6660REP8A?btn_type=ss&btn_ref=srctok-03113f9f63840e33",
       "image": "https://cdn4.telesco.pe/file/FGluA__saIgg8PWIOnlZuXLXso269uR7OD760RxbBm2IlUMXjzJ4o4NI68evv-qaY7-tVAKEmJV371gcCLIsvqiuf9JqzM4hADp3ss157s5aMbXztr_x-oxfvNCE3_yI_WWWBZ3BCJtX9SL2q17Y8zw9zjIExUGKFSZss710et43sbLeMSqPy-Pe2sbKcn3DqohC3Vkct1H32jm55fC7W10G8PBRoeFqTpInz4AvxP53CUT-cCdiC2TrnqriEE0QKmUGBSP2tMDK0sNA-5BT_mFc2qC-RKu1eWougn3Vl3u6ZLhdBqYrAiYM6qWxJHUYxrWdxy9cQCZouTdV1yANYQ.jpg",
       "price": 111.0,
       "low180": 111.0,
@@ -13263,7 +13303,7 @@
       "id": "amazon-greenote-gsc50-şarjlı-dikey-süpürge-23000pa",
       "title": "Greenote GSC50 Şarjlı Dikey Süpürge, 23000Pa",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CZ6WM2LG/ref=cm_sw_r_as_gl_api_gl_i_dl_97SF1YVXVS6MPK7AKKP2?btn_type=ss&btn_ref=srctok-03679c608c934374",
+      "url": "https://www.amazon.com.tr/dp/B0CZ6WM2LG/ref=cm_sw_r_as_gl_api_gl_i_dl_97SF1YVXVS6MPK7AKKP2?btn_type=ss&btn_ref=srctok-7993e5472e3acf6c",
       "image": "https://cdn4.telesco.pe/file/GjSbZGb-UV4wAyr2iGau62nH-DTJtBveLG4ncUP8fzjKr5vsqAl79l13Ymbhl6fl8rHSQ0BovtpISbk2mq-mgDl810RC8zlqN-TAFItjKneUXZguRpJd4pok0BVF6WsY56AJP69ENgNQDiISoB7YtJSaua03lkb1op6ca-OBLvcb--t0A3ymr4sPX4YwJnu4uC1XZJUBCDfEh9plD8JihK32U0PDDG87ae7nw8CSHHvpPmoFmH9fUo66BwGn2OTf2t5I2QHDOSz526qNifL1ojfFmDkyd72chDKkRinCNSmcRBeMsm53cLrU5_2D7uD7Ls-dInK7LUGqGfGej_BEeg.jpg",
       "price": 9299.0,
       "low180": 9299.0,
@@ -13283,7 +13323,7 @@
       "id": "amazon-xiaomi-g27i-2026-p27fda-rggl-27",
       "title": "Xiaomi G27i 2026 P27FDA-RGGL 27\" 1 ms Full HD IPS 200 Hz Oyuncu Monitörü",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FKC4DRWJ/ref=cm_sw_r_as_gl_api_gl_i_dl_2FTVH06CF3F20Y6G2A9D?btn_type=ss&btn_ref=srctok-191eff24e00a5d3b",
+      "url": "https://www.amazon.com.tr/dp/B0FKC4DRWJ/ref=cm_sw_r_as_gl_api_gl_i_dl_2FTVH06CF3F20Y6G2A9D?btn_type=ss&btn_ref=srctok-0db057eb1b7d8307",
       "image": "https://cdn4.telesco.pe/file/OPJpAxFp4WDEeSlJNYiIOScAOqDjFZUnqPXfm7xqVPAcvwj5wADaSrMHdwLnp25VtXkKD0rQTd8RMTYYgRgxJs1dffJZjt5NkKbOzWKWggY_lg26t3PzL2lGgB_Y9ShL2KUtgAGfm_qRidFcTZtqfLxnboi5Yp8-TVvAARY8m63FqjR_lNkttaxa8h9TnDNRk5kBDyXN7v8phMfeO4f_lNN1yGoIluNU3iJ7oC2_O0Tu5QQIF4Ky7WJsLP6MZue9R2RL5EF0fdFDfCRRUo6IJ8qmpOtrd9LyCvJrKws3Bmst7daDxhfn1oEwN0jTM1SAtl8JZPSt5RoR6L8eDqeeoQ.jpg",
       "price": 5999.0,
       "low180": 5999.0,
@@ -13303,7 +13343,7 @@
       "id": "amazon-hayat-sporcu-kapak-su-12x750-ml",
       "title": "Hayat Sporcu Kapak Su 12x750 ML",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0BWYP7XXS/ref=cm_sw_r_as_gl_api_gl_i_dl_7E1MFT00JDC9FSHSQ9R5?btn_type=ss&btn_ref=srctok-6ae46e2e4ba047b8",
+      "url": "https://www.amazon.com.tr/dp/B0BWYP7XXS/ref=cm_sw_r_as_gl_api_gl_i_dl_7E1MFT00JDC9FSHSQ9R5?btn_type=ss&btn_ref=srctok-13b63c5746f37b11",
       "image": "https://cdn4.telesco.pe/file/BXi7WIuPBUlguWW4RplWCBOI5q4Nt_XocoAqb_6xOStNFqlkdnOLg3MjXFpnJjzA0G76znXKtNheo5NZQyLRhdk0XMSi4Hkd2-VYz-6cE72yXy9N5KUju496zM_Fs3kxyX9nrX8WiDQo46Rkl50QQjzjqKKq80cM9FelU0vbbJ8uzPxCjECYSFmKDlLCvAhnG-xIg2zkrhIQBcl6yhn2kU5LtWMJjw9FkEMR9JKVVSDhkI78s17ahGF_TJWExYTMzy3tm_szzL_8pkUaBDyHyamcXCXXERK37lC-7GR5S3OTnjfrT7wbTGQXGBIv0gomimw3HEZeAx1q7mm8wwUPag.jpg",
       "price": 159.0,
       "low180": 159.0,
@@ -13317,6 +13357,66 @@
       ],
       "history60": [
         159.0
+      ]
+    },
+    {
+      "id": "amazon-korkmaz-dila-a2137-84-parça-12",
+      "title": "Korkmaz Dila A2137 84 Parça 12 Kişilik Çatal Kaşık Bıçak Takımı",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0B5Y7DZ3H/ref=cm_sw_r_as_gl_api_gl_i_QBBW8C743CMSED2KK63K?btn_type=ss&btn_ref=srctok-6377c1d041d9a53c",
+      "image": "https://cdn4.telesco.pe/file/CX6msMnkLe-s6CSCvLI5SD4DVy0c9u6wQPZhBiuLGy9AKEWOeaK4uNzCE_KzWMrw8eniotYGek8jGUKYPPmpdqRRejuqPx71U4RUiu3smRttgiZVnCfjieS5hlAlZORKzIUScHDSwHior04IWLi3JBZ6Y2Ron4be7H4UdOlT9t--o0cEvPgBXCfUc-RC-5nmVRAIn2DgonfCum4Bv0qqDhdA965oVxEeuK8cEtSkYCpoCIW8T_UO5dABjxVDvBriG3u87Ak_K06VJKOt4KJoN2Wyll_lq2ymH1iqGzQeIIs8vUT2JX9X2XC38__p-cRY3s6iP-1cJGVha1SWHTOJrQ.jpg",
+      "price": 6266.0,
+      "low180": 6266.0,
+      "avg180": 6266.0,
+      "isLowest180": true,
+      "low60": 6266.0,
+      "avg60": 6266.0,
+      "daysTracked": 1,
+      "history180": [
+        6266.0
+      ],
+      "history60": [
+        6266.0
+      ]
+    },
+    {
+      "id": "amazon-gamepower-starscream-rgb-red-switch-kablolu",
+      "title": "Gamepower Starscream RGB Red Switch Kablolu Mekanik Oyuncu Klavyesi",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0FXT9R1YY/ref=cm_sw_r_as_gl_api_gl_i_5J3XYFJ2HN2PX5A8MDW3?btn_type=ss&btn_ref=srctok-501fefbd46bf6be3",
+      "image": "https://cdn4.telesco.pe/file/iHCJmjibeVXSMR6wsoHJKBC6zka9Ch1L-l39zhmzuvCtImhnkGchVR_y7qVC0uGOwW6ZwSXouf1480mEjYayQrI7MgprVnl2AAhlj0J_FLF8NMzEcTOEcLoeJoYTa6OpHXHpZn3HUPB5e_nh8NrndWi_-jZj0bRJBfAKuc9zwYZs8W0LsriBf5gFxirmh58B-L9YEQsNhz9KDmZBQQK9TIEjYaR1vnmmVUk-HdM3K00AkSgirfOO9rIO27CM1-BY-8o-mtn6mn1KoEw9iRpJcgBHoYkgKzjNgETagsAgZ4xzbxwHTVwRoCp7ZMiMHgYEsClyO0-EsV3qTi2MfEa6cg.jpg",
+      "price": 1499.0,
+      "low180": 1499.0,
+      "avg180": 1499.0,
+      "isLowest180": true,
+      "low60": 1499.0,
+      "avg60": 1499.0,
+      "daysTracked": 1,
+      "history180": [
+        1499.0
+      ],
+      "history60": [
+        1499.0
+      ]
+    },
+    {
+      "id": "amazon-xiaomi-a-pro-4k-ultra-hd",
+      "title": "Xiaomi A Pro 4K Ultra HD 55\" 140 Ekran Uydu Alıcılı Google Smart QLED TV",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0H5K2H765/ref=cm_sw_r_as_gl_api_gl_i_dl_TEA9E5ED9S26J6S0KHD0?btn_type=ss&btn_ref=srctok-3182dce5079ea2ef",
+      "image": "https://cdn4.telesco.pe/file/T1elo65r83K8d32nz1vr9f717Q9gJ4wB9-jFvxkAGZyzw7uGs-AP8ucWF2qaVV7mCZ2IxKQAFMd-2qZ87k5zcJVYH28-lmkZK7aCW8epK5hx9EwSE8hqyDwobEOBYmnwslcn8xexUUPIksUbrTcrz1MlRq-HfdaCCAzTOAbsusSHVPLhhjKdZvnO2EPhjCMa8xoldhXOEg2mQeBiOSicDwuMK3A019mnS52j6a7EovQe4-GjpQ99b-DeewTJeik8rs5F2zcVUPhoPjlZDg8wxBV6NH1pRNfH3uK1UGV2BoeX0NdUMKcxs10dts3XawMgvPpN8kLEgQqLc64jpsMFtQ.jpg",
+      "price": 23999.0,
+      "low180": 23999.0,
+      "avg180": 23999.0,
+      "isLowest180": true,
+      "low60": 23999.0,
+      "avg60": 23999.0,
+      "daysTracked": 1,
+      "history180": [
+        23999.0
+      ],
+      "history60": [
+        23999.0
       ]
     },
     {
@@ -13493,7 +13593,7 @@
       "id": "amazon-68999",
       "title": "69999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-6571b25b97e879ca",
+      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-592983e1fcc7f0eb",
       "image": "",
       "price": 69999.0,
       "low180": 68498.0,
@@ -13777,7 +13877,7 @@
       "id": "amazon-223724",
       "title": "223724₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN835C4F?content-id=amzn1.sym.be428933-1aa4-4a8c-8400-3d55c10feed9&psc=1&btn_type=ss&btn_ref=srctok-1b27c10bfc6cce82",
+      "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN835C4F?content-id=amzn1.sym.be428933-1aa4-4a8c-8400-3d55c10feed9&psc=1&btn_type=ss&btn_ref=srctok-46e8c41aa8814cb4",
       "image": "",
       "price": 223724.0,
       "low180": 2200.0,
