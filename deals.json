@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:40:27.210064+00:00",
+  "updatedAt": "2026-12-23T16:28:48.998116+00:00",
   "deals": [
     {
       "id": "amazon-sirma-doğal-maden-suyu-24x200-ml",
@@ -213,7 +213,7 @@
       "id": "amazon-stanley-classic-legendary-vakumlu-çelik-termos",
       "title": "1.799 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ/ref=cm_sw_r_as_gl_apa_gl_i_7M63R7W5CTV3SSZ5FZCP?btn_type=ss&btn_ref=srctok-1e7b66e7f2607bfa",
+      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ/ref=cm_sw_r_as_gl_apa_gl_i_7M63R7W5CTV3SSZ5FZCP?btn_type=ss&btn_ref=srctok-4353b287db581b29",
       "image": "https://cdn4.telesco.pe/file/toeDQ2_RjW6KB1FhOKqXgA_7nwzjZw-Gu7e8ksx8q6d3kLTCdxDKraBQU1pXdEqMf5YaOfvE_ISKn-AmMnblGcIPCeFvaeS_GV_gjYHIqEtVzrujHmrFrwT-McFRdyr5hCoZ1Zh0dBPUAV6_ku41X8dWkhtEecVYJmZ94XZIh_tpV3oB3K5WF5fq89K7cU15KVtTRkfzUUm4E869qEYIuH1R2z7hmN3RjqQ9LUYvJvbYM4m4Mvvo2g7H7sXMJDZ2j9uIPpPSVotWZHUozkGTXvVuPzPvzcDDAzwnhjs3fBCPxheFXvLweq9-o_gRTtdjZK9Xo0pnCzVbnY8JHNkxUg.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -2501,22 +2501,24 @@
     },
     {
       "id": "amazon-next-ye-32020gfsg4-32-82-ekran",
-      "title": "Next YE-32020GFSG4 32“ 82 Ekran HD Çerçevesiz Android TV",
+      "title": "Next YE 32\" 82 Ekran HD Çerçevesiz Android TV",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FTF1H4SM/ref=cm_sw_r_as_gl_api_gl_i_dl_MQHPSW79B9J98876JZP5?btn_type=ss&btn_ref=srctok-1b84650a91a6edca",
-      "image": "https://cdn4.telesco.pe/file/tp4Frai4CTBlbwyEMi9Vm1nI1p-xX4mQGbMyxQpKfxpHimwjsHSzN_EA2PDc_nIIYNqTFe7zM_dUEDbWwtmHiaY7PuTquxvh7x5cSur27YUwlejY_WeP827v9b6JajJWs18CQ8Obt5WqAAqJdry8vj82RAJevHG1YX_htPW5w16vZ_oyBEuaMcndwQo9HfNJqOv-7WGRDcEwikVzvfxK6k8ttq1nVsUgBFbl1RCI-kfBv-DSCtva-uCUHgJNiIqnzYRKt-txpVp0KIXyJhaL4P8GCAl3JxUIXEU4gCpgse9ZbqbdKwvehxmzz87ttKmpzY7dCaWfKl0T1qrCwI5urA.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0FTF1H4SM/ref=cm_sw_r_as_gl_api_gl_i_dl_J1KYNBRXCV3N24YGF730?btn_type=ss&btn_ref=srctok-69daccd2f053cfed",
+      "image": "https://cdn4.telesco.pe/file/vdbPGEolLZks2OQXOctwdH1JIN2WUmdS3bM13_v9Abi4G-wAg_I_A3mUHBUX3zTHY_0Rcw8kTDAkthKsFWuf9A1HbD5r3zhkEIAqE8-BgVOyXycMVnbRU1_PHHyyVJ5bvyIEAWgN4vdX-BslIGK8momZmr4v5CqkQ5GoPG11K5BeuH8RFB1hX9xk0lXMhQFVqm5MHRpiyoz9kL1N2VFjnpTSm26x4V-i087-QTH-F9-nqPlYECBo7FEYRYiauVgU3QL8-scpKVMzxuE5tgPviePZ7HY73rkMLczOIDWxmzxbEVoyQ4a_tH19_jbtzzbKpPdBkKeeyY-qm-dvIaWSLw.jpg",
       "price": 10140.0,
       "low180": 10140.0,
       "avg180": 10140.0,
       "isLowest180": true,
       "low60": 10140.0,
       "avg60": 10140.0,
-      "daysTracked": 2,
+      "daysTracked": 3,
       "history180": [
+        10140.0,
         10140.0,
         10140.0
       ],
       "history60": [
+        10140.0,
         10140.0,
         10140.0
       ]
@@ -2615,7 +2617,7 @@
       "id": "amazon-nish-türk-kahvesi-1-kg",
       "title": "Nish Türk Kahvesi 1 Kg",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07QH22GY4/ref=cm_sw_r_as_gl_api_gl_i_dl_XHNYEK9Y1FKR1P27K2RP?btn_type=ss&btn_ref=srctok-3fe4f8d85d11678c",
+      "url": "https://www.amazon.com.tr/dp/B07QH22GY4/ref=cm_sw_r_as_gl_api_gl_i_dl_XHNYEK9Y1FKR1P27K2RP?btn_type=ss&btn_ref=srctok-51cd82985d984de6",
       "image": "https://cdn4.telesco.pe/file/vN6BmCkoxKQWlFPE1LphhU70Kc7I-qjRWp-GvbblnKX6sgQU9CAbNFsna4VOMrzkS2vzKR75gVtBR2PeYcCx-_TjkWWvX8u8PFCa8B92uHrGWd0vstflxjIvk2EAqAA8Hdo8XpQLMgWTBjslyuDazwZt3qSzNcXiqrGPG-qtquZo9n5UX-BAID3OofJmEU1jwf86pKpa51tFb576JwJJaROtLRdcw_AW59PWbm1SEcxv1E1Gnm9gooJ3-Xb1FOrMfEjV8X33VCqSZUoao4GVSn513L9u3qrho3r0vxOb_0CHB4naZWq3TrRtxBgUKJu7J-VqiaBKtf2m9pXBlaDVVQ.jpg",
       "price": 560.0,
       "low180": 560.0,
@@ -2703,7 +2705,7 @@
       "id": "amazon-philips-smart-lighting-rgbicww-led-şerit",
       "title": "Philips Smart Lighting RGBICWW LED şerit, 5 m",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H4LT6KV3/ref=cm_sw_r_as_gl_api_gl_i_dl_YDRCB2KH26PPQTHH5KCK?btn_type=ss&btn_ref=srctok-4d5fc21fd37f58bc",
+      "url": "https://www.amazon.com.tr/dp/B0H4LT6KV3/ref=cm_sw_r_as_gl_api_gl_i_dl_YDRCB2KH26PPQTHH5KCK?btn_type=ss&btn_ref=srctok-6ff826f9aade7236",
       "image": "https://cdn4.telesco.pe/file/cNJvS-d5Gh0NkAJIASW6I1caO69zm7FRmVSwXFeEhwoqbzn89P3eb35yTSt5QYepBEKHsBcUqJ4hJpaemriaxgNoWpt5nBfsg-_MLM74j6kuJb8k0bHM_wzSx9HGPYt0OIQdTD_nexiIC4CrYjqr8ftqAIFyMJ1Iv9Qdb2o5JmmmL0_WsxTVdYhTJvGRgQIRbnHvCGvM2JLIfhoyqjh_uS6IHrmoZE0rQCFwkJuesDLSVIUs9vsvZm_urumeE6EvW7wZMHeTRkT4NHa0_Q8oVQbakl7yTS7I7Pe-RatotpOul6F6Ujql-VRz4H_MiUmEn0E5KUgVSoQKrXZbPIqFLg.jpg",
       "price": 2699.0,
       "low180": 2699.0,
@@ -2725,7 +2727,7 @@
       "id": "amazon-wmf-non-stick-fry-tava-seti",
       "title": "WMF Non-Stick Fry Tava Seti, Üç Parça",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B00ZVV1K9I/ref=cm_sw_r_as_gl_api_gl_i_dl_GPY2DT2Z0MV8ZMG0VNV0?btn_type=ss&btn_ref=srctok-4c67ce56c1d286b7",
+      "url": "https://www.amazon.com.tr/dp/B00ZVV1K9I/ref=cm_sw_r_as_gl_api_gl_i_dl_GPY2DT2Z0MV8ZMG0VNV0?btn_type=ss&btn_ref=srctok-12147bbb2098c933",
       "image": "https://cdn4.telesco.pe/file/rsexGz4tQ77T5ArkElch5lbz0xfgQSOxSc687TLT_bx81TPsoBbegnHUTCiaaxYxfsBW3hD4uVDePHGgNibnrOnJUbUXo_G2wjPc36i-P1OL88sX1bo5fjCx-LHvMiTw5QpnTX5TQ8kIdFR8T69xp1B-PMoHL4E-9-jCygERPtOWZfIf0lHszxVMCStkkuw05mlry964uXtpBwjPrybfBtrIUIh1W6fNaqX7QuO-Yg_wMCTPvp3G_6p2kIzGEsAF9VzzZCJUIwSc2Sy82e3c08ACm1VfOIlQBnrNud56IkkFrXlj-o5kWKOTPqv4lIkUKrxVqiw2-PQEBElbLuHfcA.jpg",
       "price": 6999.0,
       "low180": 6999.0,
@@ -7241,6 +7243,26 @@
       ],
       "history60": [
         20.0
+      ]
+    },
+    {
+      "id": "n11-japandi-bohem-doğa-ve-ay-temalı",
+      "title": "Japandi Bohem Doğa Ve Ay Temalı 45 Cm Sessiz Akar Mekanizmalı Uv Baskılı Dekoratif Duvar S",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEDSkpC",
+      "image": "https://cdn4.telesco.pe/file/dYXmu3h_YPbCZIUloJIgm2IbNzdT4NOIU_hL17QeZoj5hcP6FJklGQWS-mSo4RGDQoZE2b4nhQ-7xsajcgs38OGLEWs-HkBAv01ks0LwhcicmmTT-hPVMobHBIG1q97W5Dw7gUkINHAGkKPvWRYN6KCL0-A4UivJG5OAINnmdrPf-lfE5fzjvW-gKXD-XsDSotWASN2ZSf-Pknh0b-xsyYgxsTR6w-UQBV-ZRfRooWDJLmRQJr8JQuAEmmrAU6sa9iGDKUHK6_1O0p5PjpNgjW5GIArQvFLVkGCmrHZZUdljKdCDO4mILavhA_M__G9waG5KlyngabVlqgmxyYZKZw.jpg",
+      "price": 399.0,
+      "low180": 399.0,
+      "avg180": 399.0,
+      "isLowest180": true,
+      "low60": 399.0,
+      "avg60": 399.0,
+      "daysTracked": 1,
+      "history180": [
+        399.0
+      ],
+      "history60": [
+        399.0
       ]
     },
     {
@@ -13227,7 +13249,7 @@
       "id": "amazon-züber-ürünlerinde-i-ndirim-fırsatı",
       "title": "Züber Ürünlerinde İndirim Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2G254ZQP0O7O7?btn_type=ss&btn_ref=srctok-4faf6504ea1e9689",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2G254ZQP0O7O7?btn_type=ss&btn_ref=srctok-3cd2674cb841956b",
       "image": "https://cdn4.telesco.pe/file/OBzRZ_fwI0lvg4ETe1x0ImsF9oGhwqOKo_31LL-fTsZCLgx52UWVIkI53xU7hJKxDHXc0TtRL3vv-TDULzvS3TjAS02AS0piYbjzstMcUqcRSmFUUcGAMVwNaOs-dOP2bzAFZmzF1F4WeAbkid7lJ0SdeWXFaYgSz7DwiCwoztO6bvu2AiysIoierl2cPwD7t913DtFOKXv62-nnmPZjYGrun5Bnp1oHdh5eCB5-QuqJPSzU7I6reE0FTqQ2BtY5CiAnpdrtf1KX1SxaixAufxB91snq4r6SMIPLISwqEkH8g5aRHfq3cKrNVcbdlGOvW1iSJh-RQISzjH8-XSSc1Q.jpg",
       "price": 100.0,
       "low180": 100.0,
@@ -13567,7 +13589,7 @@
       "id": "amazon-161499",
       "title": "161499₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0F6VVWNXQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-32e8ec212372f389",
+      "url": "https://www.amazon.com.tr/dp/B0F6VVWNXQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-6fa5f30547ad984d",
       "image": "",
       "price": 161499.0,
       "low180": 161499.0,
@@ -13587,7 +13609,7 @@
       "id": "amazon-seçili-ferrero-ürünlerinde-kupon-fırsatı",
       "title": "Seçili Ferrero Ürünlerinde Kupon Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A5N8FAAV5O0VG?btn_type=ss&btn_ref=srctok-788569aebecdbccf",
+      "url": "https://www.amazon.com.tr/promotion/psp/A5N8FAAV5O0VG?btn_type=ss&btn_ref=srctok-4eb6155607790fbe",
       "image": "https://cdn4.telesco.pe/file/bp8ceAR7zMEQ14zNSM0RYXsI3uvj5DVhYjIy01bvsEaonf6H0-XaYtJ07gGKipYwoMv2TylMz2G3Vl5K9KVY2Kfj0OqN_TgfGDDNQvCJYWTeE8ntTPoThjLobnAyf8Fdmd2QOUYjzEVf7O_n8F72fINSjWABlwptCHrT492a_cxH8JXBya1N4Qhf67QabiUYZSv204w-cwHjpTEFlcq-LrIRo-at-63ezuIrHZzDmpRbbsNvcACJvm-fiwjslPj9NXQA1cF3P2TnfL7qYqMgnrcEgCVpckOavINdkElf6Kno25KMCXL2tHE3NVqLfbb6svOY9pQDFRN7yUVHDyMeuQ.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -14127,7 +14149,7 @@
       "id": "amazon-xdrive-15-li-plus-siyah-kumaş",
       "title": "xDrive 15'li Plus Siyah Kumaş Oyuncu Koltuğu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B09YYNTNKT/ref=cm_sw_r_as_gl_api_gl_i_dl_YGKWVWK7867C12GFQ5KP?btn_type=ss&btn_ref=srctok-3354c5e5667d3d69",
+      "url": "https://www.amazon.com.tr/dp/B09YYNTNKT/ref=cm_sw_r_as_gl_api_gl_i_dl_YGKWVWK7867C12GFQ5KP?btn_type=ss&btn_ref=srctok-3df85936a0925ec5",
       "image": "https://cdn4.telesco.pe/file/okZfbwPyY_j_9KLDPARxBi7F4JnQzTic-vUq1fvILOVPUGA9DS0YcRMNLXNKQm4MZHfB-KB75rt6COHrJYUTcPD-x_m_Q2D0ZKhCUL-Tzx1z5RC7NSR6v7oXSxGl04qY1dfhyFEgadNKpFTu4FgrMgPUVNPNFFiXsy5ooWsYZP1ms1Ghe6zcpeXtY1B68wxxVGZIjhxXFHwwWMM1Y2j8aLFicnN6LNG_cA_hUxet6NrzVQs1wzLT2dD2IPwWc4oSRTimIX72XRGA2jUNaeWMteXcZMoeJulYTXnekKa7nGTBdmu1z6KM9m8u8qftgsKafCHKhHa2oPzpfrxXndEwNA.jpg",
       "price": 7514.0,
       "low180": 7514.0,
@@ -14267,7 +14289,7 @@
       "id": "amazon-1-500-tl",
       "title": "1.500 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT/ref=cm_sw_r_as_gl_apa_gl_i_dl_1W9ESF00M9J0TBD9YRYQ?btn_type=ss&btn_ref=srctok-1aac5b0cdc239002",
+      "url": "https://www.amazon.com.tr/dp/B07P7B2XHT/ref=cm_sw_r_as_gl_apa_gl_i_dl_1W9ESF00M9J0TBD9YRYQ?btn_type=ss&btn_ref=srctok-1dd47dfc4f8d4ff5",
       "image": "https://cdn4.telesco.pe/file/gRPccVOl4wfYF_8VLgFsf-NWOVxmEN9zBQ9sv9GZ3pJEyKLOAbdiwtvfjY3owgAGGzwpwSKaR1LpeNa6oByA-CmQAF2akjg7vqkiKybSSfUAZmRZv0u4OPGmQX2pFvnbAvOr8rTo_v7u-wCCKf_RiHH-kjAhKQtQlupLfWRIU1l2zi0qCBf5xkDnLbWm72HeAAhKDdTmHZGHwDdKvg3qLvHC-vwzc1kKvCW6FQHVK8N296xUsmCKdEEXc9ESKZ-Mi1LzWUekY-m0kBJPS_zxtblg-n5pXa_dhb2dV2RqB5SN0mq9FEgslJg7-kzH_vBxWVX5KxdL0mN2EaDcg9zJ4Q.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -14281,6 +14303,26 @@
       ],
       "history60": [
         500.0
+      ]
+    },
+    {
+      "id": "amazon-npo-17-32-i-kili-ergonomik",
+      "title": "NPO 17\"-32\" İkili Ergonomik Amortisörlü Monitör Kolu",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0G1C6LBRG/ref=cm_sw_r_as_gl_api_gl_i_dl_7TD31BR5ZZGM2W33WNJ9?btn_type=ss&btn_ref=srctok-7f2f40ab25af28e7",
+      "image": "https://cdn4.telesco.pe/file/qIoDpWlnpRWMDvH1199I5nvEj8TI51m2wOk1cG3y4S0B32VEJ7phGPYbjs8EPe0meD9e3SvwxGitxNqJdATkFwgs66mfy8FJbk9awkknQrPXbw9m824Lpydu69SuUaMABjuDg7GmPy5885beqKA-wF5PAUlASe0kBDEgwJN8dPnH-f3uM3MU90ERMMrFftDOwb6QQC8QZFgwIXBOCFG6m52lJe805ktTk_5GQbKG8g2chNJKl8bn88qt2HdbkvfjPabDpfRv5A-TjRdKEm2YXPQ4NOxzacWvX6ucF9WJeBV_2wledhCDdDtpu0zyrA9GAJ4EcMNto0re1UrCULh1gA.jpg",
+      "price": 1599.0,
+      "low180": 1599.0,
+      "avg180": 1599.0,
+      "isLowest180": true,
+      "low60": 1599.0,
+      "avg60": 1599.0,
+      "daysTracked": 1,
+      "history180": [
+        1599.0
+      ],
+      "history60": [
+        1599.0
       ]
     },
     {
@@ -14457,7 +14499,7 @@
       "id": "amazon-68999",
       "title": "69999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-7b05f9b273e7d459",
+      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-1e6c306529b25856",
       "image": "",
       "price": 69999.0,
       "low180": 68498.0,
