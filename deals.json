@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:03:35.749053+00:00",
+  "updatedAt": "2026-12-23T13:01:52.241029+00:00",
   "deals": [
     {
       "id": "amazon-sirma-doğal-maden-suyu-24x200-ml",
@@ -191,7 +191,7 @@
       "id": "amazon-stanley-classic-legendary-vakumlu-çelik-termos",
       "title": "1.799 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ/ref=cm_sw_r_as_gl_apa_gl_i_7M63R7W5CTV3SSZ5FZCP?btn_type=ss&btn_ref=srctok-2f87844d6f69162c",
+      "url": "https://www.amazon.com.tr/dp/B0FZVVW6VQ/ref=cm_sw_r_as_gl_apa_gl_i_7M63R7W5CTV3SSZ5FZCP?btn_type=ss&btn_ref=srctok-20a5cc0e88848de3",
       "image": "https://cdn4.telesco.pe/file/toeDQ2_RjW6KB1FhOKqXgA_7nwzjZw-Gu7e8ksx8q6d3kLTCdxDKraBQU1pXdEqMf5YaOfvE_ISKn-AmMnblGcIPCeFvaeS_GV_gjYHIqEtVzrujHmrFrwT-McFRdyr5hCoZ1Zh0dBPUAV6_ku41X8dWkhtEecVYJmZ94XZIh_tpV3oB3K5WF5fq89K7cU15KVtTRkfzUUm4E869qEYIuH1R2z7hmN3RjqQ9LUYvJvbYM4m4Mvvo2g7H7sXMJDZ2j9uIPpPSVotWZHUozkGTXvVuPzPvzcDDAzwnhjs3fBCPxheFXvLweq9-o_gRTtdjZK9Xo0pnCzVbnY8JHNkxUg.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -1281,7 +1281,7 @@
       "id": "amazon-stanley-adventure-easy-carry-kamp-buzluğu",
       "title": "Stanley Adventure Easy Carry Kamp Buzluğu 15.1 Litre",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?btn_type=ss&btn_ref=srctok-0476008b9ee8552e&th=1",
+      "url": "https://www.amazon.com.tr/dp/B0FKC3G34M?btn_type=ss&btn_ref=srctok-4be9730a3750085d&th=1",
       "image": "https://cdn4.telesco.pe/file/RHoOA45lBhcv8ycFusqnn1OtWHptv1J_1p9bcCQcNiyVL9g6A6A3_6prkMzFvtCticeM0bu5bLc2GcJUITcOuH94PPCbIE25zUGCUDPuemz6DLmYcEZ7hS0MhQsnjY3tfVqr9syhgh-POo7y_nHUHFJLycgyPx46qRkI7HWIWQ721LNJFfvDWHXxAYwnExEH4OU9nYaYd3rg_ZkBGzFBkRZayDLHZjXJxTRZS6fKQjrIXLQu90Uy6m_66p4eSRuy1_5DFWekISiZ2JjhD2rPo21mHZYEOVh0vzAlJzNLKbEJJY4Axv5loZmYeEETpjncWPUk7Y68XdI7E1oW2IbbZg.jpg",
       "price": 4799.0,
       "low180": 4799.0,
@@ -2568,10 +2568,32 @@
       ]
     },
     {
+      "id": "amazon-nish-türk-kahvesi-1-kg",
+      "title": "Nish Türk Kahvesi 1 Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B07QH22GY4/ref=cm_sw_r_as_gl_api_gl_i_dl_XHNYEK9Y1FKR1P27K2RP?btn_type=ss&btn_ref=srctok-4eacfdd63b1d9bf7",
+      "image": "https://cdn4.telesco.pe/file/vN6BmCkoxKQWlFPE1LphhU70Kc7I-qjRWp-GvbblnKX6sgQU9CAbNFsna4VOMrzkS2vzKR75gVtBR2PeYcCx-_TjkWWvX8u8PFCa8B92uHrGWd0vstflxjIvk2EAqAA8Hdo8XpQLMgWTBjslyuDazwZt3qSzNcXiqrGPG-qtquZo9n5UX-BAID3OofJmEU1jwf86pKpa51tFb576JwJJaROtLRdcw_AW59PWbm1SEcxv1E1Gnm9gooJ3-Xb1FOrMfEjV8X33VCqSZUoao4GVSn513L9u3qrho3r0vxOb_0CHB4naZWq3TrRtxBgUKJu7J-VqiaBKtf2m9pXBlaDVVQ.jpg",
+      "price": 560.0,
+      "low180": 560.0,
+      "avg180": 560.0,
+      "isLowest180": true,
+      "low60": 560.0,
+      "avg60": 560.0,
+      "daysTracked": 2,
+      "history180": [
+        560.0,
+        560.0
+      ],
+      "history60": [
+        560.0,
+        560.0
+      ]
+    },
+    {
       "id": "amazon-lego-31376-creator-sevimli-hamster-ile",
       "title": "LEGO 31376 Creator Sevimli Hamster ile Çiçek",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FPXD4D4B/ref=cm_sw_r_as_gl_api_gl_i_dl_AF45N6CMZVCRHDJBVNZR?btn_type=ss&btn_ref=srctok-2fb8871f7df09083",
+      "url": "https://www.amazon.com.tr/dp/B0FPXD4D4B/ref=cm_sw_r_as_gl_api_gl_i_dl_AF45N6CMZVCRHDJBVNZR?btn_type=ss&btn_ref=srctok-3753ee9f7d07e30e",
       "image": "https://cdn4.telesco.pe/file/nTU3txkZjXONNnw74LSaM4XuhgA2eNU8n9yASpBMPOfn4R_ZcdsNsm4Nig2hR20UmoVnmXfCi4LI03Q7q0yjzPL9RdexI5DIBe8UXNWKzTvQuINW1xPM9iGeXQV-duUS7CRvKdtJGAvYTsrMFd34aojKyHw0hnVdrFnRR4ZY5KYn9sqqOF8TAmQXgr1yGpmRbd56zktao4l28PtoqQfbN88NJl6XLGbY9770gUIgnyPpagpD3XfRbrciakDK7NhT_ZciAIzCKNIizQMKzM96ud4i7vrrnaNdG85DR0Hh2RgCi8izFrVGkPVXZGmG3EUwYKa_P_ATEMUQl-mYHq241A.jpg",
       "price": 369.0,
       "low180": 369.0,
@@ -2593,7 +2615,7 @@
       "id": "amazon-xiaomi-g27i-2026-p27fda-rggl-27",
       "title": "Xiaomi G27i 2026 P27FDA-RGGL 27“ 1 ms Full HD IPS 200 Hz Oyuncu Monitörü",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FKC4DRWJ/ref=cm_sw_r_as_gl_api_gl_i_dl_2FTVH06CF3F20Y6G2A9D?btn_type=ss&btn_ref=srctok-0531c5a4851b0181",
+      "url": "https://www.amazon.com.tr/dp/B0FKC4DRWJ/ref=cm_sw_r_as_gl_api_gl_i_dl_2FTVH06CF3F20Y6G2A9D?btn_type=ss&btn_ref=srctok-186ff364cbd4a7c0",
       "image": "https://cdn4.telesco.pe/file/iP7fuzpMmHG8RWu979yX4j9gY5zepWblQzLJoWet5R1Rvk3GUjp0PCOJR84l9l_UqCfyTYrhH7sDi6FCkNwwq39eqI2dEvMb_y8kknYUWFj2LTrAmrrUls8z31-IGPd2Kpa59p_t0YCxu0TowMN54sZlOr7uih0f6cCmd909aPe4lM30KTrw_q1xao7vvxygCQAizYOj2ZFgNer9xcmfK-VTHdUcJg3x98zyc7XmPnQKSwkpX2jdeBQH1ri3oJN9JIVRnl8U1H31Dh1f0FtvZdFJoBtceIU8f7EZt9_RREPLE7BrrhV2ejv7_rkg4vdV1i0sX4Jx90_SE0bIy5Nn_g.jpg",
       "price": 5999.0,
       "low180": 5999.0,
@@ -2615,7 +2637,7 @@
       "id": "amazon-xiaomi-a-pro-4k-ultra-hd",
       "title": "Xiaomi A Pro 4K Ultra HD 55“ 140 Ekran Uydu Alıcılı Google Smart QLED TV",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H5K2H765/ref=cm_sw_r_as_gl_api_gl_i_dl_TEA9E5ED9S26J6S0KHD0?btn_type=ss&btn_ref=srctok-67f201b062da636a",
+      "url": "https://www.amazon.com.tr/dp/B0H5K2H765/ref=cm_sw_r_as_gl_api_gl_i_dl_TEA9E5ED9S26J6S0KHD0?btn_type=ss&btn_ref=srctok-7bd38e6bf37859ca",
       "image": "https://cdn4.telesco.pe/file/PU-LnHxH9Hsqz3PhPGVXLink0WVNjGiKcQQDOQRi35TFB9AhzWlLFsMQd2JpqrpQYUvnJePrfc2nCJCZ95eozcoVv0tvwgyh4FwZiTQ8C2NvC6-iyXDqqqkQVwk7ZV2koc1Lj0ppVcrJh499vOdtmZC35BBFLDAAd5TilBRjl_uiUCYsaJdmPJdADwpYB7feu1wnh2-neZWz8TNCM4IGPXL1UniXzt1jj_UFFXWBz0iZKDJFFQc3UPLMXt4QOofY-IehzucR8AXJum4tvO_amtqjH-tsHI-8oto_3bNoYk8sk2OvaUw1Yw8U1lYNNYbuboLqdvKbtrhwC6GxHYm04A.jpg",
       "price": 23999.0,
       "low180": 23999.0,
@@ -6695,10 +6717,10 @@
     },
     {
       "id": "n11-bernardo-stone-7-parça-granit-tencere",
-      "title": "Yeniden Stokta Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
+      "title": "Bernardo Stone 7 Parça Granit Tencere Seti Siyah",
       "store": "n11",
-      "url": "https://sl.n11.com/n/vEBweU8",
-      "image": "https://cdn4.telesco.pe/file/UtINXLr3by3HHXbY_ESPNFI1-2pySRs1wlVyfYvS2b9AxxUp2Gz4ZmUjuS08z2V7xb5nMmRQvvFpAs5EJhwfjaqwIyna1ipQB8y-vWU5hhgI_rzKrse8TNs5De37fxoktJdUa-ft86Zb97xZ9tMUzW46ebyxoQiKC0Aw9NFMn5R8g1o0P-cI3hYfniwKRt6sFDFf4gexrFUTb7KncgVj9m4zQhRZB9EV_hTZ9yRKUZkx5UgbOTC0vEFAeOkICerwqd5h9z5tWOV30LKWoYGOnTDQzCwOs7necydoCIys8EGUhP15MqL-qqASXTiUGx7nqSSHYd3jvSdJYyjlcsnM_w.jpg",
+      "url": "https://sl.n11.com/n/vEC5fLX",
+      "image": "https://cdn4.telesco.pe/file/p8z7UqXkPOLt8srXN4gXxI_JKqd1NBqgRXtLT5XifwmnPkicnKeNd5vixDE-aACRbAOrAo-yxTk5P-Dv75Ms6Ltvx8vxlRZiH3vH7rDnwg3z-58rQxl7_PfellKvjHzIkmoaoNcwWCE6I8dXMS7UfbWY8nZdymN1tEpBWXMctW1EDua3CepMyeCM4qixcZnpUq3tBUdYYqRQuAHhSk6uXV2ED6Y7X1pCRLJvhl4tLbXOJg-AUAJ8anR7U4MmwMyXLNPzWunxLZ_zHuc9BckTL_Y80xMu5-6HDqb8bZC4QbyS4_H0jGgMeq63iUZnQO3DFZaBDmJv2vgEv432gl9ZXQ.jpg",
       "price": 1599.0,
       "low180": 1599.0,
       "avg180": 1599.0,
@@ -11497,7 +11519,7 @@
       "id": "amazon-amazon-mutfak-alışverişlerinizde-geçerli-2-000",
       "title": "Amazon Mutfak Alışverişlerinizde Geçerli 2.000 TL'ye 400 TL İndirim Kodu",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-5cb0216dfa9c74aa",
+      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-06c89b21a8c57edf",
       "image": "https://cdn4.telesco.pe/file/qfmPtb6iDXqU3ElMH065pkg3MhU0cjgdd16hmZssLJivY94EkkGj1oX6Ud6nRTgvn0-OUI6A0qfPD4ABAFxtfeUAhLwmh473PPmYE2SnoOydua5BSontz1erAdfGt5KOYPys1ZTIYqUs8m6MhOWifpPzDK4JoCrHciNBL-PGkSx1wfLWenjG9aS_QucwNRUwqu7ulZ0NpJ124crJkDRonUsog_nPO5y7xeJM7riw02jY73lx4inEfeb-9JKGcC-6aBOlb46a-8Z5DrHUkG1jvXPiFI9GJ1TsfnBvTmGFixNVDmlLMGacry_WR6OxJsKmapH_BifCz1uMe1HuFPLjIA.jpg",
       "price": 400.0,
       "low180": 400.0,
@@ -13037,7 +13059,7 @@
       "id": "amazon-züber-ürünlerinde-i-ndirim-fırsatı",
       "title": "Züber Ürünlerinde İndirim Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2G254ZQP0O7O7?btn_type=ss&btn_ref=srctok-51bb8dfe0e84e88b",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2G254ZQP0O7O7?btn_type=ss&btn_ref=srctok-62d85a51f61615dd",
       "image": "https://cdn4.telesco.pe/file/OBzRZ_fwI0lvg4ETe1x0ImsF9oGhwqOKo_31LL-fTsZCLgx52UWVIkI53xU7hJKxDHXc0TtRL3vv-TDULzvS3TjAS02AS0piYbjzstMcUqcRSmFUUcGAMVwNaOs-dOP2bzAFZmzF1F4WeAbkid7lJ0SdeWXFaYgSz7DwiCwoztO6bvu2AiysIoierl2cPwD7t913DtFOKXv62-nnmPZjYGrun5Bnp1oHdh5eCB5-QuqJPSzU7I6reE0FTqQ2BtY5CiAnpdrtf1KX1SxaixAufxB91snq4r6SMIPLISwqEkH8g5aRHfq3cKrNVcbdlGOvW1iSJh-RQISzjH8-XSSc1Q.jpg",
       "price": 100.0,
       "low180": 100.0,
@@ -13294,26 +13316,6 @@
       ]
     },
     {
-      "id": "amazon-nish-türk-kahvesi-1-kg",
-      "title": "Nish Türk Kahvesi 1 Kg",
-      "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07QH22GY4/ref=cm_sw_r_as_gl_api_gl_i_dl_XHNYEK9Y1FKR1P27K2RP?btn_type=ss&btn_ref=srctok-70019efc6ab91ce5",
-      "image": "https://cdn4.telesco.pe/file/PvVyZI8i10rUIgFfvpFlOgIQgXe3VHVm5uET4tqijPuXviOGUg-v_JJW8lZBGTWUwVBrqirRlMijhr9Dnd0pH1Yi7kpC1mGi2tBlIV8DLum-wha4i8YIhwvNHAMCBZjTgZ3lAZXLg36eygURCXP4p_Wlqtc_HBLaFyl66vOaz1VFsrP1nwfNf8rR9F5e-tK66wMViw2Pt4L1ilu5zgAVOuxa8qHFZV3Pn3jqHaHkCrUbRwqKIRzc0f-uFSewDdiWGTvilxKMWUw5jM6BciRYm1pHEvBtKEOVHoFcIVMNxVGWrgor-850I681IITTblYVe8xTI2dzD6_k1r6Eh0LE1g.jpg",
-      "price": 560.0,
-      "low180": 560.0,
-      "avg180": 560.0,
-      "isLowest180": true,
-      "low60": 560.0,
-      "avg60": 560.0,
-      "daysTracked": 1,
-      "history180": [
-        560.0
-      ],
-      "history60": [
-        560.0
-      ]
-    },
-    {
       "id": "amazon-camper-sepette-ek-3-500-ye",
       "title": "Camper  Sepette Ek ₺3.500'ye ₺500",
       "store": "Amazon",
@@ -13397,7 +13399,7 @@
       "id": "amazon-161499",
       "title": "161499₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0F6VVWNXQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-498355918c12584d",
+      "url": "https://www.amazon.com.tr/dp/B0F6VVWNXQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-04132c74cb25f237",
       "image": "",
       "price": 161499.0,
       "low180": 161499.0,
@@ -13417,7 +13419,7 @@
       "id": "amazon-seçili-ferrero-ürünlerinde-kupon-fırsatı",
       "title": "Seçili Ferrero Ürünlerinde Kupon Fırsatı!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A5N8FAAV5O0VG?btn_type=ss&btn_ref=srctok-011d3bd951e887c4",
+      "url": "https://www.amazon.com.tr/promotion/psp/A5N8FAAV5O0VG?btn_type=ss&btn_ref=srctok-183cc784cdcdd93a",
       "image": "https://cdn4.telesco.pe/file/IHhEBIc2uuHRiLlbPM6_5ljE8Iq1axj935icc4qTHhUVQM1wAJeFGmF_1Df_oquwPawoQvqMhT4f6obrjpEx9aAYaGqRyibkndxHjL6dhU-NtmqRVv8bnkiu9OMYEuDXFffZrMur7UFwqlcCi9GQ4g0GJDVWlW4-YKzZ2_AcPuRSKkraYsfD5FXCZrt_CxHRevK2n9QI9GaM6_DcaPmKc7iYEwVmZxVuxqYaW_jv6cEbsnOsqtisrdHriO9p9ZiERuYN3sBXtrvqP_D9XyQqI0c6ot8bib_BzPFFWUnmE6CQXjyBmPTaZDM7wmm3C4H_aPxpuDM5ewj7H6oTAL3zyA.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -13817,7 +13819,7 @@
       "id": "amazon-classone-mila-bp-tx100-15-6",
       "title": "Classone Mila BP-TX100 15.6'' Laptop Sırt Çantası",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07KB3YXFK/ref=cm_sw_r_as_gl_api_gl_i_R0DXKK2788004FRCFEDR?btn_type=ss&btn_ref=srctok-7b79f1845acec49f",
+      "url": "https://www.amazon.com.tr/dp/B07KB3YXFK/ref=cm_sw_r_as_gl_api_gl_i_R0DXKK2788004FRCFEDR?btn_type=ss&btn_ref=srctok-4a3cd929559bc766",
       "image": "https://cdn4.telesco.pe/file/PkaM5r5f7T5SJzRUoX-3Ole8s2CLtC0I-1fp8FhHxR311WZzmaADxNTj20GMmFP1ouUkTkGgbcL9xMdZHIwkXy_KJxH9q0KYxSb95RljnfgbYIUIWKyGSNyH5wKGRi-zyoZej88StDjlRCoqf_l6uG3P6Wrx7G6MTCap5xYDznTtqkvVRt6HwGgDiPPeRa5QkT35Sxeu5-iASXuMIAPQoux7tGmvNJYxWMGMr-3MQq1VmM5AKKmR2QczSE4y2gLTYEQhdmqrVYJlVZNasB6Qe3v3TA-t8KaAxrbIfvrlJzI67BXsil8_GIoiefiCBp0-R17Ti46AI4PCbxl7pTdsxg.jpg",
       "price": 596.0,
       "low180": 596.0,
@@ -13931,6 +13933,46 @@
       ],
       "history60": [
         118.0
+      ]
+    },
+    {
+      "id": "amazon-kahve-dünyası-salep-1-kg",
+      "title": "Kahve Dünyası Salep 1 Kg",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B081MBP47L?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/LTMMUz3GSloi-6o-9JeXE3Z0BFEG8GU-r0EFVBtTaBtwhFx31FTmB33qgYYd3rcCXKjCHdPExumATmWUTMhz83eRm0bVwYMyq7upyiS3f-jXPUw334_eU5P3nPanHYiuumIf12MOoTWx-h8g0DJ5Z_U9-U1L_JtMUT-zyAviP6NFMSRBEbsxFKDO8beU6Q9KRHM_uoyrUTia1zTwJZgrKmio4bjnDrVjgvdL-yQpCPAWp8KYGALzABXtuMKso8tpaEPLJ906PBFnmwa6DMvtYoHjtgWNOKqfuTw2p8Fr3dt1YQuJqxnhJZnwz9brPFA8BHvOfFw_isbXlONxaIIexg.jpg",
+      "price": 335.0,
+      "low180": 335.0,
+      "avg180": 335.0,
+      "isLowest180": true,
+      "low60": 335.0,
+      "avg60": 335.0,
+      "daysTracked": 1,
+      "history180": [
+        335.0
+      ],
+      "history60": [
+        335.0
+      ]
+    },
+    {
+      "id": "amazon-paws-purrs-depolama-çekmeceli-evcil-hayvan",
+      "title": "Paws & Purrs Depolama Çekmeceli Evcil Hayvan Yatağı, Espresso/Kum",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0711R79H2?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/P1eAWgws-ksxr4gdP3wwCBxUxQZlb8rz4yw5V7KjDAYyv1YHGKjHsqAGRUhjxZkXIuGyiUdD4vB37pJN278xS0i6a8wPFn84zCeylTTmqZqDEYW_BaeeFDr5gOS-4QDJnu3sJQo7osYsShNJl_xjsJ01BIg4SNpynjBHthGGm3uj-L3XnkksVK-UWXmC_XB-A5Jagud4NWin6FC--1uXI8sn-QOHWrCOBY0DBocH4fygl5xhpK6tKc8EKu8u-tmQL2H4y-3hZUHEJkUEncU6I5SMIXblcO06wrxjG-o_d_uxyuKt1MNgFbbOh8MsLs2seixZSwxRP1m5_ID1-q8naQ.jpg",
+      "price": 2233.0,
+      "low180": 2233.0,
+      "avg180": 2233.0,
+      "isLowest180": true,
+      "low60": 2233.0,
+      "avg60": 2233.0,
+      "daysTracked": 1,
+      "history180": [
+        2233.0
+      ],
+      "history60": [
+        2233.0
       ]
     },
     {
@@ -14107,7 +14149,7 @@
       "id": "amazon-68999",
       "title": "69999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-6f68eb7e00ad19ac",
+      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&btn_type=ss&btn_ref=srctok-0b28f3d32555f50b",
       "image": "",
       "price": 69999.0,
       "low180": 68498.0,
