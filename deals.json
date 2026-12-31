@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:41:48.182133+00:00",
+  "updatedAt": "2026-12-31T08:34:03.898849+00:00",
   "deals": [
     {
       "id": "n11-26999",
@@ -2315,7 +2315,7 @@
       "id": "amazon-adidas-lightshift-2-0-kadın-spor",
       "title": "Adidas Lightshift 2.0 Kadın Spor Ayakkabı (38.5)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0F2B8XJ1V/ref=cm_sw_r_as_gl_api_gl_i_JWNSHPMY7Y8VZ40DA163?btn_type=ss&btn_ref=srctok-4a19c9661ebede78",
+      "url": "https://www.amazon.com.tr/dp/B0F2B8XJ1V/ref=cm_sw_r_as_gl_api_gl_i_JWNSHPMY7Y8VZ40DA163?btn_type=ss&btn_ref=srctok-7af5aacd51ef19aa",
       "image": "https://cdn4.telesco.pe/file/RNbwlWoIqv6v2jq9r4r6iDnoFZfCphQsrfuUqpyyziDe7mpz-43mIfBuiPtnFFeZNig2tNvvtjbYRciWP9EH73kYPl13lLKN9kZA-WKNmAQMF7Z50A-DyHLDDpfWqlPQROnRwT1tY-py5GmTnCo3T999_H5ybTjB7xXwQDoNhhw7n_u3xm-rSpFGhCzHR9CCuPlh33S3viautoVn2wp8BnJoni45iB-alX8dE8pbCtS-k3K6UTJOXuCbkuPSoloXfRo8tlOuMyuQZ7--gvv1ieYE1azUylC0GJ6806kZ1Gvg1hZ-1jIhDPd8UU5wMdP6ma8xQuLUMDRaGyLoIE3S6g.jpg",
       "price": 1675.0,
       "low180": 1675.0,
@@ -3411,7 +3411,7 @@
       "id": "amazon-nestl-damak-antep-fıstıklı-sütlü-kare",
       "title": "Nestlé Damak Antep Fıstıklı Sütlü Kare Çikolata 60 g",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B08C3Z2PGH?th=1&btn_type=ss&btn_ref=srctok-66eebde3447da140",
+      "url": "https://www.amazon.com.tr/dp/B08C3Z2PGH?th=1&btn_type=ss&btn_ref=srctok-1962447ce293ef45",
       "image": "https://cdn4.telesco.pe/file/uhTv4FzyiofrYhl3JkF-y9ezsBg8ape-baX7lbReu4XKk70LMKxOL1JOslNZ-kUNgVlYVvzq614zCUtWiWv8rrVX1VJ-1aF1uMaoR3PrVz6tf3fXxsEsgzqxgM2_ZdANzmC1lY3nOYtakkI9eqnz5qZQeDgWRU3OdjvU_T9t0y-VvVitnr98gjRQcevaLVPYHI-YwyTP3qX38rZRJBazNuvB_faRmZjmqsvUKwcrepJJAYBMqPdPHI1vUmeeosNbr3zkKvWGizpPFUGZwv_fM-FVrVePC1hWEhoV2jVyGr3TNeuRTd1A9YGo12BYqQI2Jr_iBkS7F8YOz2A9nCibxQ.jpg",
       "price": 59.0,
       "low180": 59.0,
@@ -9833,6 +9833,26 @@
       ],
       "history60": [
         350.0
+      ]
+    },
+    {
+      "id": "n11-artisan-storm-18-parça-6-kişilik",
+      "title": "Artisan Storm 18 Parça 6 Kişilik Tatlı Çatal Kaşık Bıçak Seti",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vFmNNof",
+      "image": "https://cdn4.telesco.pe/file/RnwWoxFsJ7Uz4LM_xfNja5UQoXNJrf4HfPS7rkrf7Je_sYcK3mpXObas52-1xVwKgFuS3F5ZbrkINK9uLaRCSuaeAWdZJNWRJ9rjYmb-5bOtA-Z5fXixLgMS4HYKx20PbE6zdvpDeW4yLbAKO5GUN0-5xPZakbI9msVai8cuPBWz7RejZX9Yfhgu0qbQW5-rDqqu-F-h6ZXCOqFJXsELvefqAQOWfN8GFg0tClrXjB0kJ7uf63Do9QLewZ8EOpRLzRVD8t9QmNf-rbffTjKplIoVCipo7lP_BJLdUHce0rpf3oEe3R1ucZSVAZBO6AYGJLZo_t0muY_ccyysLOg2Ag.jpg",
+      "price": 472.0,
+      "low180": 472.0,
+      "avg180": 472.0,
+      "isLowest180": true,
+      "low60": 472.0,
+      "avg60": 472.0,
+      "daysTracked": 1,
+      "history180": [
+        472.0
+      ],
+      "history60": [
+        472.0
       ]
     },
     {
@@ -17259,7 +17279,7 @@
       "id": "amazon-seçili-head-shoulders-ve-pantene-ürünlerinde",
       "title": "Seçili Head & Shoulders ve Pantene Ürünlerinde",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A32OJWXUAHD4VX?btn_type=ss&btn_ref=srctok-30cd3665b528ee07",
+      "url": "https://www.amazon.com.tr/promotion/psp/A32OJWXUAHD4VX?btn_type=ss&btn_ref=srctok-73e8106a880092d6",
       "image": "https://cdn4.telesco.pe/file/fxEq9-zK0NNiPIfXDKHbsC2Pu4a_ztXEW94oKEnHBXH6aYe12-Kp1_PLv7674SYvCgCy-XDaLLYDnd1Pz9Cwz78cbW-LlSYT0KsjI4ec2GB6eswAv_pfGOodjDHnF90s_TJtC_S_ebpH0Re1tKXWRGky4zps4cwMSYeyOe8ObpJqdWfCrUWkxLUH5I85Nvida72kMOCUZQ2AXO3bZaRZoM2xINKmb1n0KTUl3bEH9897hPbIKMVsgbbJOdVEObo36KRcyBbLoIOg8-IWACmYsM-aEQlbhFsDIrRmB7bowbpgE8_t3hxRT-htqMJfl6QfbRQ6ipurEA4fyVvJTwY3JA.jpg",
       "price": 200.0,
       "low180": 200.0,
@@ -17419,8 +17439,8 @@
       "id": "amazon-lipton-ice-tea-limon-6-330",
       "title": "Lipton Ice Tea Limon 6 × 330 ml",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/Lipton-Ice-Tea-6X330Ml-%C4%B0%C3%A7ecek/dp/B08Q98RV6G?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-53205de1e305908f",
-      "image": "https://cdn4.telesco.pe/file/F8D7ZSvY-4Q48awWHm5pVoyD2wDXk3LXyHxKvZzMkj_ZWpwM8_U3HcbDWXIEoa6hSFD9EjEu0FpbYq6vp3XjCroGT7kcghVgslIv4zHtJog7ku2QvzsVIpTaFlFNeo6URIVaBn1FrkFEKdXNjhTMtXWXliXmqpDLLcYJ1VXT9oGsyviPbPU4-U7jmR2ubTO5exfTcaegsyIvF15BEfcVlMtGbecLpoCRZt7bIZiCvmoGeY0L9ATfhE9xf9I2i_cVSqVb9azv1Zt5hyT3FfJ6houhBvfqRp55FFiao4E-UiOS1AZ_5GnQcO4r13bWeDsXU3tf2tstrI_W-Pp5jKgj1g.jpg",
+      "url": "https://www.amazon.com.tr/Lipton-Ice-Tea-6X330Ml-%C4%B0%C3%A7ecek/dp/B08Q98RV6G?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-63b165382972a415",
+      "image": "https://cdn4.telesco.pe/file/m9NvalFi8cWAx8eK6fpycCdo4__15G84gHufM2wFXrPxl0LfhbbO6djzmdfpohpFFN-uDxW-e61EODlxovbWYFRUVaIe43TM2H0Hmb_78dVblE90g0eUWglVEGgXm1puF1ColVMmsN7j5u6TCGeq5F3awOw_tzi7FA1iYF-irj-1OQu4-21Ywfh9Sh-gFBi4QefVySOSwvvV73105LWjS6vx8P--5RiznNptICkpdrH93imP6B_D-BxLRpmQw8pyIql-UHQPYeEZWbLZaqXxBeFsgrmb1NChmqjgfUHK82tXhU0bHRd0nHkfYXRLwQTnh3DLCnEvYIJCLr-z5_SyLg.jpg",
       "price": 28.98,
       "low180": 28.98,
       "avg180": 28.98,
@@ -17439,7 +17459,7 @@
       "id": "amazon-outlet-kitaplarda-400-ye-300-kupon",
       "title": "Outlet kitaplarda 400₺ üzeri 300₺ indirim.",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/AUO25YD3XGT0D?btn_type=ss&btn_ref=srctok-4f380614498b2424",
+      "url": "https://www.amazon.com.tr/promotion/psp/AUO25YD3XGT0D?btn_type=ss&btn_ref=srctok-50117797ee80db15",
       "image": "https://cdn4.telesco.pe/file/iSCZoB3dnz6Bx0U7d5Z5ZHBgKSMI9RHrkMOTYx--bncOkYweEb_lNGVRP6rlVvQI87jLQpagSlr6iDeJpBwf3YsDTcPOJ3M1gOLWbBGz-KQUwXC8buc-lun-H-8MO5d4D95abdk6WpYEkLJi9VVq51-W4Dw4WP8p1Ra8OFLNQg0MXWuA6KOp3IxFKU4yrQc2vvnMUS_stXAJUlzM88MbwvhAc9zn-Mm9ZJuUn_7fa_lqRmKEcf9ddEt48mtMeRTPI3G9deD_atBzTbiFhk8Jlajxc68a0-tdG6-iAkviht1wRF8IFZUbV-NUvZhcBGlB-OFSLr0xJoGWzN-4bi5D9w.jpg",
       "price": 400.0,
       "low180": 400.0,
@@ -17519,7 +17539,7 @@
       "id": "amazon-2-000-tl-ve-üzeri-alışverişlerde",
       "title": "2.000 TL ve üzeri alışverişlerde 400 TL İNDİRİM!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/primeday?btn_type=ss&btn_ref=srctok-61f5fa22a1cab905",
+      "url": "https://www.amazon.com.tr/primeday?btn_type=ss&btn_ref=srctok-3daff684f903f16e",
       "image": "https://cdn4.telesco.pe/file/E3s9lH9LBwxkY7rtyGLtx43nfkR21zM2Jc_gyajNdAn8Ke9cTTC9vPcmyWmslPG3V0rUECX3xr-qPNUcKmfz9fU545JFxmwC2z1FOZ6Gzj4c13_17Pi6N9_YLVT5MCYPUNGpT5BQfkME8DT8PGJRn3EfFDNgmoXbaKKnsvoYD-VU3vcIIrGZdHPAFXdxi2NI2NeK9xt_e5YKwbRt8d-6skROgaJVDqZsAJlM1UPGPxN32yclEGYrT8f6hoRWNcxw9ha1AsxPKltwbFVNn73eVVoVINt-CiTIQM2DRNX4hav8WzhttT_rgdTo6t3CbdqFlIlZam1Ii5hf2WIGoAsIvA.jpg",
       "price": 400.0,
       "low180": 400.0,
@@ -17639,7 +17659,7 @@
       "id": "amazon-züber-ürünlerinde-sepette-600-tl-ye",
       "title": "Züber Ürünlerinde Sepette 600 TL’ye 200 TL İndirim!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A5U9B34GCUSU?btn_type=ss&btn_ref=srctok-741e0be12b51dad8",
+      "url": "https://www.amazon.com.tr/promotion/psp/A5U9B34GCUSU?btn_type=ss&btn_ref=srctok-49f38a11c71634f5",
       "image": "https://cdn4.telesco.pe/file/OLJOp_LKynrsky2yE9HbuS586vdhNz0KkapnfKS63ffi7dge7wNXO16oJx11xw3mifQJPvylCgkJdNvQcinXftt5MTMNS3eNeT6IQ-vi6CrFqxFGX-8L2WB5bgdCNXeEziUZbgGcxi49E7qc2WcvB5aRQmxu0ZJHZKZlxNdhJd9dye6Bx7Iakd5oxBEVIbstv2M6AiBCeQVer4Vg3Fbhx_pDTdToTG-obF4siUelShxftveQSXhh7YXjmExZFrKey9P2uMbOIxe4juqk4sY-UpR2JkU3vtwqiq3XDxM6ij9xK7Ilv8nhh3EUEKkQhmVYlBo-TE-bwDHPO_ChZhkCFA.jpg",
       "price": 200.0,
       "low180": 200.0,
@@ -17659,7 +17679,7 @@
       "id": "amazon-seçili-fellaslarda-500-ye-20-i",
       "title": "Seçili Fellas Ürünlerinde 500 TL ve Üzeri Alışverişlerde %20 İndirim!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/promotion/psp/A2NMO6Y5O0MMXL?btn_type=ss&btn_ref=srctok-63e4fe7d60c7e55e",
+      "url": "https://www.amazon.com.tr/promotion/psp/A2NMO6Y5O0MMXL?btn_type=ss&btn_ref=srctok-23e97eb9c8b0d7fa",
       "image": "https://cdn4.telesco.pe/file/e9LcOjGvBE-klRjZ5AcwXJtHZS8L6cCL6EGwpXVRFX_7Z6eqEQ3NF1N5AvTcPu706VtS0k8dBaEUcwuCfJYvezVGOiqWGvPQQ0vCdqhobnfUm-TObi7vkgRhmiI16T-UT3jD1Oa1oA5Tox7E55aFj_Cl2LgNBxu8TcNs2KL6o51X4dZyYr0YTfGMd2ypFEzKbeX-_8pVd31zi6OOg5B5cy166CWPCt8wZwjG026Hlb2LsY--XMGzNnmJwnTYhMQZ8g-LyBxssZRzb-sSyOf5M0VihgV5-Qnc5f-9Xr6m2MM5PT3LHVSxDAPyouuEHf7VEDC6i7wduiqUDPd6v40D2A.jpg",
       "price": 500.0,
       "low180": 500.0,
@@ -17779,7 +17799,7 @@
       "id": "amazon-9899",
       "title": "9499₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0GDN57S95/ref=cm_sw_r_as_gl_apa_gl_i_G7P0BB5TT0J52A6PSQM2?btn_type=ss&btn_ref=srctok-3911cd8162a05736",
+      "url": "https://www.amazon.com.tr/dp/B0GDN57S95/ref=cm_sw_r_as_gl_apa_gl_i_G7P0BB5TT0J52A6PSQM2?btn_type=ss&btn_ref=srctok-2a048e5710ae5719",
       "image": "https://cdn4.telesco.pe/file/jorObZ7y3OWBLRJQS6sK4PFoEzUndFWvEoP2ltznntsiYj8KySY1zCFRmAigB7Jx3Q9iaEv2Us3jrrL0Jx5sYhr_pyukjtVMYuWUKSnRfqyXmnMIlkfx2rxVuYwZbn_FA2pfVVg-Z590dZ11a7Ily3KbTBoEzNAiisqtL-oluVHOnvCmpPZIKfZ0esaKYus0LZsW9kSkSl-caRoGCS_Rx3u866mTyzfLOfoI43DnawXVceii4vrEXtP1jjFgeXhBtxf-TdxHt_vQGStCddGhBdb9bt4xhlihwq8GclIu5M0KWM1p59SLqe28iuyApauEyzvRRZy-YPsuFIdSzS_97A.jpg",
       "price": 9499.0,
       "low180": 9499.0,
@@ -18019,7 +18039,7 @@
       "id": "amazon-stanley-adventure-çelik-shot-bardak-seti",
       "title": "Stanley Adventure Çelik Shot Bardak Seti, Siyah, 4 × 59 ml",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B07PXJ7SJ1?th=1&btn_type=ss&btn_ref=srctok-6aed1cc66c7100e0",
+      "url": "https://www.amazon.com.tr/dp/B07PXJ7SJ1?th=1&btn_type=ss&btn_ref=srctok-5b29aa6939fcd9f2",
       "image": "https://cdn4.telesco.pe/file/Dxb8lnHBekQeg1MqAGgNFgDaTqRux0yEU4fGd0GVdk-IiQDuhUAHs2Oo3nH4QFFOYMy1lI9ASlgJCZXkcQKcJlPqRPYYRspSk1i4zadJN0Bo9kG8iTUKC32inxIujsNhByPp0yR0khOv9Gz9-Op2Zb-svpx7h6HlR3iob20BJm3EIq51Qm9BG1fIj42YsYJTrYde5frPBSNpB_8yECk_nS4hTNvzX2RFOSem4hYWRS9U_v5MYM0_fLmSfM4yCD4QTzoHDjGt6u_tQ0I2A2f21PD1lUdRxk7oDGIW_Q57OOLtBclDZkbSF7RJ65cvseXYzyXVnZvktmoO9Z1dBpU8Bw.jpg",
       "price": 1188.0,
       "low180": 1188.0,
@@ -18039,7 +18059,7 @@
       "id": "amazon-amazon-uygulamasına-özel-i-lk-alışveriş",
       "title": "Amazon Uygulamasına Özel İlk Alışveriş Kodu Geldi!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/deals?btn_type=ss&btn_ref=srctok-3999d66f60726ef9",
+      "url": "https://www.amazon.com.tr/deals?btn_type=ss&btn_ref=srctok-384f31c2ee95a1ed",
       "image": "https://cdn4.telesco.pe/file/tyzATy0n5-uct6DvmoEsSuNLJC0ZztGIYlObGIIKtIlUIKhL1QweeN7jESi6YuvM-hXqXmh6KEvuAPp1rhjcmumJI7GiH4jh3hPWbmxhI8PQACI5GhE_qDNEM4fCIDFqtyaUCucNjpl-5X0bC3frtvTF3rdFXVx7cLEQLDl_CzpVYSsdV-G2cL6BvHIb3vPGcN_NiMaB2mQBms1FmgN8ffIuJ-P18iBfex2_3p2B7px9nfHUYcw4EjAyVgdzIxndZGbkcLkaHnlvRDO2426fp3qUcXKHfx866RhXe3fooioLsYdBHJT17QivH3ARUp_R-CVjUuJ9ptKBJMFJ-U8AtQ.jpg",
       "price": 300.0,
       "low180": 300.0,
@@ -18299,7 +18319,7 @@
       "id": "amazon-amazon-yılbaşı-alışverişlerine-özel-i-ndirim",
       "title": "Amazon Yılbaşı Alışverişlerine Özel İndirim Kodu!",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/deals?btn_type=ss&btn_ref=srctok-4574daaf13795163",
+      "url": "https://www.amazon.com.tr/deals?btn_type=ss&btn_ref=srctok-71e2161a30d48641",
       "image": "https://cdn4.telesco.pe/file/MRKyqOTmHsX6NZtXrmwyhTxzgjjAgY8EoqCUivbF3AeoeT2_nV7l76kedwlljjmk4rH602v_nqVgTEOxAWiknKFUl2LeaGlOxpM50gwn6D8TrRqFCTOZLHhkE2fSmLRfnEQ4Ys422rvbA6rf5wld6aIznsRRAXtqO27FKLoudEbSzCewWhPxe-ocp-o1h8BiHbrxVzKUfscMXNOaV6qMfEkla91aD8ENUVw1j2Hofps7tGs_jvxnOc_dHXoLr_CNe5p4hQuM9ph1fQkzx_z8nvM5Cn5JvifqPZoem2ChuRO9KBDLfYpx4Bfoh8SlHGJxlY7B4MtaD07R3dkcp16o4w.jpg",
       "price": 100.0,
       "low180": 100.0,
@@ -18319,7 +18339,7 @@
       "id": "amazon-378999",
       "title": "378999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H72LNS2G?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-6c800a0c3eb93ba1",
+      "url": "https://www.amazon.com.tr/dp/B0H72LNS2G?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-78e8a25f4791a25d",
       "image": "",
       "price": 2200.0,
       "low180": 2200.0,
@@ -18379,7 +18399,7 @@
       "id": "amazon-perwoll-yenileme-siyahlar-için-sıvı-deterjan",
       "title": "Perwoll Yenileme Siyahlar için Sıvı Deterjan 27 Yıkama 1.485 lt",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CF5Y1H84/ref=cm_sw_r_as_gl_api_gl_i_dl_GV3XN02YMQSV2PKEWH77?btn_type=ss&btn_ref=srctok-06206634ada626d8",
+      "url": "https://www.amazon.com.tr/dp/B0CF5Y1H84/ref=cm_sw_r_as_gl_api_gl_i_dl_GV3XN02YMQSV2PKEWH77?btn_type=ss&btn_ref=srctok-04895da6a8033b32",
       "image": "https://cdn4.telesco.pe/file/NR6eixvslO34M_3mCTlJLViTLS_6Aqkn77P-Bl8Ksc19u3ngpPhH2v9DldsaY85kWLix-9a3cThGU1GNVB3-Wmb8oc-XSIaHJBOp1XaNCeVjxBxJuMi-obWxNyGa5wK-C8Y6oRIlsZ7q9sSFfGprioCM2gsjK1-q67Y-WVKkDU4Y0dJze1cXG6EO2co6FoLJ-hAeKsLZkVN8F4sJLGIctSi8djPFbpgjWDkPqNCWiGsGtK1k7alU2hSHvjad_VW_I3FCVqU3Ulz1F6d_xVUj4JX4fGQBeymYUNTANOMpk5suaox6iDJu5SkZ1G9WHjJDA0iS0NLfd6276A-Ruf_kWw.jpg",
       "price": 113.0,
       "low180": 113.0,
@@ -18399,7 +18419,7 @@
       "id": "amazon-lego-10326-icons-doğa-tarihi-müzesi",
       "title": "LEGO 10326 Icons Doğa Tarihi Müzesi",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B01MQRRE94/ref=cm_sw_r_as_gl_api_gl_i_14TXSVEAKWG3G0VVEKB8?btn_type=ss&btn_ref=srctok-320d2cf88ce6935e",
+      "url": "https://www.amazon.com.tr/dp/B01MQRRE94/ref=cm_sw_r_as_gl_api_gl_i_14TXSVEAKWG3G0VVEKB8?btn_type=ss&btn_ref=srctok-537e2ae4188b22be",
       "image": "https://cdn4.telesco.pe/file/tI2W1c3oJxsTFRkmhG5KO-zShDxGUfDKhpaFyk8prgsdsicJYJ2MbNS6atbjICR3diVnL_w-YleQTSVSUF1bHe0FOc2rWkf0WeUEN-0omUS7sMR4G_za4MnZkGedWnCN5YC4Dl-L9MTj4shRd_a5KmEXlS0mqetV0Uf6rtq-tQs2N6xoNq2GX9nngDRQnWpoE56Plt6DZrQEsqf7mjJ-7Tumd2gObNo8IpCUiQJe4uwiHwnx4Qcz8725nI05WOQDLSRZL5Q-bd5EYJmBw4awaVLvB-Yf4kHHvS0Axj_g9e6c9yOdc94FHLBMr-5LsQ56OgRUatVE9L1lYrACBmLCuw.jpg",
       "price": 16200.0,
       "low180": 16200.0,
@@ -18419,7 +18439,7 @@
       "id": "amazon-puma-phase-backpack-unisex-yetişkin-sırt",
       "title": "Puma Phase Backpack Unisex Yetişkin Sırt Çantası",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H3KVMXJ4/ref=cm_sw_r_as_gl_api_gl_i_9QY95QM7DQ315PT1J2JC?btn_type=ss&btn_ref=srctok-5ef816c12b1b52b1",
+      "url": "https://www.amazon.com.tr/dp/B0H3KVMXJ4/ref=cm_sw_r_as_gl_api_gl_i_9QY95QM7DQ315PT1J2JC?btn_type=ss&btn_ref=srctok-74fc5b58e71218e7",
       "image": "https://cdn4.telesco.pe/file/gVW9EsjSUAaKjwIgUVI8MdWLR8GoQcGLkR-AHK9ifh-2HEsLxpEdetyLBRdb3h3xDi8CeMTgPmFiY5BTWmhDG2zCt9yjfFQAIX1H77BDLTuviSrHlwTjjeU-tXk8YcBdGpduNHGXSFKwDh5bcG7g0X9mToBq0nIzAw3dpz0AtEuyRgh4slDhpEzVpAXOY8UWX3Q8f9HpP0WtY13yufChaLX4tXVB5WHwdqAkh_sxQAeqPM9V9VImu2Sldc7O_5KCQF-P2pg9N6hD5pozpjZlzzlMCp-0rDEYDH9l5a0N4KtWgtCEERt55e5_aqRBgFR7mKT_V79Ou0zQvSBZWmuVqw.jpg",
       "price": 670.0,
       "low180": 670.0,
@@ -18433,6 +18453,26 @@
       ],
       "history60": [
         670.0
+      ]
+    },
+    {
+      "id": "amazon-ofçay-tiryakisine-dökme-çay-1-kg",
+      "title": "Ofçay Tiryakisine Dökme Çay 1 kg x 6 Adet",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0DCNVW574?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/LsL-0fhUMemFn2mkzh9hI41mRiNYUUJiaiDSRnBXf9mJ-xj165ankEU9R5Tbs--e8dAkwdpvCV1pkjFxeryUDUG7Pfj_UlgoZMmceESlh_ZLeKbyxy8Zap1ZmO7Dwa9v5w6XLCofMfOL-gKq-Ovy4DXDofIMMLzoEonYuHJ9PBj_7hIy_BA26HBd3yz1c2UTIWX_tAl7XTe9VMXsOiOv_T82dN71MY5dc3hIrriprVfYBb6s2w8b4zFIL1tDAROAjygFMjxWtRBio_01Ovjynet6XXBt2Ib7HeGuNn4fGDeRZwFqiccOGQkU2uMghSkwaSgveD8ZVyuvFW2jtniIUA.jpg",
+      "price": 760.0,
+      "low180": 760.0,
+      "avg180": 760.0,
+      "isLowest180": true,
+      "low60": 760.0,
+      "avg60": 760.0,
+      "daysTracked": 1,
+      "history180": [
+        760.0
+      ],
+      "history60": [
+        760.0
       ]
     },
     {
@@ -18657,7 +18697,7 @@
       "id": "amazon-123499",
       "title": "123999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HSCQ21WB?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-3a84b4322f44861e",
+      "url": "https://www.amazon.com.tr/dp/B0HSCQ21WB?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-671decf42453158f",
       "image": "",
       "price": 123999.0,
       "low180": 123499.0,
